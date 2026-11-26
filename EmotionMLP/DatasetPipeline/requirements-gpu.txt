@@ -1,0 +1,3 @@
+# Isolated Python 3.12 environment. vLLM 0.32.0 is the last vLLM release
+# publishing CUDA 12.9 binaries; the Kaggle driver must pass the installer check.
+vllm==0.32.0

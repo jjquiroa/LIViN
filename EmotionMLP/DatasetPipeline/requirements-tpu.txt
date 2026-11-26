@@ -1,0 +1,3 @@
+# Isolated Python 3.12 environment only. TorchTPU wheels target CPython 3.12.
+# This release pins the matching vLLM 0.33.0 + vLLM-TorchTPU plugin stack.
+vllm-torchtpu==0.33.0

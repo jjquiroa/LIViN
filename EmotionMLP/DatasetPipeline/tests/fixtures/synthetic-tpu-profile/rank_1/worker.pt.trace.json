@@ -1,0 +1,1 @@
+{"traceEvents":[{"name":"synthetic.tpu.execute","cat":"XLA device","ph":"X","ts":110,"dur":30,"pid":11,"args":{"device_id":0}}]}

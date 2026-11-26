@@ -1,0 +1,5 @@
+# Optional offline profiler tooling; install in a separate Python 3.12 diagnostic
+# environment, never in the ordinary inference environment. TensorFlow ships the
+# generated XSpace/XPlane protobuf schema consumed by backend_runtime.py.
+xprof>=2.20.0
+tensorflow-cpu>=2.13.0

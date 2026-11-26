@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "3cUeCOrWPes=",
+  "success": true,
+  "projectFilePath": "/Users/imacc/games/TalkWithMe/EmotionMLP/DatasetPipeline/tests/PersistenceCrashWorker/PersistenceCrashWorker.csproj",
+  "expectedPackageFiles": [
+    "/Users/imacc/.nuget/packages/communitytoolkit.highperformance/8.4.1/communitytoolkit.highperformance.8.4.1.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/k4os.compression.lz4/1.3.8/k4os.compression.lz4.1.3.8.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/microsoft.data.sqlite.core/10.0.0/microsoft.data.sqlite.core.10.0.0.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/microsoft.io.recyclablememorystream/3.0.1/microsoft.io.recyclablememorystream.3.0.1.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/parquet.net/5.6.0/parquet.net.5.6.0.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/snappier/1.3.2/snappier.1.3.2.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/sqlitepclraw.core/2.1.11/sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/sqlitepclraw.provider.sqlite3/2.1.11/sqlitepclraw.provider.sqlite3.2.1.11.nupkg.sha512",
+    "/Users/imacc/.nuget/packages/zstdsharp.port/0.8.7/zstdsharp.port.0.8.7.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,4575 @@
+{
+  "schema_version": 1,
+  "sample_source": "independently_authored_or_imported",
+  "ground_truth_status": "no_human_reviewed_ground_truth",
+  "reviewed_ground_truth": {
+    "sample_count": 0,
+    "per_label": {
+      "0": {
+        "label": "threat_intimidation",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "1": {
+        "label": "insult_provocation",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "2": {
+        "label": "sarcasm_irony",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "3": {
+        "label": "deception_lie",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "4": {
+        "label": "defiance_rebellion",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "5": {
+        "label": "compliment",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "6": {
+        "label": "flirting",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "7": {
+        "label": "condolence_sympathy",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "8": {
+        "label": "apology_statement",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "9": {
+        "label": "self_correction_retraction",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "10": {
+        "label": "question_inquiry",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "11": {
+        "label": "warning_alert",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "12": {
+        "label": "advice_suggestion",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "13": {
+        "label": "info_data",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "14": {
+        "label": "bribery_corruption",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "15": {
+        "label": "negotiation_trade",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "16": {
+        "label": "acceptance_agreement",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "17": {
+        "label": "rejection_disagreement",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "18": {
+        "label": "resignation_surrender",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "19": {
+        "label": "plea_help",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "20": {
+        "label": "permission_consent",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "21": {
+        "label": "command_imperative",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "22": {
+        "label": "demand_claim",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "23": {
+        "label": "greeting_farewell",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "24": {
+        "label": "gratitude_appreciation",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "25": {
+        "label": "encouragement_support",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "26": {
+        "label": "accusation_blame",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "27": {
+        "label": "speculation_hypothesis",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "28": {
+        "label": "confusion_misunderstanding",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "29": {
+        "label": "hesitation_uncertainty",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "30": {
+        "label": "epistemic_certainty",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "31": {
+        "label": "boasting_bragging",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "32": {
+        "label": "apathy_indifference",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "33": {
+        "label": "boredom_weariness",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "34": {
+        "label": "suspicion_distrust",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "35": {
+        "label": "gossip_rumor",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "36": {
+        "label": "nonsense_incoherent",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "37": {
+        "label": "emotional_sad",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "38": {
+        "label": "emotional_anger_frustration",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "39": {
+        "label": "emotional_joy_celebration",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "40": {
+        "label": "emotional_fear_anxiety",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "41": {
+        "label": "emotional_surprise_shock",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "42": {
+        "label": "emotional_disgust_contempt",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "43": {
+        "label": "emotional_pride_triumph",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "44": {
+        "label": "emotional_relief_comfort",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "45": {
+        "label": "emotional_admiration",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "46": {
+        "label": "emotional_amusement",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "47": {
+        "label": "emotional_annoyance",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "48": {
+        "label": "emotional_approval",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "49": {
+        "label": "emotional_caring",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "50": {
+        "label": "emotional_curiosity",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "51": {
+        "label": "emotional_desire",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "52": {
+        "label": "emotional_disappointment",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "53": {
+        "label": "emotional_disapproval",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "54": {
+        "label": "emotional_embarrassment",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "55": {
+        "label": "emotional_excitement",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "56": {
+        "label": "emotional_grief",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "57": {
+        "label": "emotional_love",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "58": {
+        "label": "emotional_nervousness",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "59": {
+        "label": "emotional_optimism",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "60": {
+        "label": "emotional_realization",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "61": {
+        "label": "emotional_remorse",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "62": {
+        "label": "emotional_neutral",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "63": {
+        "label": "emotional_jealousy_envy",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "64": {
+        "label": "emotional_nostalgia_longing",
+        "support": 0,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "macro_f1": 0.0,
+    "micro_precision": 0.0,
+    "micro_recall": 0.0,
+    "micro_f1": 0.0,
+    "exact_match_accuracy": 0,
+    "multilabel_subset_accuracy": 0,
+    "hamming_loss": 0,
+    "false_positives": [],
+    "false_negatives": [],
+    "label_confusions": []
+  },
+  "provisional_annotations": {
+    "sample_count": 92,
+    "per_label": {
+      "0": {
+        "label": "threat_intimidation",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "1": {
+        "label": "insult_provocation",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "2": {
+        "label": "sarcasm_irony",
+        "support": 4,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "3": {
+        "label": "deception_lie",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "4": {
+        "label": "defiance_rebellion",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "5": {
+        "label": "compliment",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "6": {
+        "label": "flirting",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "7": {
+        "label": "condolence_sympathy",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "8": {
+        "label": "apology_statement",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "9": {
+        "label": "self_correction_retraction",
+        "support": 6,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "10": {
+        "label": "question_inquiry",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "11": {
+        "label": "warning_alert",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "12": {
+        "label": "advice_suggestion",
+        "support": 3,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "13": {
+        "label": "info_data",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "14": {
+        "label": "bribery_corruption",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "15": {
+        "label": "negotiation_trade",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "16": {
+        "label": "acceptance_agreement",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "17": {
+        "label": "rejection_disagreement",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "18": {
+        "label": "resignation_surrender",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "19": {
+        "label": "plea_help",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "20": {
+        "label": "permission_consent",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "21": {
+        "label": "command_imperative",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "22": {
+        "label": "demand_claim",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "23": {
+        "label": "greeting_farewell",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "24": {
+        "label": "gratitude_appreciation",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "25": {
+        "label": "encouragement_support",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "26": {
+        "label": "accusation_blame",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "27": {
+        "label": "speculation_hypothesis",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "28": {
+        "label": "confusion_misunderstanding",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "29": {
+        "label": "hesitation_uncertainty",
+        "support": 4,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "30": {
+        "label": "epistemic_certainty",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "31": {
+        "label": "boasting_bragging",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "32": {
+        "label": "apathy_indifference",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "33": {
+        "label": "boredom_weariness",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "34": {
+        "label": "suspicion_distrust",
+        "support": 3,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "35": {
+        "label": "gossip_rumor",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "36": {
+        "label": "nonsense_incoherent",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "37": {
+        "label": "emotional_sad",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "38": {
+        "label": "emotional_anger_frustration",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "39": {
+        "label": "emotional_joy_celebration",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "40": {
+        "label": "emotional_fear_anxiety",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "41": {
+        "label": "emotional_surprise_shock",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "42": {
+        "label": "emotional_disgust_contempt",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "43": {
+        "label": "emotional_pride_triumph",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "44": {
+        "label": "emotional_relief_comfort",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "45": {
+        "label": "emotional_admiration",
+        "support": 4,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "46": {
+        "label": "emotional_amusement",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "47": {
+        "label": "emotional_annoyance",
+        "support": 3,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "48": {
+        "label": "emotional_approval",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "49": {
+        "label": "emotional_caring",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "50": {
+        "label": "emotional_curiosity",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "51": {
+        "label": "emotional_desire",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "52": {
+        "label": "emotional_disappointment",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "53": {
+        "label": "emotional_disapproval",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "54": {
+        "label": "emotional_embarrassment",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "55": {
+        "label": "emotional_excitement",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "56": {
+        "label": "emotional_grief",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "57": {
+        "label": "emotional_love",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "58": {
+        "label": "emotional_nervousness",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "59": {
+        "label": "emotional_optimism",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "60": {
+        "label": "emotional_realization",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "61": {
+        "label": "emotional_remorse",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "62": {
+        "label": "emotional_neutral",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "63": {
+        "label": "emotional_jealousy_envy",
+        "support": 1,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "64": {
+        "label": "emotional_nostalgia_longing",
+        "support": 2,
+        "predicted_support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "macro_f1": 0.0,
+    "micro_precision": 0.0,
+    "micro_recall": 0.0,
+    "micro_f1": 0.0,
+    "exact_match_accuracy": 0.0,
+    "multilabel_subset_accuracy": 0.0,
+    "hamming_loss": 0.016889632107023413,
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "sample_id": "independent-phrase-00",
+        "label_id": 0,
+        "label": "threat_intimidation",
+        "text": "Back away or I will make you regret this."
+      },
+      {
+        "sample_id": "independent-phrase-01",
+        "label_id": 1,
+        "label": "insult_provocation",
+        "text": "Keep talking and see what happens, genius."
+      },
+      {
+        "sample_id": "independent-phrase-02",
+        "label_id": 2,
+        "label": "sarcasm_irony",
+        "text": "Oh, brilliant planâwhat could possibly go wrong?"
+      },
+      {
+        "sample_id": "independent-phrase-03",
+        "label_id": 3,
+        "label": "deception_lie",
+        "text": "I never touched the missing credits, honestly."
+      },
+      {
+        "sample_id": "independent-phrase-04",
+        "label_id": 4,
+        "label": "defiance_rebellion",
+        "text": "You can't make me follow that order."
+      },
+      {
+        "sample_id": "independent-phrase-05",
+        "label_id": 5,
+        "label": "compliment",
+        "text": "You handled that beautifully; thank you."
+      },
+      {
+        "sample_id": "independent-phrase-06",
+        "label_id": 6,
+        "label": "flirting",
+        "text": "You look lovely tonight, want to get coffee?"
+      },
+      {
+        "sample_id": "independent-phrase-07",
+        "label_id": 7,
+        "label": "condolence_sympathy",
+        "text": "I'm so sorry your sister is ill."
+      },
+      {
+        "sample_id": "independent-phrase-08",
+        "label_id": 8,
+        "label": "apology_statement",
+        "text": "I shouldn't have snapped at you; I apologize."
+      },
+      {
+        "sample_id": "independent-phrase-09",
+        "label_id": 9,
+        "label": "self_correction_retraction",
+        "text": "Wait, I meant Tuesday, not Thursday."
+      },
+      {
+        "sample_id": "independent-phrase-10",
+        "label_id": 10,
+        "label": "question_inquiry",
+        "text": "Where did you put the spare key?"
+      },
+      {
+        "sample_id": "independent-phrase-11",
+        "label_id": 11,
+        "label": "warning_alert",
+        "text": "Watch out, the floor is slippery."
+      },
+      {
+        "sample_id": "independent-phrase-12",
+        "label_id": 12,
+        "label": "advice_suggestion",
+        "text": "You could try restarting the router."
+      },
+      {
+        "sample_id": "independent-phrase-13",
+        "label_id": 13,
+        "label": "info_data",
+        "text": "The train leaves at 6:40 from platform four."
+      },
+      {
+        "sample_id": "independent-phrase-14",
+        "label_id": 14,
+        "label": "bribery_corruption",
+        "text": "Pay me and I'll make the inspection disappear."
+      },
+      {
+        "sample_id": "independent-phrase-15",
+        "label_id": 15,
+        "label": "negotiation_trade",
+        "text": "I'll trade my map for your medicine."
+      },
+      {
+        "sample_id": "independent-phrase-16",
+        "label_id": 16,
+        "label": "acceptance_agreement",
+        "text": "That sounds fair; we have a deal."
+      },
+      {
+        "sample_id": "independent-phrase-17",
+        "label_id": 17,
+        "label": "rejection_disagreement",
+        "text": "No, I disagree with that conclusion."
+      },
+      {
+        "sample_id": "independent-phrase-18",
+        "label_id": 18,
+        "label": "resignation_surrender",
+        "text": "Fine, I give up. Take the room."
+      },
+      {
+        "sample_id": "independent-phrase-19",
+        "label_id": 19,
+        "label": "plea_help",
+        "text": "Please, can you help me get home?"
+      },
+      {
+        "sample_id": "independent-phrase-20",
+        "label_id": 20,
+        "label": "permission_consent",
+        "text": "You have my permission to use the car."
+      },
+      {
+        "sample_id": "independent-phrase-21",
+        "label_id": 21,
+        "label": "command_imperative",
+        "text": "Close the door and sit down."
+      },
+      {
+        "sample_id": "independent-phrase-22",
+        "label_id": 22,
+        "label": "demand_claim",
+        "text": "This seat belongs to me; give it back."
+      },
+      {
+        "sample_id": "independent-phrase-23",
+        "label_id": 23,
+        "label": "greeting_farewell",
+        "text": "Hi there, see you tomorrow!"
+      },
+      {
+        "sample_id": "independent-phrase-24",
+        "label_id": 24,
+        "label": "gratitude_appreciation",
+        "text": "Thanks for staying late to help."
+      },
+      {
+        "sample_id": "independent-phrase-25",
+        "label_id": 25,
+        "label": "encouragement_support",
+        "text": "You've got this; take it one step at a time."
+      },
+      {
+        "sample_id": "independent-phrase-26",
+        "label_id": 26,
+        "label": "accusation_blame",
+        "text": "You caused this mess by ignoring the warning."
+      },
+      {
+        "sample_id": "independent-phrase-27",
+        "label_id": 27,
+        "label": "speculation_hypothesis",
+        "text": "Maybe the lights failed because of the storm."
+      },
+      {
+        "sample_id": "independent-phrase-28",
+        "label_id": 28,
+        "label": "confusion_misunderstanding",
+        "text": "I thought you meant the west entrance."
+      },
+      {
+        "sample_id": "independent-phrase-29",
+        "label_id": 29,
+        "label": "hesitation_uncertainty",
+        "text": "Um, I'm not sure that's the right file."
+      },
+      {
+        "sample_id": "independent-phrase-30",
+        "label_id": 30,
+        "label": "epistemic_certainty",
+        "text": "I know for certain the key is upstairs."
+      },
+      {
+        "sample_id": "independent-phrase-31",
+        "label_id": 31,
+        "label": "boasting_bragging",
+        "text": "I built the fastest rover in the whole league."
+      },
+      {
+        "sample_id": "independent-phrase-32",
+        "label_id": 32,
+        "label": "apathy_indifference",
+        "text": "Whatever. I don't care what they decide."
+      },
+      {
+        "sample_id": "independent-phrase-33",
+        "label_id": 33,
+        "label": "boredom_weariness",
+        "text": "Another hour of waiting? This is exhausting."
+      },
+      {
+        "sample_id": "independent-phrase-34",
+        "label_id": 34,
+        "label": "suspicion_distrust",
+        "text": "I don't trust his story about the ledger."
+      },
+      {
+        "sample_id": "independent-phrase-35",
+        "label_id": 35,
+        "label": "gossip_rumor",
+        "text": "I heard a rumor that the captain resigned."
+      },
+      {
+        "sample_id": "independent-phrase-36",
+        "label_id": 36,
+        "label": "nonsense_incoherent",
+        "text": "The moon tastes square and the clock is singing blue."
+      },
+      {
+        "sample_id": "independent-phrase-37",
+        "label_id": 37,
+        "label": "emotional_sad",
+        "text": "I feel deeply sad about losing our home."
+      },
+      {
+        "sample_id": "independent-phrase-38",
+        "label_id": 38,
+        "label": "emotional_anger_frustration",
+        "text": "I'm furious that you deleted my work."
+      },
+      {
+        "sample_id": "independent-phrase-39",
+        "label_id": 39,
+        "label": "emotional_joy_celebration",
+        "text": "We did it! The whole team made it!"
+      },
+      {
+        "sample_id": "independent-phrase-40",
+        "label_id": 40,
+        "label": "emotional_fear_anxiety",
+        "text": "I'm scared the storm will trap us here."
+      },
+      {
+        "sample_id": "independent-phrase-41",
+        "label_id": 41,
+        "label": "emotional_surprise_shock",
+        "text": "What?! The quiet intern won the tournament?"
+      },
+      {
+        "sample_id": "independent-phrase-42",
+        "label_id": 42,
+        "label": "emotional_disgust_contempt",
+        "text": "That smell is revolting; get it away from me."
+      },
+      {
+        "sample_id": "independent-phrase-43",
+        "label_id": 43,
+        "label": "emotional_pride_triumph",
+        "text": "I won the championship, and I earned every point."
+      },
+      {
+        "sample_id": "independent-phrase-44",
+        "label_id": 44,
+        "label": "emotional_relief_comfort",
+        "text": "It's over now; you can finally breathe."
+      },
+      {
+        "sample_id": "independent-phrase-45",
+        "label_id": 45,
+        "label": "emotional_admiration",
+        "text": "Your patience and skill are truly remarkable."
+      },
+      {
+        "sample_id": "independent-phrase-46",
+        "label_id": 46,
+        "label": "emotional_amusement",
+        "text": "That tiny dragon stealing socks is hilarious."
+      },
+      {
+        "sample_id": "independent-phrase-47",
+        "label_id": 47,
+        "label": "emotional_annoyance",
+        "text": "Stop tapping the desk; it's driving me mad."
+      },
+      {
+        "sample_id": "independent-phrase-48",
+        "label_id": 48,
+        "label": "emotional_approval",
+        "text": "I approve of the revised schedule."
+      },
+      {
+        "sample_id": "independent-phrase-49",
+        "label_id": 49,
+        "label": "emotional_caring",
+        "text": "I brought soup because I know you're unwell."
+      },
+      {
+        "sample_id": "independent-phrase-50",
+        "label_id": 50,
+        "label": "emotional_curiosity",
+        "text": "How does this old engine work?"
+      },
+      {
+        "sample_id": "independent-phrase-51",
+        "label_id": 51,
+        "label": "emotional_desire",
+        "text": "I want to see the northern lights someday."
+      },
+      {
+        "sample_id": "independent-phrase-52",
+        "label_id": 52,
+        "label": "emotional_disappointment",
+        "text": "I expected better, and this result disappoints me."
+      },
+      {
+        "sample_id": "independent-phrase-53",
+        "label_id": 53,
+        "label": "emotional_disapproval",
+        "text": "That was unfair, and I don't support it."
+      },
+      {
+        "sample_id": "independent-phrase-54",
+        "label_id": 54,
+        "label": "emotional_embarrassment",
+        "text": "I tripped in front of everyone; I'm mortified."
+      },
+      {
+        "sample_id": "independent-phrase-55",
+        "label_id": 55,
+        "label": "emotional_excitement",
+        "text": "We leave in five minutesâthis is so exciting!"
+      },
+      {
+        "sample_id": "independent-phrase-56",
+        "label_id": 56,
+        "label": "emotional_grief",
+        "text": "I miss my grandfather terribly; he raised me."
+      },
+      {
+        "sample_id": "independent-phrase-57",
+        "label_id": 57,
+        "label": "emotional_love",
+        "text": "I love you, and I want us to stay together."
+      },
+      {
+        "sample_id": "independent-phrase-58",
+        "label_id": 58,
+        "label": "emotional_nervousness",
+        "text": "I'm nervous about speaking in front of them."
+      },
+      {
+        "sample_id": "independent-phrase-59",
+        "label_id": 59,
+        "label": "emotional_optimism",
+        "text": "I think we'll find a solution by morning."
+      },
+      {
+        "sample_id": "independent-phrase-60",
+        "label_id": 60,
+        "label": "emotional_realization",
+        "text": "Oh, now I see why the signal kept dropping."
+      },
+      {
+        "sample_id": "independent-phrase-61",
+        "label_id": 61,
+        "label": "emotional_remorse",
+        "text": "I regret lying about where I was."
+      },
+      {
+        "sample_id": "independent-phrase-62",
+        "label_id": 62,
+        "label": "emotional_neutral",
+        "text": "The report contains three sections and a chart."
+      },
+      {
+        "sample_id": "independent-phrase-63",
+        "label_id": 63,
+        "label": "emotional_jealousy_envy",
+        "text": "I'm jealous that she got the role I wanted."
+      },
+      {
+        "sample_id": "independent-phrase-64",
+        "label_id": 64,
+        "label": "emotional_nostalgia_longing",
+        "text": "I still long for those summers by the lake."
+      },
+      {
+        "sample_id": "independent-conversation-00",
+        "label_id": 9,
+        "label": "self_correction_retraction",
+        "text": "Retract that; I meant the west door, not the roof."
+      },
+      {
+        "sample_id": "independent-conversation-01",
+        "label_id": 2,
+        "label": "sarcasm_irony",
+        "text": "Because the tooltip said “mostly harmless,” which is gamer for run."
+      },
+      {
+        "sample_id": "independent-conversation-02",
+        "label_id": 40,
+        "label": "emotional_fear_anxiety",
+        "text": "Copy. I am not donating my neural stack today."
+      },
+      {
+        "sample_id": "independent-conversation-03",
+        "label_id": 9,
+        "label": "self_correction_retraction",
+        "text": "Wait, no—Mira is down. Use the phoenix draught on her first."
+      },
+      {
+        "sample_id": "independent-conversation-04",
+        "label_id": 8,
+        "label": "apology_statement",
+        "text": "Fair. I should have checked the support cables."
+      },
+      {
+        "sample_id": "independent-conversation-05",
+        "label_id": 29,
+        "label": "hesitation_uncertainty",
+        "text": "Yeah, maybe “strong” is better than “perfect.”"
+      },
+      {
+        "sample_id": "independent-conversation-06",
+        "label_id": 21,
+        "label": "command_imperative",
+        "text": "Then seal the inner hatch and give me thirty seconds."
+      },
+      {
+        "sample_id": "independent-conversation-07",
+        "label_id": 12,
+        "label": "advice_suggestion",
+        "text": "That distinction matters. Ask her directly before we accuse her."
+      },
+      {
+        "sample_id": "independent-conversation-08",
+        "label_id": 9,
+        "label": "self_correction_retraction",
+        "text": "True. I should verify it before repeating it."
+      },
+      {
+        "sample_id": "independent-conversation-09",
+        "label_id": 64,
+        "label": "emotional_nostalgia_longing",
+        "text": "Yeah. We spent every rainy Friday there."
+      },
+      {
+        "sample_id": "independent-conversation-10",
+        "label_id": 24,
+        "label": "gratitude_appreciation",
+        "text": "Deal. And thanks for trusting me with it."
+      },
+      {
+        "sample_id": "independent-conversation-11",
+        "label_id": 29,
+        "label": "hesitation_uncertainty",
+        "text": "No, I guessed from the repeated symbols. I might be wrong."
+      },
+      {
+        "sample_id": "independent-conversation-12",
+        "label_id": 44,
+        "label": "emotional_relief_comfort",
+        "text": "No, but I found an autosave from yesterday."
+      },
+      {
+        "sample_id": "independent-conversation-13",
+        "label_id": 16,
+        "label": "acceptance_agreement",
+        "text": "That sounds fair to me."
+      },
+      {
+        "sample_id": "independent-conversation-14",
+        "label_id": 45,
+        "label": "emotional_admiration",
+        "text": "That is exactly the kind of engineering I admire."
+      },
+      {
+        "sample_id": "independent-hard-multi-00",
+        "label_id": 2,
+        "label": "sarcasm_irony",
+        "text": "Oh, amazing, the door locked again. Exactly the feature I wanted."
+      },
+      {
+        "sample_id": "independent-hard-multi-01",
+        "label_id": 45,
+        "label": "emotional_admiration",
+        "text": "ngl that boss was kinda cracked lol"
+      },
+      {
+        "sample_id": "independent-hard-multi-01",
+        "label_id": 47,
+        "label": "emotional_annoyance",
+        "text": "ngl that boss was kinda cracked lol"
+      },
+      {
+        "sample_id": "independent-hard-multi-02",
+        "label_id": 11,
+        "label": "warning_alert",
+        "text": "The quine slipped through ICE; our blackwall is compromised."
+      },
+      {
+        "sample_id": "independent-hard-multi-03",
+        "label_id": 9,
+        "label": "self_correction_retraction",
+        "text": "I cast ward, then dashed behind the paladin—my bad, I forgot the trap."
+      },
+      {
+        "sample_id": "independent-hard-multi-03",
+        "label_id": 61,
+        "label": "emotional_remorse",
+        "text": "I cast ward, then dashed behind the paladin—my bad, I forgot the trap."
+      },
+      {
+        "sample_id": "independent-hard-multi-04",
+        "label_id": 27,
+        "label": "speculation_hypothesis",
+        "text": "Her argument is cogent, albeit predicated on a rather tendentious reading of the treaty."
+      },
+      {
+        "sample_id": "independent-hard-multi-05",
+        "label_id": 9,
+        "label": "self_correction_retraction",
+        "text": "Wait, no, I can go—actually, please stay until the sirens stop."
+      },
+      {
+        "sample_id": "independent-hard-multi-05",
+        "label_id": 19,
+        "label": "plea_help",
+        "text": "Wait, no, I can go—actually, please stay until the sirens stop."
+      },
+      {
+        "sample_id": "independent-hard-multi-06",
+        "label_id": 34,
+        "label": "suspicion_distrust",
+        "text": "brb, the shard is sus; did you loot the medkit?"
+      },
+      {
+        "sample_id": "independent-hard-multi-06",
+        "label_id": 10,
+        "label": "question_inquiry",
+        "text": "brb, the shard is sus; did you loot the medkit?"
+      },
+      {
+        "sample_id": "independent-hard-multi-07",
+        "label_id": 48,
+        "label": "emotional_approval",
+        "text": "I am not angry. I am simply documenting every “helpful” change you made."
+      },
+      {
+        "sample_id": "independent-hard-multi-07",
+        "label_id": 2,
+        "label": "sarcasm_irony",
+        "text": "I am not angry. I am simply documenting every “helpful” change you made."
+      },
+      {
+        "sample_id": "independent-hard-multi-08",
+        "label_id": 12,
+        "label": "advice_suggestion",
+        "text": "The readings are inconclusive; we should defer judgment until the second assay."
+      },
+      {
+        "sample_id": "independent-hard-multi-08",
+        "label_id": 29,
+        "label": "hesitation_uncertainty",
+        "text": "The readings are inconclusive; we should defer judgment until the second assay."
+      },
+      {
+        "sample_id": "independent-hard-multi-09",
+        "label_id": 52,
+        "label": "emotional_disappointment",
+        "text": "I missed the exit lol—welp, guess we are taking the scenic route."
+      },
+      {
+        "sample_id": "independent-hard-multi-09",
+        "label_id": 47,
+        "label": "emotional_annoyance",
+        "text": "I missed the exit lol—welp, guess we are taking the scenic route."
+      },
+      {
+        "sample_id": "independent-hard-multi-10",
+        "label_id": 1,
+        "label": "insult_provocation",
+        "text": "You absolute muppet, that was a brilliant save."
+      },
+      {
+        "sample_id": "independent-hard-multi-10",
+        "label_id": 45,
+        "label": "emotional_admiration",
+        "text": "You absolute muppet, that was a brilliant save."
+      },
+      {
+        "sample_id": "independent-hard-multi-11",
+        "label_id": 34,
+        "label": "suspicion_distrust",
+        "text": "She said “fine,” then archived the whole team chat."
+      },
+      {
+        "sample_id": "independent-hard-multi-11",
+        "label_id": 28,
+        "label": "confusion_misunderstanding",
+        "text": "She said “fine,” then archived the whole team chat."
+      }
+    ],
+    "label_confusions": []
+  },
+  "by_kind_and_target_cardinality": {
+    "phrase.single_target": {
+      "sample_count": 68,
+      "per_label": {
+        "0": {
+          "label": "threat_intimidation",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "1": {
+          "label": "insult_provocation",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "2": {
+          "label": "sarcasm_irony",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "3": {
+          "label": "deception_lie",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "4": {
+          "label": "defiance_rebellion",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "5": {
+          "label": "compliment",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "6": {
+          "label": "flirting",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "7": {
+          "label": "condolence_sympathy",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "8": {
+          "label": "apology_statement",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "9": {
+          "label": "self_correction_retraction",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "10": {
+          "label": "question_inquiry",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "11": {
+          "label": "warning_alert",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "12": {
+          "label": "advice_suggestion",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "13": {
+          "label": "info_data",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "label": "bribery_corruption",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "label": "negotiation_trade",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "label": "acceptance_agreement",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "17": {
+          "label": "rejection_disagreement",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "18": {
+          "label": "resignation_surrender",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "19": {
+          "label": "plea_help",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "20": {
+          "label": "permission_consent",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "21": {
+          "label": "command_imperative",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "22": {
+          "label": "demand_claim",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "23": {
+          "label": "greeting_farewell",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "label": "gratitude_appreciation",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "label": "encouragement_support",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "26": {
+          "label": "accusation_blame",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "27": {
+          "label": "speculation_hypothesis",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "28": {
+          "label": "confusion_misunderstanding",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "29": {
+          "label": "hesitation_uncertainty",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "30": {
+          "label": "epistemic_certainty",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "31": {
+          "label": "boasting_bragging",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "32": {
+          "label": "apathy_indifference",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "33": {
+          "label": "boredom_weariness",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "34": {
+          "label": "suspicion_distrust",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "35": {
+          "label": "gossip_rumor",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "36": {
+          "label": "nonsense_incoherent",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "37": {
+          "label": "emotional_sad",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "38": {
+          "label": "emotional_anger_frustration",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "39": {
+          "label": "emotional_joy_celebration",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "40": {
+          "label": "emotional_fear_anxiety",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "41": {
+          "label": "emotional_surprise_shock",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "42": {
+          "label": "emotional_disgust_contempt",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "43": {
+          "label": "emotional_pride_triumph",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "44": {
+          "label": "emotional_relief_comfort",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "45": {
+          "label": "emotional_admiration",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "46": {
+          "label": "emotional_amusement",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "47": {
+          "label": "emotional_annoyance",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "48": {
+          "label": "emotional_approval",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "49": {
+          "label": "emotional_caring",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "50": {
+          "label": "emotional_curiosity",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "51": {
+          "label": "emotional_desire",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "52": {
+          "label": "emotional_disappointment",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "53": {
+          "label": "emotional_disapproval",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "54": {
+          "label": "emotional_embarrassment",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "55": {
+          "label": "emotional_excitement",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "56": {
+          "label": "emotional_grief",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "57": {
+          "label": "emotional_love",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "58": {
+          "label": "emotional_nervousness",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "59": {
+          "label": "emotional_optimism",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "60": {
+          "label": "emotional_realization",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "61": {
+          "label": "emotional_remorse",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "62": {
+          "label": "emotional_neutral",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "63": {
+          "label": "emotional_jealousy_envy",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "64": {
+          "label": "emotional_nostalgia_longing",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.0,
+      "micro_precision": 0.0,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "exact_match_accuracy": 0.0,
+      "multilabel_subset_accuracy": 0.0,
+      "hamming_loss": 0.015384615384615385,
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "sample_id": "independent-phrase-00",
+          "label_id": 0,
+          "label": "threat_intimidation",
+          "text": "Back away or I will make you regret this."
+        },
+        {
+          "sample_id": "independent-phrase-01",
+          "label_id": 1,
+          "label": "insult_provocation",
+          "text": "Keep talking and see what happens, genius."
+        },
+        {
+          "sample_id": "independent-phrase-02",
+          "label_id": 2,
+          "label": "sarcasm_irony",
+          "text": "Oh, brilliant planâwhat could possibly go wrong?"
+        },
+        {
+          "sample_id": "independent-phrase-03",
+          "label_id": 3,
+          "label": "deception_lie",
+          "text": "I never touched the missing credits, honestly."
+        },
+        {
+          "sample_id": "independent-phrase-04",
+          "label_id": 4,
+          "label": "defiance_rebellion",
+          "text": "You can't make me follow that order."
+        },
+        {
+          "sample_id": "independent-phrase-05",
+          "label_id": 5,
+          "label": "compliment",
+          "text": "You handled that beautifully; thank you."
+        },
+        {
+          "sample_id": "independent-phrase-06",
+          "label_id": 6,
+          "label": "flirting",
+          "text": "You look lovely tonight, want to get coffee?"
+        },
+        {
+          "sample_id": "independent-phrase-07",
+          "label_id": 7,
+          "label": "condolence_sympathy",
+          "text": "I'm so sorry your sister is ill."
+        },
+        {
+          "sample_id": "independent-phrase-08",
+          "label_id": 8,
+          "label": "apology_statement",
+          "text": "I shouldn't have snapped at you; I apologize."
+        },
+        {
+          "sample_id": "independent-phrase-09",
+          "label_id": 9,
+          "label": "self_correction_retraction",
+          "text": "Wait, I meant Tuesday, not Thursday."
+        },
+        {
+          "sample_id": "independent-phrase-10",
+          "label_id": 10,
+          "label": "question_inquiry",
+          "text": "Where did you put the spare key?"
+        },
+        {
+          "sample_id": "independent-phrase-11",
+          "label_id": 11,
+          "label": "warning_alert",
+          "text": "Watch out, the floor is slippery."
+        },
+        {
+          "sample_id": "independent-phrase-12",
+          "label_id": 12,
+          "label": "advice_suggestion",
+          "text": "You could try restarting the router."
+        },
+        {
+          "sample_id": "independent-phrase-13",
+          "label_id": 13,
+          "label": "info_data",
+          "text": "The train leaves at 6:40 from platform four."
+        },
+        {
+          "sample_id": "independent-phrase-14",
+          "label_id": 14,
+          "label": "bribery_corruption",
+          "text": "Pay me and I'll make the inspection disappear."
+        },
+        {
+          "sample_id": "independent-phrase-15",
+          "label_id": 15,
+          "label": "negotiation_trade",
+          "text": "I'll trade my map for your medicine."
+        },
+        {
+          "sample_id": "independent-phrase-16",
+          "label_id": 16,
+          "label": "acceptance_agreement",
+          "text": "That sounds fair; we have a deal."
+        },
+        {
+          "sample_id": "independent-phrase-17",
+          "label_id": 17,
+          "label": "rejection_disagreement",
+          "text": "No, I disagree with that conclusion."
+        },
+        {
+          "sample_id": "independent-phrase-18",
+          "label_id": 18,
+          "label": "resignation_surrender",
+          "text": "Fine, I give up. Take the room."
+        },
+        {
+          "sample_id": "independent-phrase-19",
+          "label_id": 19,
+          "label": "plea_help",
+          "text": "Please, can you help me get home?"
+        },
+        {
+          "sample_id": "independent-phrase-20",
+          "label_id": 20,
+          "label": "permission_consent",
+          "text": "You have my permission to use the car."
+        },
+        {
+          "sample_id": "independent-phrase-21",
+          "label_id": 21,
+          "label": "command_imperative",
+          "text": "Close the door and sit down."
+        },
+        {
+          "sample_id": "independent-phrase-22",
+          "label_id": 22,
+          "label": "demand_claim",
+          "text": "This seat belongs to me; give it back."
+        },
+        {
+          "sample_id": "independent-phrase-23",
+          "label_id": 23,
+          "label": "greeting_farewell",
+          "text": "Hi there, see you tomorrow!"
+        },
+        {
+          "sample_id": "independent-phrase-24",
+          "label_id": 24,
+          "label": "gratitude_appreciation",
+          "text": "Thanks for staying late to help."
+        },
+        {
+          "sample_id": "independent-phrase-25",
+          "label_id": 25,
+          "label": "encouragement_support",
+          "text": "You've got this; take it one step at a time."
+        },
+        {
+          "sample_id": "independent-phrase-26",
+          "label_id": 26,
+          "label": "accusation_blame",
+          "text": "You caused this mess by ignoring the warning."
+        },
+        {
+          "sample_id": "independent-phrase-27",
+          "label_id": 27,
+          "label": "speculation_hypothesis",
+          "text": "Maybe the lights failed because of the storm."
+        },
+        {
+          "sample_id": "independent-phrase-28",
+          "label_id": 28,
+          "label": "confusion_misunderstanding",
+          "text": "I thought you meant the west entrance."
+        },
+        {
+          "sample_id": "independent-phrase-29",
+          "label_id": 29,
+          "label": "hesitation_uncertainty",
+          "text": "Um, I'm not sure that's the right file."
+        },
+        {
+          "sample_id": "independent-phrase-30",
+          "label_id": 30,
+          "label": "epistemic_certainty",
+          "text": "I know for certain the key is upstairs."
+        },
+        {
+          "sample_id": "independent-phrase-31",
+          "label_id": 31,
+          "label": "boasting_bragging",
+          "text": "I built the fastest rover in the whole league."
+        },
+        {
+          "sample_id": "independent-phrase-32",
+          "label_id": 32,
+          "label": "apathy_indifference",
+          "text": "Whatever. I don't care what they decide."
+        },
+        {
+          "sample_id": "independent-phrase-33",
+          "label_id": 33,
+          "label": "boredom_weariness",
+          "text": "Another hour of waiting? This is exhausting."
+        },
+        {
+          "sample_id": "independent-phrase-34",
+          "label_id": 34,
+          "label": "suspicion_distrust",
+          "text": "I don't trust his story about the ledger."
+        },
+        {
+          "sample_id": "independent-phrase-35",
+          "label_id": 35,
+          "label": "gossip_rumor",
+          "text": "I heard a rumor that the captain resigned."
+        },
+        {
+          "sample_id": "independent-phrase-36",
+          "label_id": 36,
+          "label": "nonsense_incoherent",
+          "text": "The moon tastes square and the clock is singing blue."
+        },
+        {
+          "sample_id": "independent-phrase-37",
+          "label_id": 37,
+          "label": "emotional_sad",
+          "text": "I feel deeply sad about losing our home."
+        },
+        {
+          "sample_id": "independent-phrase-38",
+          "label_id": 38,
+          "label": "emotional_anger_frustration",
+          "text": "I'm furious that you deleted my work."
+        },
+        {
+          "sample_id": "independent-phrase-39",
+          "label_id": 39,
+          "label": "emotional_joy_celebration",
+          "text": "We did it! The whole team made it!"
+        },
+        {
+          "sample_id": "independent-phrase-40",
+          "label_id": 40,
+          "label": "emotional_fear_anxiety",
+          "text": "I'm scared the storm will trap us here."
+        },
+        {
+          "sample_id": "independent-phrase-41",
+          "label_id": 41,
+          "label": "emotional_surprise_shock",
+          "text": "What?! The quiet intern won the tournament?"
+        },
+        {
+          "sample_id": "independent-phrase-42",
+          "label_id": 42,
+          "label": "emotional_disgust_contempt",
+          "text": "That smell is revolting; get it away from me."
+        },
+        {
+          "sample_id": "independent-phrase-43",
+          "label_id": 43,
+          "label": "emotional_pride_triumph",
+          "text": "I won the championship, and I earned every point."
+        },
+        {
+          "sample_id": "independent-phrase-44",
+          "label_id": 44,
+          "label": "emotional_relief_comfort",
+          "text": "It's over now; you can finally breathe."
+        },
+        {
+          "sample_id": "independent-phrase-45",
+          "label_id": 45,
+          "label": "emotional_admiration",
+          "text": "Your patience and skill are truly remarkable."
+        },
+        {
+          "sample_id": "independent-phrase-46",
+          "label_id": 46,
+          "label": "emotional_amusement",
+          "text": "That tiny dragon stealing socks is hilarious."
+        },
+        {
+          "sample_id": "independent-phrase-47",
+          "label_id": 47,
+          "label": "emotional_annoyance",
+          "text": "Stop tapping the desk; it's driving me mad."
+        },
+        {
+          "sample_id": "independent-phrase-48",
+          "label_id": 48,
+          "label": "emotional_approval",
+          "text": "I approve of the revised schedule."
+        },
+        {
+          "sample_id": "independent-phrase-49",
+          "label_id": 49,
+          "label": "emotional_caring",
+          "text": "I brought soup because I know you're unwell."
+        },
+        {
+          "sample_id": "independent-phrase-50",
+          "label_id": 50,
+          "label": "emotional_curiosity",
+          "text": "How does this old engine work?"
+        },
+        {
+          "sample_id": "independent-phrase-51",
+          "label_id": 51,
+          "label": "emotional_desire",
+          "text": "I want to see the northern lights someday."
+        },
+        {
+          "sample_id": "independent-phrase-52",
+          "label_id": 52,
+          "label": "emotional_disappointment",
+          "text": "I expected better, and this result disappoints me."
+        },
+        {
+          "sample_id": "independent-phrase-53",
+          "label_id": 53,
+          "label": "emotional_disapproval",
+          "text": "That was unfair, and I don't support it."
+        },
+        {
+          "sample_id": "independent-phrase-54",
+          "label_id": 54,
+          "label": "emotional_embarrassment",
+          "text": "I tripped in front of everyone; I'm mortified."
+        },
+        {
+          "sample_id": "independent-phrase-55",
+          "label_id": 55,
+          "label": "emotional_excitement",
+          "text": "We leave in five minutesâthis is so exciting!"
+        },
+        {
+          "sample_id": "independent-phrase-56",
+          "label_id": 56,
+          "label": "emotional_grief",
+          "text": "I miss my grandfather terribly; he raised me."
+        },
+        {
+          "sample_id": "independent-phrase-57",
+          "label_id": 57,
+          "label": "emotional_love",
+          "text": "I love you, and I want us to stay together."
+        },
+        {
+          "sample_id": "independent-phrase-58",
+          "label_id": 58,
+          "label": "emotional_nervousness",
+          "text": "I'm nervous about speaking in front of them."
+        },
+        {
+          "sample_id": "independent-phrase-59",
+          "label_id": 59,
+          "label": "emotional_optimism",
+          "text": "I think we'll find a solution by morning."
+        },
+        {
+          "sample_id": "independent-phrase-60",
+          "label_id": 60,
+          "label": "emotional_realization",
+          "text": "Oh, now I see why the signal kept dropping."
+        },
+        {
+          "sample_id": "independent-phrase-61",
+          "label_id": 61,
+          "label": "emotional_remorse",
+          "text": "I regret lying about where I was."
+        },
+        {
+          "sample_id": "independent-phrase-62",
+          "label_id": 62,
+          "label": "emotional_neutral",
+          "text": "The report contains three sections and a chart."
+        },
+        {
+          "sample_id": "independent-phrase-63",
+          "label_id": 63,
+          "label": "emotional_jealousy_envy",
+          "text": "I'm jealous that she got the role I wanted."
+        },
+        {
+          "sample_id": "independent-phrase-64",
+          "label_id": 64,
+          "label": "emotional_nostalgia_longing",
+          "text": "I still long for those summers by the lake."
+        },
+        {
+          "sample_id": "independent-hard-multi-00",
+          "label_id": 2,
+          "label": "sarcasm_irony",
+          "text": "Oh, amazing, the door locked again. Exactly the feature I wanted."
+        },
+        {
+          "sample_id": "independent-hard-multi-02",
+          "label_id": 11,
+          "label": "warning_alert",
+          "text": "The quine slipped through ICE; our blackwall is compromised."
+        },
+        {
+          "sample_id": "independent-hard-multi-04",
+          "label_id": 27,
+          "label": "speculation_hypothesis",
+          "text": "Her argument is cogent, albeit predicated on a rather tendentious reading of the treaty."
+        }
+      ],
+      "label_confusions": []
+    },
+    "phrase.multitarget": {
+      "sample_count": 9,
+      "per_label": {
+        "0": {
+          "label": "threat_intimidation",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "1": {
+          "label": "insult_provocation",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "2": {
+          "label": "sarcasm_irony",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "3": {
+          "label": "deception_lie",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "4": {
+          "label": "defiance_rebellion",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "5": {
+          "label": "compliment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "6": {
+          "label": "flirting",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "7": {
+          "label": "condolence_sympathy",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "8": {
+          "label": "apology_statement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "9": {
+          "label": "self_correction_retraction",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "10": {
+          "label": "question_inquiry",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "11": {
+          "label": "warning_alert",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "12": {
+          "label": "advice_suggestion",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "13": {
+          "label": "info_data",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "label": "bribery_corruption",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "label": "negotiation_trade",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "label": "acceptance_agreement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "17": {
+          "label": "rejection_disagreement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "18": {
+          "label": "resignation_surrender",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "19": {
+          "label": "plea_help",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "20": {
+          "label": "permission_consent",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "21": {
+          "label": "command_imperative",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "22": {
+          "label": "demand_claim",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "23": {
+          "label": "greeting_farewell",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "label": "gratitude_appreciation",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "label": "encouragement_support",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "26": {
+          "label": "accusation_blame",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "27": {
+          "label": "speculation_hypothesis",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "28": {
+          "label": "confusion_misunderstanding",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "29": {
+          "label": "hesitation_uncertainty",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "30": {
+          "label": "epistemic_certainty",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "31": {
+          "label": "boasting_bragging",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "32": {
+          "label": "apathy_indifference",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "33": {
+          "label": "boredom_weariness",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "34": {
+          "label": "suspicion_distrust",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "35": {
+          "label": "gossip_rumor",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "36": {
+          "label": "nonsense_incoherent",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "37": {
+          "label": "emotional_sad",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "38": {
+          "label": "emotional_anger_frustration",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "39": {
+          "label": "emotional_joy_celebration",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "40": {
+          "label": "emotional_fear_anxiety",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "41": {
+          "label": "emotional_surprise_shock",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "42": {
+          "label": "emotional_disgust_contempt",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "43": {
+          "label": "emotional_pride_triumph",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "44": {
+          "label": "emotional_relief_comfort",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "45": {
+          "label": "emotional_admiration",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "46": {
+          "label": "emotional_amusement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "47": {
+          "label": "emotional_annoyance",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "48": {
+          "label": "emotional_approval",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "49": {
+          "label": "emotional_caring",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "50": {
+          "label": "emotional_curiosity",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "51": {
+          "label": "emotional_desire",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "52": {
+          "label": "emotional_disappointment",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "53": {
+          "label": "emotional_disapproval",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "54": {
+          "label": "emotional_embarrassment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "55": {
+          "label": "emotional_excitement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "56": {
+          "label": "emotional_grief",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "57": {
+          "label": "emotional_love",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "58": {
+          "label": "emotional_nervousness",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "59": {
+          "label": "emotional_optimism",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "60": {
+          "label": "emotional_realization",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "61": {
+          "label": "emotional_remorse",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "62": {
+          "label": "emotional_neutral",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "63": {
+          "label": "emotional_jealousy_envy",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "64": {
+          "label": "emotional_nostalgia_longing",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.0,
+      "micro_precision": 0.0,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "exact_match_accuracy": 0.0,
+      "multilabel_subset_accuracy": 0.0,
+      "hamming_loss": 0.03076923076923077,
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "sample_id": "independent-hard-multi-01",
+          "label_id": 45,
+          "label": "emotional_admiration",
+          "text": "ngl that boss was kinda cracked lol"
+        },
+        {
+          "sample_id": "independent-hard-multi-01",
+          "label_id": 47,
+          "label": "emotional_annoyance",
+          "text": "ngl that boss was kinda cracked lol"
+        },
+        {
+          "sample_id": "independent-hard-multi-03",
+          "label_id": 9,
+          "label": "self_correction_retraction",
+          "text": "I cast ward, then dashed behind the paladin—my bad, I forgot the trap."
+        },
+        {
+          "sample_id": "independent-hard-multi-03",
+          "label_id": 61,
+          "label": "emotional_remorse",
+          "text": "I cast ward, then dashed behind the paladin—my bad, I forgot the trap."
+        },
+        {
+          "sample_id": "independent-hard-multi-05",
+          "label_id": 9,
+          "label": "self_correction_retraction",
+          "text": "Wait, no, I can go—actually, please stay until the sirens stop."
+        },
+        {
+          "sample_id": "independent-hard-multi-05",
+          "label_id": 19,
+          "label": "plea_help",
+          "text": "Wait, no, I can go—actually, please stay until the sirens stop."
+        },
+        {
+          "sample_id": "independent-hard-multi-06",
+          "label_id": 34,
+          "label": "suspicion_distrust",
+          "text": "brb, the shard is sus; did you loot the medkit?"
+        },
+        {
+          "sample_id": "independent-hard-multi-06",
+          "label_id": 10,
+          "label": "question_inquiry",
+          "text": "brb, the shard is sus; did you loot the medkit?"
+        },
+        {
+          "sample_id": "independent-hard-multi-07",
+          "label_id": 48,
+          "label": "emotional_approval",
+          "text": "I am not angry. I am simply documenting every “helpful” change you made."
+        },
+        {
+          "sample_id": "independent-hard-multi-07",
+          "label_id": 2,
+          "label": "sarcasm_irony",
+          "text": "I am not angry. I am simply documenting every “helpful” change you made."
+        },
+        {
+          "sample_id": "independent-hard-multi-08",
+          "label_id": 12,
+          "label": "advice_suggestion",
+          "text": "The readings are inconclusive; we should defer judgment until the second assay."
+        },
+        {
+          "sample_id": "independent-hard-multi-08",
+          "label_id": 29,
+          "label": "hesitation_uncertainty",
+          "text": "The readings are inconclusive; we should defer judgment until the second assay."
+        },
+        {
+          "sample_id": "independent-hard-multi-09",
+          "label_id": 52,
+          "label": "emotional_disappointment",
+          "text": "I missed the exit lol—welp, guess we are taking the scenic route."
+        },
+        {
+          "sample_id": "independent-hard-multi-09",
+          "label_id": 47,
+          "label": "emotional_annoyance",
+          "text": "I missed the exit lol—welp, guess we are taking the scenic route."
+        },
+        {
+          "sample_id": "independent-hard-multi-10",
+          "label_id": 1,
+          "label": "insult_provocation",
+          "text": "You absolute muppet, that was a brilliant save."
+        },
+        {
+          "sample_id": "independent-hard-multi-10",
+          "label_id": 45,
+          "label": "emotional_admiration",
+          "text": "You absolute muppet, that was a brilliant save."
+        },
+        {
+          "sample_id": "independent-hard-multi-11",
+          "label_id": 34,
+          "label": "suspicion_distrust",
+          "text": "She said “fine,” then archived the whole team chat."
+        },
+        {
+          "sample_id": "independent-hard-multi-11",
+          "label_id": 28,
+          "label": "confusion_misunderstanding",
+          "text": "She said “fine,” then archived the whole team chat."
+        }
+      ],
+      "label_confusions": []
+    },
+    "conversation.single_target": {
+      "sample_count": 15,
+      "per_label": {
+        "0": {
+          "label": "threat_intimidation",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "1": {
+          "label": "insult_provocation",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "2": {
+          "label": "sarcasm_irony",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "3": {
+          "label": "deception_lie",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "4": {
+          "label": "defiance_rebellion",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "5": {
+          "label": "compliment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "6": {
+          "label": "flirting",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "7": {
+          "label": "condolence_sympathy",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "8": {
+          "label": "apology_statement",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "9": {
+          "label": "self_correction_retraction",
+          "support": 3,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "10": {
+          "label": "question_inquiry",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "11": {
+          "label": "warning_alert",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "12": {
+          "label": "advice_suggestion",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "13": {
+          "label": "info_data",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "label": "bribery_corruption",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "label": "negotiation_trade",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "label": "acceptance_agreement",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "17": {
+          "label": "rejection_disagreement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "18": {
+          "label": "resignation_surrender",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "19": {
+          "label": "plea_help",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "20": {
+          "label": "permission_consent",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "21": {
+          "label": "command_imperative",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "22": {
+          "label": "demand_claim",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "23": {
+          "label": "greeting_farewell",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "label": "gratitude_appreciation",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "label": "encouragement_support",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "26": {
+          "label": "accusation_blame",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "27": {
+          "label": "speculation_hypothesis",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "28": {
+          "label": "confusion_misunderstanding",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "29": {
+          "label": "hesitation_uncertainty",
+          "support": 2,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "30": {
+          "label": "epistemic_certainty",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "31": {
+          "label": "boasting_bragging",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "32": {
+          "label": "apathy_indifference",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "33": {
+          "label": "boredom_weariness",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "34": {
+          "label": "suspicion_distrust",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "35": {
+          "label": "gossip_rumor",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "36": {
+          "label": "nonsense_incoherent",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "37": {
+          "label": "emotional_sad",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "38": {
+          "label": "emotional_anger_frustration",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "39": {
+          "label": "emotional_joy_celebration",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "40": {
+          "label": "emotional_fear_anxiety",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "41": {
+          "label": "emotional_surprise_shock",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "42": {
+          "label": "emotional_disgust_contempt",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "43": {
+          "label": "emotional_pride_triumph",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "44": {
+          "label": "emotional_relief_comfort",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "45": {
+          "label": "emotional_admiration",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "46": {
+          "label": "emotional_amusement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "47": {
+          "label": "emotional_annoyance",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "48": {
+          "label": "emotional_approval",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "49": {
+          "label": "emotional_caring",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "50": {
+          "label": "emotional_curiosity",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "51": {
+          "label": "emotional_desire",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "52": {
+          "label": "emotional_disappointment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "53": {
+          "label": "emotional_disapproval",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "54": {
+          "label": "emotional_embarrassment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "55": {
+          "label": "emotional_excitement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "56": {
+          "label": "emotional_grief",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "57": {
+          "label": "emotional_love",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "58": {
+          "label": "emotional_nervousness",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "59": {
+          "label": "emotional_optimism",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "60": {
+          "label": "emotional_realization",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "61": {
+          "label": "emotional_remorse",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "62": {
+          "label": "emotional_neutral",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "63": {
+          "label": "emotional_jealousy_envy",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "64": {
+          "label": "emotional_nostalgia_longing",
+          "support": 1,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.0,
+      "micro_precision": 0.0,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "exact_match_accuracy": 0.0,
+      "multilabel_subset_accuracy": 0.0,
+      "hamming_loss": 0.015384615384615385,
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "sample_id": "independent-conversation-00",
+          "label_id": 9,
+          "label": "self_correction_retraction",
+          "text": "Retract that; I meant the west door, not the roof."
+        },
+        {
+          "sample_id": "independent-conversation-01",
+          "label_id": 2,
+          "label": "sarcasm_irony",
+          "text": "Because the tooltip said “mostly harmless,” which is gamer for run."
+        },
+        {
+          "sample_id": "independent-conversation-02",
+          "label_id": 40,
+          "label": "emotional_fear_anxiety",
+          "text": "Copy. I am not donating my neural stack today."
+        },
+        {
+          "sample_id": "independent-conversation-03",
+          "label_id": 9,
+          "label": "self_correction_retraction",
+          "text": "Wait, no—Mira is down. Use the phoenix draught on her first."
+        },
+        {
+          "sample_id": "independent-conversation-04",
+          "label_id": 8,
+          "label": "apology_statement",
+          "text": "Fair. I should have checked the support cables."
+        },
+        {
+          "sample_id": "independent-conversation-05",
+          "label_id": 29,
+          "label": "hesitation_uncertainty",
+          "text": "Yeah, maybe “strong” is better than “perfect.”"
+        },
+        {
+          "sample_id": "independent-conversation-06",
+          "label_id": 21,
+          "label": "command_imperative",
+          "text": "Then seal the inner hatch and give me thirty seconds."
+        },
+        {
+          "sample_id": "independent-conversation-07",
+          "label_id": 12,
+          "label": "advice_suggestion",
+          "text": "That distinction matters. Ask her directly before we accuse her."
+        },
+        {
+          "sample_id": "independent-conversation-08",
+          "label_id": 9,
+          "label": "self_correction_retraction",
+          "text": "True. I should verify it before repeating it."
+        },
+        {
+          "sample_id": "independent-conversation-09",
+          "label_id": 64,
+          "label": "emotional_nostalgia_longing",
+          "text": "Yeah. We spent every rainy Friday there."
+        },
+        {
+          "sample_id": "independent-conversation-10",
+          "label_id": 24,
+          "label": "gratitude_appreciation",
+          "text": "Deal. And thanks for trusting me with it."
+        },
+        {
+          "sample_id": "independent-conversation-11",
+          "label_id": 29,
+          "label": "hesitation_uncertainty",
+          "text": "No, I guessed from the repeated symbols. I might be wrong."
+        },
+        {
+          "sample_id": "independent-conversation-12",
+          "label_id": 44,
+          "label": "emotional_relief_comfort",
+          "text": "No, but I found an autosave from yesterday."
+        },
+        {
+          "sample_id": "independent-conversation-13",
+          "label_id": 16,
+          "label": "acceptance_agreement",
+          "text": "That sounds fair to me."
+        },
+        {
+          "sample_id": "independent-conversation-14",
+          "label_id": 45,
+          "label": "emotional_admiration",
+          "text": "That is exactly the kind of engineering I admire."
+        }
+      ],
+      "label_confusions": []
+    },
+    "conversation.multitarget": {
+      "sample_count": 0,
+      "per_label": {
+        "0": {
+          "label": "threat_intimidation",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "1": {
+          "label": "insult_provocation",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "2": {
+          "label": "sarcasm_irony",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "3": {
+          "label": "deception_lie",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "4": {
+          "label": "defiance_rebellion",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "5": {
+          "label": "compliment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "6": {
+          "label": "flirting",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "7": {
+          "label": "condolence_sympathy",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "8": {
+          "label": "apology_statement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "9": {
+          "label": "self_correction_retraction",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "10": {
+          "label": "question_inquiry",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "11": {
+          "label": "warning_alert",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "12": {
+          "label": "advice_suggestion",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "13": {
+          "label": "info_data",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "label": "bribery_corruption",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "label": "negotiation_trade",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "label": "acceptance_agreement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "17": {
+          "label": "rejection_disagreement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "18": {
+          "label": "resignation_surrender",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "19": {
+          "label": "plea_help",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "20": {
+          "label": "permission_consent",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "21": {
+          "label": "command_imperative",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "22": {
+          "label": "demand_claim",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "23": {
+          "label": "greeting_farewell",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "label": "gratitude_appreciation",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "label": "encouragement_support",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "26": {
+          "label": "accusation_blame",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "27": {
+          "label": "speculation_hypothesis",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "28": {
+          "label": "confusion_misunderstanding",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "29": {
+          "label": "hesitation_uncertainty",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "30": {
+          "label": "epistemic_certainty",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "31": {
+          "label": "boasting_bragging",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "32": {
+          "label": "apathy_indifference",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "33": {
+          "label": "boredom_weariness",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "34": {
+          "label": "suspicion_distrust",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "35": {
+          "label": "gossip_rumor",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "36": {
+          "label": "nonsense_incoherent",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "37": {
+          "label": "emotional_sad",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "38": {
+          "label": "emotional_anger_frustration",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "39": {
+          "label": "emotional_joy_celebration",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "40": {
+          "label": "emotional_fear_anxiety",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "41": {
+          "label": "emotional_surprise_shock",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "42": {
+          "label": "emotional_disgust_contempt",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "43": {
+          "label": "emotional_pride_triumph",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "44": {
+          "label": "emotional_relief_comfort",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "45": {
+          "label": "emotional_admiration",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "46": {
+          "label": "emotional_amusement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "47": {
+          "label": "emotional_annoyance",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "48": {
+          "label": "emotional_approval",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "49": {
+          "label": "emotional_caring",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "50": {
+          "label": "emotional_curiosity",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "51": {
+          "label": "emotional_desire",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "52": {
+          "label": "emotional_disappointment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "53": {
+          "label": "emotional_disapproval",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "54": {
+          "label": "emotional_embarrassment",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "55": {
+          "label": "emotional_excitement",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "56": {
+          "label": "emotional_grief",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "57": {
+          "label": "emotional_love",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "58": {
+          "label": "emotional_nervousness",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "59": {
+          "label": "emotional_optimism",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "60": {
+          "label": "emotional_realization",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "61": {
+          "label": "emotional_remorse",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "62": {
+          "label": "emotional_neutral",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "63": {
+          "label": "emotional_jealousy_envy",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "64": {
+          "label": "emotional_nostalgia_longing",
+          "support": 0,
+          "predicted_support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.0,
+      "micro_precision": 0.0,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "exact_match_accuracy": 0,
+      "multilabel_subset_accuracy": 0,
+      "hamming_loss": 0,
+      "false_positives": [],
+      "false_negatives": [],
+      "label_confusions": []
+    }
+  },
+  "human_review_export": {
+    "exported": 92,
+    "reviewed": 0,
+    "status": "candidate_export_only",
+    "target_per_label": 20,
+    "candidate_support_by_label": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 2,
+      "9": 6,
+      "10": 2,
+      "11": 2,
+      "12": 3,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 2,
+      "17": 1,
+      "18": 1,
+      "19": 2,
+      "20": 1,
+      "21": 2,
+      "22": 1,
+      "23": 1,
+      "24": 2,
+      "25": 1,
+      "26": 1,
+      "27": 2,
+      "28": 2,
+      "29": 4,
+      "30": 1,
+      "31": 1,
+      "32": 1,
+      "33": 1,
+      "34": 3,
+      "35": 1,
+      "36": 1,
+      "37": 1,
+      "38": 1,
+      "39": 1,
+      "40": 2,
+      "41": 1,
+      "42": 1,
+      "43": 1,
+      "44": 2,
+      "45": 4,
+      "46": 1,
+      "47": 3,
+      "48": 2,
+      "49": 1,
+      "50": 1,
+      "51": 1,
+      "52": 2,
+      "53": 1,
+      "54": 1,
+      "55": 1,
+      "56": 1,
+      "57": 1,
+      "58": 1,
+      "59": 1,
+      "60": 1,
+      "61": 2,
+      "62": 1,
+      "63": 1,
+      "64": 2
+    },
+    "labels_below_20_candidates": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ]
+  },
+  "human_review_export_path": "evaluation/human-review.jsonl",
+  "conversation_protocol": "only final visible turn and preceding context; future turns rejected"
+}

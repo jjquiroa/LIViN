@@ -1,0 +1,199 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-11-26T17:05:15.425338+00:00",
+  "status": "HARDWARE_VALIDATION_PENDING",
+  "overall": "NOT_PRODUCTION_READY",
+  "production_approved": false,
+  "verification_levels": {
+    "implemented": true,
+    "compiled": true,
+    "unit_tested": true,
+    "mock_tested": true,
+    "synthetic_trace_tested": true,
+    "failure_injection_tested": true,
+    "shutdown_recovery_tested": true,
+    "actual_hardware_tested": false,
+    "gpu_hardware_tested": false,
+    "tpu_hardware_tested": false,
+    "intended_production_models_tested": false,
+    "human_reviewed": false,
+    "production_approved": false
+  },
+  "readiness": {
+    "software": "SOFTWARE_READY",
+    "hardware": "PENDING_PHYSICAL_TEST_OR_RESOURCE_MEASUREMENTS",
+    "gpu": "PENDING_PHYSICAL_TEST_OR_RESOURCE_MEASUREMENTS",
+    "tpu": "PENDING_PHYSICAL_TEST_OR_RESOURCE_MEASUREMENTS",
+    "production_backend": "GPU",
+    "model": "PENDING_INTENDED_MODEL_TEST_OR_COMPATIBILITY",
+    "data_quality": "NOT_READY_HUMAN_QUALITY_EVIDENCE",
+    "backup": "PENDING_REMOTE_VERIFICATION",
+    "full_generation": "BLOCKED"
+  },
+  "test_totals": {
+    "dotnet_tests_passed": 59,
+    "python_tests_passed": 23
+  },
+  "evidence": {
+    "ledger_implementation": {
+      "implemented": true,
+      "runtime_evidence": false
+    },
+    "independent_evaluation_dataset": {
+      "implemented": true,
+      "examples": 92,
+      "all_65_labels": true
+    },
+    "human_review": {
+      "implemented": true,
+      "reviewed_samples": 0,
+      "passed": false
+    },
+    "unit_tests": {
+      "passed": true
+    },
+    "mock_tests": {
+      "passed": true
+    },
+    "release_build": {
+      "passed": true
+    },
+    "adaptive_scheduler": {
+      "implemented": true,
+      "integrated": true,
+      "passed": true,
+      "live_role_concurrency": true,
+      "shared_submission_window": true,
+      "stage_isolation": true,
+      "passed_tests": true,
+      "detail": "Generation uses adaptive role gates; bounded classification, verification and persistence workers are integrated. Queue capacities are independently configured per run; persistence worker concurrency remains one."
+    },
+    "stage_isolation": {
+      "implemented": true,
+      "passed": true,
+      "detail": "GenerationEngine owns separate bounded classification, verification and persistence channels; structural validation, dedupe and durable checkpoint insertion run in persistence workers. Stage responses replay by stable ledger request IDs."
+    },
+    "typed_backend_errors": {
+      "implemented": true,
+      "passed": true,
+      "detail": "Unknown backend codes remain explicit; runtime-specific accelerator codes depend on backend evidence."
+    },
+    "initialization_failure_quarantine": {
+      "implemented": true,
+      "passed": true,
+      "detail": "SQLite stores canonical engine failures and operator reset timestamps. Only structured permanent startup failures are quarantined; unknown startup failures remain unclassified."
+    },
+    "request_replay": {
+      "implemented": true,
+      "passed": true
+    },
+    "idempotent_persistence": {
+      "implemented": true,
+      "passed": true
+    },
+    "remote_backup_queue": {
+      "implemented": true,
+      "passed": true,
+      "detail": "Remote sync runs on a bounded background queue; local batches remain committed if upload fails."
+    },
+    "crash_recovery_failure_injection": {
+      "implemented": true,
+      "passed": true,
+      "evidence_file_supplied": true,
+      "required_checks": [
+        "sqlite_process_restart",
+        "parquet_interruptions",
+        "manifest_reconciliation",
+        "remote_backup_failures",
+        "separate_process_restart"
+      ],
+      "checks": {
+        "sqlite_process_restart": "passed",
+        "parquet_interruptions": "passed",
+        "manifest_reconciliation": "passed",
+        "remote_backup_failures": "passed",
+        "separate_process_restart": "passed"
+      },
+      "detail": "Requires explicit failure-injection report evidence for SQLite, Parquet, manifest, mocked remote backup, and a separate-process restart."
+    },
+    "tpu_instrumentation": {
+      "implemented": true,
+      "passed": true,
+      "profiler": "vLLM TorchTPU server-side torch profiler endpoints; worker XPlane and Chrome trace artifacts",
+      "rank_to_device": "not exposed by the supervisor API",
+      "physical_chip_id": "not exposed; device ordinals are not physical IDs",
+      "peak_per_chip_hbm": "not exposed; free/total device inventory retained separately"
+    },
+    "tpu_trace_analysis": {
+      "implemented": true,
+      "passed": true,
+      "synthetic_trace_tests": true,
+      "physical_evidence_from_synthetic": false,
+      "xplane_parser": "optional TensorFlow-generated XSpace protobuf in requirements-tpu-diagnostics.txt",
+      "chrome_parser": "gzip/plain Chrome Trace Event JSON contents"
+    },
+    "shutdown_recovery": {
+      "implemented": true,
+      "status": "passed",
+      "passed": true,
+      "successful_queue_drain": true,
+      "cancellation_pending_work_recovery": true,
+      "configurable_generation_drain_deadline": "--shutdown-drain-seconds; deadline cancellation preserves remaining ledger work for restart"
+    },
+    "hardware_execution": {
+      "passed": false,
+      "selected_backend": "GPU",
+      "gpu_passed": false,
+      "tpu_passed": false,
+      "gpu_report_supplied": false,
+      "tpu_report_supplied": false
+    },
+    "production_model_validation": {
+      "passed": false
+    },
+    "model_compatibility": {
+      "passed": false
+    },
+    "resource_measurements": {
+      "passed": false,
+      "gpu_topology_and_execution_passed": false,
+      "tpu_topology_and_execution_passed": false,
+      "gpu_peak_allocated_memory": "pending_hardware",
+      "tpu_peak_allocated_memory": "pending_hardware"
+    },
+    "smoke_test_results": {
+      "passed": false
+    },
+    "schema_validation": {
+      "passed": false
+    },
+    "quota_validation": {
+      "passed": false
+    },
+    "ledger_recovery_deduplication_tests": {
+      "passed": true
+    },
+    "pilot": {
+      "passed": false
+    },
+    "backup_integrity": {
+      "passed": false
+    },
+    "quality_thresholds": {
+      "passed": false
+    }
+  },
+  "missing_critical_evidence": [
+    "human_review",
+    "hardware_execution",
+    "production_model_validation",
+    "model_compatibility",
+    "resource_measurements",
+    "smoke_test_results",
+    "schema_validation",
+    "quota_validation",
+    "pilot",
+    "backup_integrity",
+    "quality_thresholds"
+  ]
+}
