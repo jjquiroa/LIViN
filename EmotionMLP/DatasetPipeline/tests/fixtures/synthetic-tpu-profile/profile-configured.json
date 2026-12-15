@@ -1,6 +1,0 @@
-{
-  "configured": true,
-  "profiler": "torch",
-  "backend": "synthetic fixture",
-  "synthetic": true
-}

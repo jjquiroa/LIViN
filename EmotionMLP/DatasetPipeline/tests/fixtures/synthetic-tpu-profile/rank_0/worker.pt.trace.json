@@ -1,1 +1,0 @@
-{"traceEvents":[{"name":"process_name","ph":"M","pid":10,"args":{"name":"synthetic rank 0"}},{"name":"aten::linear","cat":"cpu_op","ph":"X","ts":100,"dur":20,"pid":10}]}

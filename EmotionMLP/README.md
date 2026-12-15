@@ -1,6 +1,6 @@
 # Intent & Emotion MLP (65 labels)
 
-Implementación en PyTorch del clasificador multilabel descrito en la especificación.
+Implementación en PyTorch del clasificador multilabel.
 
 ## 1. Estructura
 
