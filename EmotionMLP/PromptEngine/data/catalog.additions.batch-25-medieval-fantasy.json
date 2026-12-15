@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [
+        {
+          "id": "medieval-fantasy-char-341",
+          "name": "Nerea Valsombra",
+          "subgenre": "arcane-academies",
+          "promptText": "una investigadora de conjuros que reconstruye una lección perdida comparando los márgenes de cinco generaciones de alumnos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-342",
+          "name": "Ildefonso Mar de Tiza",
+          "subgenre": "arcane-academies",
+          "promptText": "un profesor que enseña a detectar cuándo una fórmula mágica depende de una palabra que nadie se atreve a definir",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-343",
+          "name": "Ariane de la Brújula",
+          "subgenre": "arcane-academies",
+          "promptText": "una estudiante que propone examinar navegación arcana de noche para incluir a quienes trabajan durante el día",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-344",
+          "name": "Héctor Cendal",
+          "subgenre": "arcane-academies",
+          "promptText": "un aprendiz con memoria auditiva que compone melodías para recordar las pausas exactas de un encantamiento",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-345",
+          "name": "Maela Boscaje",
+          "subgenre": "arcane-academies",
+          "promptText": "una encargada de laboratorio que permite repetir experimentos fallidos antes de exigir una explicación escrita",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-346",
+          "name": "Rufino del Velo",
+          "subgenre": "arcane-academies",
+          "promptText": "un tutor de ilusiones que enseña a sus pupilos a distinguir una imagen persuasiva de una evidencia",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-347",
+          "name": "Zaira Medialuna",
+          "subgenre": "arcane-academies",
+          "promptText": "una matemática de portales que revisa el examen de ingreso porque sus diagramas presuponen visión de color",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-348",
+          "name": "Ciro Albor",
+          "subgenre": "arcane-academies",
+          "promptText": "un estudiante que pide que los criterios de graduación se publiquen antes de que empiece el curso",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-349",
+          "name": "Pía Montalba",
+          "subgenre": "arcane-academies",
+          "promptText": "una alquimista que anota quién tocó cada instrumento para separar contaminación de incompetencia",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-350",
+          "name": "Tadeo Brisaclara",
+          "subgenre": "arcane-academies",
+          "promptText": "un docente que acepta preguntas anónimas y las responde en una clase común para reducir el temor a equivocarse",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-351",
+          "name": "Samira Olmedo",
+          "subgenre": "arcane-academies",
+          "promptText": "una aprendiz de magia vocal que diseña alternativas gestuales para una invocación que no debería depender de la voz",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-352",
+          "name": "Aldara Vencebruma",
+          "subgenre": "high-fantasy",
+          "promptText": "una guardabosques que guía a una caravana por un valle donde los árboles cambian de sitio cuando oyen promesas rotas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-353",
+          "name": "Mikel de la Estrella Rota",
+          "subgenre": "high-fantasy",
+          "promptText": "un astrónomo errante que busca la piedra caída antes de que un reino la declare arma sagrada",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-354",
+          "name": "Ena Corvoscuro",
+          "subgenre": "dark-fantasy",
+          "promptText": "una sepulturera que descubre que las lápidas nuevas repiten secretos de vivos y decide qué merece llegar a oídos del pueblo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-355",
+          "name": "Beltrán Huesoquieto",
+          "subgenre": "dark-fantasy",
+          "promptText": "un exorcista que sospecha que el espíritu de una cripta protege a los refugiados de un señor cruel",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "medieval-fantasy-loc-341",
+          "name": "El aula de definiciones incompletas",
+          "subgenre": "arcane-academies",
+          "promptText": "en una sala donde las fórmulas pierden potencia si alguien utiliza una palabra sin acordar antes qué significa",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-342",
+          "name": "El archivo de márgenes heredados",
+          "subgenre": "arcane-academies",
+          "promptText": "en una biblioteca cuyas notas laterales conservan décadas de preguntas que el currículo oficial nunca respondió",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-343",
+          "name": "El patio de navegación nocturna",
+          "subgenre": "arcane-academies",
+          "promptText": "en un observatorio al aire libre donde los estudiantes trazan rutas arcanas con estrellas que solo aparecen después del toque de queda",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-344",
+          "name": "El gabinete de melodías rúnicas",
+          "subgenre": "arcane-academies",
+          "promptText": "en un estudio que convierte pausas y tonos de conjuros en partituras que pueden revisarse en grupo",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-345",
+          "name": "La mesa de experimentos repetidos",
+          "subgenre": "arcane-academies",
+          "promptText": "en un laboratorio donde cada intento fallido se documenta y puede reproducirse antes de emitir una calificación",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-346",
+          "name": "La galería de ilusiones probatorias",
+          "subgenre": "arcane-academies",
+          "promptText": "en una sala de prácticas donde imágenes encantadas deben acompañarse de una fuente verificable",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-347",
+          "name": "El examen de portales accesibles",
+          "subgenre": "arcane-academies",
+          "promptText": "en una cámara donde los diagramas mágicos se presentan con texturas, relieves y formas además de colores",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-348",
+          "name": "El tablón de criterios previos",
+          "subgenre": "arcane-academies",
+          "promptText": "en un corredor donde las reglas de cada graduación quedan expuestas junto con las fechas de sus revisiones",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-349",
+          "name": "El laboratorio de huellas alquímicas",
+          "subgenre": "arcane-academies",
+          "promptText": "en un taller que registra cada contacto con los instrumentos para rastrear contaminaciones sin acusar a ciegas",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-350",
+          "name": "El aula de preguntas sin firma",
+          "subgenre": "arcane-academies",
+          "promptText": "en un anfiteatro donde las dudas anónimas se responden ante todos y quedan abiertas a corrección",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-351",
+          "name": "La cámara de invocación gestual",
+          "subgenre": "arcane-academies",
+          "promptText": "en una sala de runas diseñada para que una llamada mágica pueda comunicarse sin voz",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-352",
+          "name": "El valle de los árboles errantes",
+          "subgenre": "high-fantasy",
+          "promptText": "en un bosque que modifica sus senderos cuando alguien promete algo y luego intenta olvidarlo",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-353",
+          "name": "El cráter de la estrella rota",
+          "subgenre": "high-fantasy",
+          "promptText": "en una hondonada disputada por astrónomos, soldados y peregrinos que atribuyen propósitos distintos a una roca caída",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-354",
+          "name": "El cementerio de juramentos de frontera",
+          "subgenre": "feudal-politics",
+          "promptText": "en un camposanto donde familias nobles negocian qué promesas territoriales siguen vigentes tras una sucesión disputada",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-355",
+          "name": "La cripta del pacto de asilo",
+          "subgenre": "feudal-politics",
+          "promptText": "en una tumba antigua donde dos casas rivales acordaron ocultar refugiados y ahora discuten quién debe mantener el compromiso",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "medieval-fantasy-motive-341",
+          "name": "Definir antes de conjurar",
+          "subgenre": "arcane-academies",
+          "promptText": "resolver un debate sobre una palabra ambigua que produce resultados distintos y acordar quién puede corregir el manual",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-342",
+          "name": "Devolver las preguntas al currículo",
+          "subgenre": "arcane-academies",
+          "promptText": "decidir si las notas marginales de alumnos pasados deben convertirse en material obligatorio o permanecer como voces paralelas",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-343",
+          "name": "Hacer nocturna una evaluación",
+          "subgenre": "arcane-academies",
+          "promptText": "cambiar el horario del examen para que quienes trabajan puedan demostrar su dominio sin perder acceso a la enseñanza",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-344",
+          "name": "Enseñar un conjuro con pausas exactas",
+          "subgenre": "arcane-academies",
+          "promptText": "validar una partitura de encantamiento y permitir que otros estudiantes propongan una notación más legible",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-345",
+          "name": "Repetir el fallo antes de juzgarlo",
+          "subgenre": "arcane-academies",
+          "promptText": "recrear un experimento fallido para distinguir un error de método de una variable que el docente no había considerado",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-346",
+          "name": "Probar una ilusión con fuentes",
+          "subgenre": "arcane-academies",
+          "promptText": "mostrar qué evidencia sostiene una imagen mágica persuasiva antes de utilizarla para convencer al consejo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-347",
+          "name": "Rediseñar el examen de portales",
+          "subgenre": "arcane-academies",
+          "promptText": "evaluar razonamiento espacial sin basar el aprobado en distinguir colores que algunas personas no perciben",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-348",
+          "name": "Publicar criterios antes de graduar",
+          "subgenre": "arcane-academies",
+          "promptText": "pedir que el tribunal explicite sus reglas y acepte revisarlas antes de aplicarlas a una cohorte nueva",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-349",
+          "name": "Investigar la contaminación del matraz",
+          "subgenre": "arcane-academies",
+          "promptText": "reconstruir la cadena de uso de un instrumento sin convertir una mancha accidental en una acusación de sabotaje",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-350",
+          "name": "Responder las dudas que nadie firma",
+          "subgenre": "arcane-academies",
+          "promptText": "averiguar qué impide preguntar en público y ofrecer respuestas sin intentar descubrir quién escribió cada nota",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-351",
+          "name": "Invocar sin exigir una voz",
+          "subgenre": "arcane-academies",
+          "promptText": "probar una secuencia gestual fiable para una alumna que no puede emitir el sonido del hechizo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-352",
+          "name": "Cumplir la promesa que mueve el bosque",
+          "subgenre": "high-fantasy",
+          "promptText": "guiar a una caravana sin obligar a sus pasajeros a revelar qué promesa incumplida alteró la ruta",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-353",
+          "name": "Decidir quién custodia la estrella caída",
+          "subgenre": "high-fantasy",
+          "promptText": "evitar que una piedra de origen incierto se convierta en arma mientras se estudia su composición",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-354",
+          "name": "Separar secreto y protección",
+          "subgenre": "dark-fantasy",
+          "promptText": "averiguar si el cementerio revela intimidades para castigar a los vivos o para proteger a alguien de una amenaza",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-355",
+          "name": "Repartir refugio entre los gremios",
+          "subgenre": "taverns-guilds",
+          "promptText": "coordinar a posaderos y artesanos para proteger a fugitivos sin que una sola casa cargue con todo el riesgo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

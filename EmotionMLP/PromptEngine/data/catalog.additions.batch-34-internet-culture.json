@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "internet-culture",
+      "characters": [
+        {
+          "id": "internet-culture-char-476",
+          "name": "tabla_de_revisiones",
+          "subgenre": "anonymous-forums",
+          "promptText": "un archivista que conserva cuándo una respuesta fue editada para que lectores sepan qué información cambió",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-477",
+          "name": "nube_de_menciones",
+          "subgenre": "anonymous-forums",
+          "promptText": "una moderadora que desactiva menciones en hilos sensibles cuando usuarios piden hablar sin ser convocados",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-478",
+          "name": "cruce_de_fuentes",
+          "subgenre": "anonymous-forums",
+          "promptText": "un participante que separa experiencia personal de evidencia general en debates de salud",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-479",
+          "name": "cámara_de_manos",
+          "subgenre": "streaming-influencers",
+          "promptText": "una creadora que transmite reparaciones artesanales mostrando solo la mesa y protegiendo a su familia",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-480",
+          "name": "paquete_de_episodios",
+          "subgenre": "streaming-influencers",
+          "promptText": "un productor que ofrece episodios descargables a espectadores con conexión intermitente",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-481",
+          "name": "ronda_de_correcciones",
+          "subgenre": "streaming-influencers",
+          "promptText": "una streamer que inicia cada emisión con rectificaciones de afirmaciones hechas en la anterior",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-482",
+          "name": "bóveda_de_pases",
+          "subgenre": "cybersecurity",
+          "promptText": "una educadora que ayuda a usuarios a guardar claves de recuperación impresas en un lugar seguro",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-483",
+          "name": "código_de_recibo",
+          "subgenre": "cybersecurity",
+          "promptText": "un programador que verifica que un recibo digital no incluya datos de tarjeta que no hacen falta",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-484",
+          "name": "botón_de_retiro_de_datos",
+          "subgenre": "cybersecurity",
+          "promptText": "una defensora que diseña solicitudes simples para borrar información de una plataforma",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-485",
+          "name": "catalogador_de_mapas_de_niebla",
+          "subgenre": "niche-communities",
+          "promptText": "un miembro que registra cartas de navegación en niebla con notas de cuándo dejaron de servir",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-486",
+          "name": "jardinera_de_musgos",
+          "subgenre": "niche-communities",
+          "promptText": "una aficionada que compara variedades de musgo en terrarios sin arrancar muestras silvestres",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-487",
+          "name": "afinador_de_cajas_musicales",
+          "subgenre": "niche-communities",
+          "promptText": "un artesano que documenta cómo cambia una melodía cuando se reemplazan dientes rotos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-488",
+          "name": "portal_de_prueba_temporal",
+          "subgenre": "virtual-worlds",
+          "promptText": "una diseñadora que deja a usuarios ensayar cambios de avatar antes de confirmarlos en su cuenta",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-489",
+          "name": "plaza_de_eventos_sin_reloj",
+          "subgenre": "virtual-worlds",
+          "promptText": "un anfitrión que crea reuniones donde no hay cuenta regresiva ni recompensa por llegar primero",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-490",
+          "name": "archivo_de_climas_comunitarios",
+          "subgenre": "virtual-worlds",
+          "promptText": "una cartógrafa que permite a residentes anotar cómo se siente cada barrio virtual a distintas horas",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "internet-culture-loc-476",
+          "name": "La línea de tiempo de respuestas editadas",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un foro donde lectores revisan qué cambió en un comentario y cuándo se modificó",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-477",
+          "name": "El hilo de menciones desactivadas",
+          "subgenre": "anonymous-forums",
+          "promptText": "en una comunidad sensible donde usuarios pueden conversar sin recibir notificaciones que los expongan",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-478",
+          "name": "La mesa de experiencia y evidencia",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un espacio de salud donde relatos personales y estudios generales se muestran por separado",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-479",
+          "name": "El estudio de manos protegidas",
+          "subgenre": "streaming-influencers",
+          "promptText": "en una cabina de reparación artesanal donde cámara y micrófono no muestran a la familia del creador",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-480",
+          "name": "La biblioteca de episodios descargables",
+          "subgenre": "streaming-influencers",
+          "promptText": "en una plataforma donde espectadores guardan emisiones para verlas sin conexión estable",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-481",
+          "name": "La pantalla de correcciones iniciales",
+          "subgenre": "streaming-influencers",
+          "promptText": "en un canal donde cada episodio comienza revisando afirmaciones erróneas de transmisiones pasadas",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-482",
+          "name": "El cajón de claves de recuperación",
+          "subgenre": "cybersecurity",
+          "promptText": "en una estación que enseña a conservar códigos impresos lejos de teléfonos y nubes compartidas",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-483",
+          "name": "El simulador de recibos discretos",
+          "subgenre": "cybersecurity",
+          "promptText": "en un aula donde se comprueba qué datos aparecen en comprobantes de pago digitales",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-484",
+          "name": "La terminal de borrado solicitado",
+          "subgenre": "cybersecurity",
+          "promptText": "en una cuenta donde usuarios pueden pedir eliminar datos sin navegar menús confusos",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-485",
+          "name": "El archivo de mapas de niebla",
+          "subgenre": "niche-communities",
+          "promptText": "en una colección de navegación donde cartas tienen fecha y condiciones de visibilidad asociadas",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-486",
+          "name": "El terrario de musgos no extraídos",
+          "subgenre": "niche-communities",
+          "promptText": "en un laboratorio doméstico donde variedades se comparan sin recolectar de bosques protegidos",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-487",
+          "name": "La mesa de cajas musicales dentadas",
+          "subgenre": "niche-communities",
+          "promptText": "en un taller donde artesanos registran cómo suenan mecanismos reparados con piezas desiguales",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-488",
+          "name": "La cámara de avatares reversibles",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un mundo donde cambios de aspecto pueden ensayarse y descartarse antes de guardarse",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-489",
+          "name": "La plaza sin cuenta regresiva",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una ciudad virtual donde encuentros empiezan cuando llegan sus participantes y no por horario competitivo",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-490",
+          "name": "El mapa de climas por horario",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un espacio persistente donde residentes describen sensaciones de cada zona a distintas horas",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "internet-culture-motive-476",
+          "name": "Mostrar cuándo cambió una respuesta",
+          "subgenre": "anonymous-forums",
+          "promptText": "mantener confianza en discusiones largas al dejar visibles ediciones importantes y sus fechas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-477",
+          "name": "Hablar sin activar menciones",
+          "subgenre": "anonymous-forums",
+          "promptText": "proteger a usuarios que necesitan debatir un tema sensible sin recibir llamadas públicas al hilo",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-478",
+          "name": "Separar relato propio de recomendación general",
+          "subgenre": "anonymous-forums",
+          "promptText": "permitir compartir experiencias de salud sin que un caso se convierta en diagnóstico universal",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-479",
+          "name": "Proteger a la familia detrás de cámara",
+          "subgenre": "streaming-influencers",
+          "promptText": "transmitir una actividad manual sin revelar quién vive en el mismo espacio",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-480",
+          "name": "Ofrecer episodios a conexiones intermitentes",
+          "subgenre": "streaming-influencers",
+          "promptText": "permitir que la audiencia descargue contenido y decida cuándo verlo sin consumir datos móviles",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-481",
+          "name": "Empezar con una corrección",
+          "subgenre": "streaming-influencers",
+          "promptText": "revisar errores de una emisión anterior antes de construir nuevas recomendaciones sobre ellos",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-482",
+          "name": "Guardar claves de recuperación fuera de línea",
+          "subgenre": "cybersecurity",
+          "promptText": "ayudar a usuarios a proteger códigos impresos sin depender de un dispositivo perdido",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-483",
+          "name": "Quitar datos de tarjeta de recibos",
+          "subgenre": "cybersecurity",
+          "promptText": "reducir la información expuesta en comprobantes sin dificultar devoluciones legítimas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-484",
+          "name": "Simplificar la solicitud de borrado",
+          "subgenre": "cybersecurity",
+          "promptText": "permitir que personas eliminen datos de plataforma y reciban constancia de la petición",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-485",
+          "name": "Fechar mapas que dejan de servir",
+          "subgenre": "niche-communities",
+          "promptText": "anotar visibilidad y condiciones para evitar que navegantes confíen en una carta obsoleta",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-486",
+          "name": "Comparar musgo sin dañar el bosque",
+          "subgenre": "niche-communities",
+          "promptText": "cultivar variedades en terrarios y compartir resultados sin arrancar ejemplares silvestres",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-487",
+          "name": "Afinar cajas musicales con piezas distintas",
+          "subgenre": "niche-communities",
+          "promptText": "documentar cómo reparaciones cambian melodía y preservar el sonido anterior como referencia",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-488",
+          "name": "Ensayar un avatar antes de confirmar",
+          "subgenre": "virtual-worlds",
+          "promptText": "dar a usuarios una forma de revertir cambios estéticos sin perder ajustes de accesibilidad",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-489",
+          "name": "Reunirse sin competir por llegar primero",
+          "subgenre": "virtual-worlds",
+          "promptText": "diseñar encuentros que no castiguen conexiones lentas o personas que llegan más tarde",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-490",
+          "name": "Mapear sensaciones por hora",
+          "subgenre": "virtual-worlds",
+          "promptText": "registrar cómo cambia un barrio digital durante el día sin imponer un único recorrido",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

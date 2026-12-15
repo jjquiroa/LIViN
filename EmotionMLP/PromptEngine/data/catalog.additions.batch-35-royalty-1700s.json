@@ -1,0 +1,576 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-491",
+          "name": "Amalia de Chateauneuf",
+          "subgenre": "european-courts",
+          "promptText": "una secretaria que comprueba si las peticiones de provincias reciben respuesta antes de que cierre la temporada de audiencias",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-492",
+          "name": "Nicolás de Cifuentes",
+          "subgenre": "european-courts",
+          "promptText": "un diplomático que negocia quién puede conservar borradores de un acuerdo después de firmarse",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-493",
+          "name": "Marina von Eber",
+          "subgenre": "european-courts",
+          "promptText": "una dama de palacio que organiza una ceremonia para reconocer a quienes restauraron las salas del ala norte",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-494",
+          "name": "Laila Boubacar",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una intérprete que registra desacuerdos de un tratado en una versión paralela antes de entregar el texto a la corte",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-495",
+          "name": "Esteban de Araujo",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "un capitán de puerto que convoca a pescadores para decidir cómo compartir un faro recién instalado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-496",
+          "name": "Mina de la Cruz",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una cartógrafa que incluye rutas de mercado costeras omitidas en las cartas oficiales",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-497",
+          "name": "Carolina Ashanti",
+          "subgenre": "high-society",
+          "promptText": "una anfitriona que permite a sus invitados elegir música sin exigir que conozcan las reglas de baile de la corte",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-498",
+          "name": "Rafael de Mena",
+          "subgenre": "high-society",
+          "promptText": "un administrador doméstico que propone medir el costo real de fiestas que se anuncian como caridad",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-499",
+          "name": "Émilie Duclos",
+          "subgenre": "high-society",
+          "promptText": "una retratista que pregunta a quienes posa qué elementos cotidianos quieren incluir en sus retratos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-500",
+          "name": "Joaquín de la Serna",
+          "subgenre": "print-culture",
+          "promptText": "un impresor que separa los anuncios pagados de la información editorial con marcos distintos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-501",
+          "name": "Mariam Lenoir",
+          "subgenre": "print-culture",
+          "promptText": "una encuadernadora que añade pestañas para que lectores localicen rápidamente nombres y lugares en crónicas largas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-502",
+          "name": "Rashad Beltrán",
+          "subgenre": "print-culture",
+          "promptText": "un traductor que coteja la primera y segunda edición de un tratado antes de reimprimirlo",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-503",
+          "name": "Anne-Marie Okafor",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una química que compara la oxidación de herramientas guardadas en lino, cuero y papel aceitado",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-504",
+          "name": "Diego N’Diaye",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un observador que mide cuánto cambia la orientación de veletas cerca de edificios altos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-505",
+          "name": "Lucía van Rijn",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una médica que estudia cómo varía la recuperación de heridas según el tiempo de descanso",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-491",
+          "name": "El registro de peticiones estacionales",
+          "subgenre": "european-courts",
+          "promptText": "en una secretaría de palacio donde solicitudes provinciales muestran fecha, respuesta y estación de audiencia",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-492",
+          "name": "El archivo de borradores firmados",
+          "subgenre": "european-courts",
+          "promptText": "en una sala diplomática donde se decide quién guarda notas de negociación después de cerrar el acuerdo",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-493",
+          "name": "La ceremonia de restauradores del ala norte",
+          "subgenre": "european-courts",
+          "promptText": "en un palacio donde artesanos reciben reconocimiento público por mantener salas y mobiliario",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-494",
+          "name": "La mesa de versiones en desacuerdo",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en una oficina portuaria donde intérpretes conservan diferencias de tratado en textos paralelos",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-495",
+          "name": "El faro de uso compartido",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en una costa donde pescadores y autoridades acuerdan turnos para un nuevo faro",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-496",
+          "name": "La carta de rutas costeras omitidas",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en una mesa de navegación donde mercados locales aparecen junto a rutas oficiales",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-497",
+          "name": "El salón de música elegida",
+          "subgenre": "high-society",
+          "promptText": "en una residencia donde invitados proponen piezas aunque desconozcan los bailes de corte",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-498",
+          "name": "La cuenta de fiestas caritativas",
+          "subgenre": "high-society",
+          "promptText": "en una casa noble donde se comparan gastos, donaciones y salarios antes de anunciar una obra benéfica",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-499",
+          "name": "El estudio de retratos cotidianos",
+          "subgenre": "high-society",
+          "promptText": "en una galería donde retratados eligen qué objetos y ropa de su vida diaria aparecen en el lienzo",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-500",
+          "name": "La gaceta de anuncios enmarcados",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta donde publicidad pagada se distingue visualmente de la información editorial",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-501",
+          "name": "El índice de pestañas cosidas",
+          "subgenre": "print-culture",
+          "promptText": "en un taller donde libros reciben marcadores físicos para nombres, lugares y fechas recurrentes",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-502",
+          "name": "La mesa de ediciones comparadas",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde lectores cotejan las diferencias entre dos versiones de un tratado",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-503",
+          "name": "La cámara de herramientas oxidadas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un taller donde se compara la oxidación de metales protegidos con distintos envoltorios",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-504",
+          "name": "El patio de veletas urbanas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un observatorio donde edificios altos alteran la lectura del viento en varias calles",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-505",
+          "name": "El pabellón de observación de mareas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una caseta costera donde astrónomos y pescadores comparan tablas lunares con marcas talladas en el muelle",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-491",
+          "name": "Responder a provincias antes de cerrar audiencias",
+          "subgenre": "european-courts",
+          "promptText": "establecer plazos para que peticiones lejanas no pierdan turno por el calendario de palacio",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-492",
+          "name": "Acordar quién guarda los borradores",
+          "subgenre": "european-courts",
+          "promptText": "proteger registros de negociación sin permitir que una parte reescriba después lo que discutieron",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-493",
+          "name": "Reconocer el trabajo que conserva el palacio",
+          "subgenre": "european-courts",
+          "promptText": "hacer visible el oficio de restauradores y artesanos más allá de los invitados de rango",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-494",
+          "name": "Conservar desacuerdos junto al tratado",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "evitar que una traducción única oculte objeciones que las comunidades portuarias expresaron",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-495",
+          "name": "Compartir un faro entre quienes navegan",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "organizar acceso y mantenimiento con pescadores locales antes de que una autoridad reclame su control",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-496",
+          "name": "Incluir mercados costeros en las cartas",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "publicar rutas comerciales que la navegación oficial omitió y verificar su uso con quienes las recorren",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-497",
+          "name": "Elegir música sin examen de etiqueta",
+          "subgenre": "high-society",
+          "promptText": "hacer que invitados participen en el baile aunque no conozcan los códigos de la corte",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-498",
+          "name": "Calcular el costo real de la caridad",
+          "subgenre": "high-society",
+          "promptText": "mostrar salarios y gastos de una fiesta benéfica antes de presentar su donación como generosidad neta",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-499",
+          "name": "Incluir objetos cotidianos en retratos",
+          "subgenre": "high-society",
+          "promptText": "permitir que las personas retratadas controlen qué parte de su identidad doméstica queda en la imagen",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-500",
+          "name": "Separar anuncios pagados de noticias",
+          "subgenre": "print-culture",
+          "promptText": "ayudar a lectores a distinguir contenido comercial sin impedir que la gaceta financie su impresión",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-501",
+          "name": "Facilitar búsquedas en crónicas largas",
+          "subgenre": "print-culture",
+          "promptText": "añadir pestañas e índices que ahorren tiempo a lectores sin modificar el texto original",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-502",
+          "name": "Identificar cambios entre ediciones",
+          "subgenre": "print-culture",
+          "promptText": "evitar que una reimpresión de tratado oculte correcciones y nuevas cláusulas",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-503",
+          "name": "Proteger herramientas sin ocultar corrosión",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar envoltorios y condiciones para conservar instrumentos que se usan a diario",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-504",
+          "name": "Medir vientos alterados por edificios",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "corregir lecturas de veletas antes de recomendar rutas o diseños de ventilación",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-505",
+          "name": "Comparar descanso y recuperación",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "decidir qué observaciones apoyan una recomendación sin imponer una misma convalecencia a todos",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

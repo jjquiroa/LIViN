@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "cyberpunk",
+      "characters": [
+        {
+          "id": "cyberpunk-char-356",
+          "name": "Keiko Nand",
+          "subgenre": "megacorporations",
+          "promptText": "una auditora de patentes que descubre que una corporación registró como propia una variedad vegetal desarrollada por cooperativas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-357",
+          "name": "Breno Salles",
+          "subgenre": "megacorporations",
+          "promptText": "un delegado de planta que negocia que los empleados conserven acceso a los datos de contaminación que recolectaron",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-358",
+          "name": "Amina Solberg",
+          "subgenre": "megacorporations",
+          "promptText": "una ingeniera que encuentra que los ascensores de evacuación se apagan en barrios sin contratos premium",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-359",
+          "name": "Tito “Puntoycoma” León",
+          "subgenre": "underground-hackers",
+          "promptText": "un archivista de filtraciones que elimina metadatos capaces de identificar a trabajadores antes de publicar documentos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-360",
+          "name": "Mekdes Alem",
+          "subgenre": "underground-hackers",
+          "promptText": "una reparadora de antenas clandestinas que crea una red de alerta con nodos alimentados por bicicletas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-361",
+          "name": "Luka Petrov",
+          "subgenre": "underground-hackers",
+          "promptText": "un auditor de firmware que quiere probar un fallo de cerraduras inteligentes sin dejar una puerta vulnerable",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-362",
+          "name": "Nadia Voss",
+          "subgenre": "transhumanism",
+          "promptText": "una paciente con memoria asistida que decide qué fragmentos de su diario puede consultar su equipo médico",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-363",
+          "name": "Eneas Bautista",
+          "subgenre": "transhumanism",
+          "promptText": "un mecánico de manos protésicas que adapta herramientas para que sus clientes puedan repararlas sin licencia propietaria",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-364",
+          "name": "Sora Imani",
+          "subgenre": "transhumanism",
+          "promptText": "una diseñadora de interfaces neuronales que establece pausas obligatorias cuando una señal empieza a confundirse con voluntad",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-365",
+          "name": "Demba Kourouma",
+          "subgenre": "black-market",
+          "promptText": "un corredor de baterías reacondicionadas que publica pruebas de capacidad para impedir que los vendedores inflen su autonomía",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-366",
+          "name": "Luz Alarcón",
+          "subgenre": "black-market",
+          "promptText": "una intermediaria de filtros respiratorios que deja a los compradores inspeccionar el origen antes de revelar el precio",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-367",
+          "name": "Ren Ishida",
+          "subgenre": "black-market",
+          "promptText": "un mensajero de chips sin registrar que pregunta a cada cliente si el dispositivo puede usarse para vigilancia",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-368",
+          "name": "Talia Okoro",
+          "subgenre": "climate-ecologies",
+          "promptText": "una micóloga que cultiva hongos para reparar hormigón agrietado y pide acceso a edificios donde viven las esporas nativas",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-369",
+          "name": "Piero Navas",
+          "subgenre": "climate-ecologies",
+          "promptText": "un guardián de canales que mide la salinidad con instrumentos sencillos para que el vecindario no dependa de una empresa",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-370",
+          "name": "Asha Verma",
+          "subgenre": "climate-ecologies",
+          "promptText": "una recolectora de calor residual que negocia usar el escape de una fábrica para calentar un vivero nocturno",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "cyberpunk-loc-356",
+          "name": "El invernadero de patentes disputadas",
+          "subgenre": "megacorporations",
+          "promptText": "en una torre de cultivo donde cooperativas comparan sus semillas con variedades que una firma registró a su nombre",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-357",
+          "name": "La planta de datos retenidos",
+          "subgenre": "megacorporations",
+          "promptText": "en una fábrica donde sensores vecinales registran residuos pero el empleador restringe el acceso a sus resultados",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-358",
+          "name": "El ascensor de evacuación por contrato",
+          "subgenre": "megacorporations",
+          "promptText": "en un rascacielos cuyos elevadores de emergencia funcionan solo en sectores con servicios empresariales vigentes",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-359",
+          "name": "El archivo de filtraciones anonimizadas",
+          "subgenre": "underground-hackers",
+          "promptText": "en un servidor aislado donde se eliminan rastros laborales antes de divulgar documentos de interés público",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-360",
+          "name": "La antena de bicicletas",
+          "subgenre": "underground-hackers",
+          "promptText": "en una azotea donde una red clandestina de alerta transmite energía desde bicicletas estacionarias",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-361",
+          "name": "El banco de cerraduras simuladas",
+          "subgenre": "underground-hackers",
+          "promptText": "en una sala de pruebas donde se investigan fallos de firmware sin conectar puertas reales a la red",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-362",
+          "name": "La consulta de recuerdos delimitados",
+          "subgenre": "transhumanism",
+          "promptText": "en una clínica donde pacientes eligen qué partes de su memoria asistida quedan disponibles para cada especialista",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-363",
+          "name": "El taller de prótesis reparables",
+          "subgenre": "transhumanism",
+          "promptText": "en una cooperativa que enseña a propietarios a sustituir piezas sin pagar licencias de fabricante",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-364",
+          "name": "La sala de descanso neuronal",
+          "subgenre": "transhumanism",
+          "promptText": "en un centro de diseño donde señales cerebrales se pausan y verifican antes de interpretarlas como decisiones",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-365",
+          "name": "El banco de baterías comprobables",
+          "subgenre": "black-market",
+          "promptText": "en un puesto donde cada unidad reacondicionada muestra ciclos de carga y capacidad antes de la venta",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-366",
+          "name": "La aduana de filtros respiratorios",
+          "subgenre": "black-market",
+          "promptText": "en un pasaje de intercambio donde compradores verifican materiales sin perder su anonimato",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-367",
+          "name": "El bazar de chips interrogados",
+          "subgenre": "black-market",
+          "promptText": "en un mercado donde cada dispositivo se revisa para detectar funciones de rastreo antes de cambiar de dueño",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-368",
+          "name": "El vivero de hormigón vivo",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un edificio agrietado donde hongos locales reparan estructuras y vecinos debaten acceso y cuidado",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-369",
+          "name": "El canal de salinidad común",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una esclusa donde residentes miden y publican el avance de agua salada con instrumentos compartidos",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-370",
+          "name": "La cámara de calor residual",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un complejo industrial donde el calor sobrante podría mantener un invernadero durante la noche",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "cyberpunk-motive-356",
+          "name": "Impugnar una patente vegetal",
+          "subgenre": "megacorporations",
+          "promptText": "reunir pruebas de cultivo cooperativo anterior al registro corporativo sin dejar que la empresa confisque las semillas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-357",
+          "name": "Garantizar acceso a datos de fábrica",
+          "subgenre": "megacorporations",
+          "promptText": "negociar que los trabajadores puedan revisar los registros ambientales que ellos mismos recolectaron",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-358",
+          "name": "Abrir ascensores de emergencia",
+          "subgenre": "megacorporations",
+          "promptText": "demostrar que la tarifa de servicio no debe determinar quién puede evacuar un edificio",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-359",
+          "name": "Publicar sin exponer a la fuente",
+          "subgenre": "underground-hackers",
+          "promptText": "retirar metadatos de documentos filtrados y conservar pruebas suficientes para verificar su autenticidad",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-360",
+          "name": "Mantener una alerta sin red central",
+          "subgenre": "underground-hackers",
+          "promptText": "repartir energía y turnos para que la red vecinal funcione aunque una antena sea confiscada",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-361",
+          "name": "Probar una cerradura sin crear víctimas",
+          "subgenre": "underground-hackers",
+          "promptText": "replicar el fallo en un entorno aislado y notificar al fabricante con evidencia reproducible",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-362",
+          "name": "Limitar acceso a recuerdos asistidos",
+          "subgenre": "transhumanism",
+          "promptText": "permitir apoyo clínico y conservar el derecho del paciente a decidir qué memorias comparte",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-363",
+          "name": "Reparar una prótesis sin licencia",
+          "subgenre": "transhumanism",
+          "promptText": "enseñar mantenimiento seguro sin perder cobertura ni convertir al paciente en dependiente de un proveedor único",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-364",
+          "name": "Distinguir señal de decisión",
+          "subgenre": "transhumanism",
+          "promptText": "diseñar un protocolo que no interprete una respuesta neuronal involuntaria como consentimiento",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-365",
+          "name": "Verificar baterías reacondicionadas",
+          "subgenre": "black-market",
+          "promptText": "evitar incendios y estafas publicando pruebas comprensibles que no revelen la identidad de vendedores vulnerables",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-366",
+          "name": "Comprobar filtros antes de revelar precios",
+          "subgenre": "black-market",
+          "promptText": "dar a compradores un margen para revisar seguridad sin convertir el intercambio en un registro policial",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-367",
+          "name": "Detectar rastreadores en chips usados",
+          "subgenre": "black-market",
+          "promptText": "impedir que un dispositivo de segunda mano revele la ubicación de quien lo compra",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-368",
+          "name": "Compartir hongos que reparan edificios",
+          "subgenre": "climate-ecologies",
+          "promptText": "regular la entrada a un inmueble para restaurarlo sin desplazar a organismos locales ni a sus residentes",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-369",
+          "name": "Publicar salinidad sin proveedor",
+          "subgenre": "climate-ecologies",
+          "promptText": "crear un registro accesible de las mediciones del canal para que el barrio identifique cuándo proteger sus cultivos",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-370",
+          "name": "Desviar calor a un vivero",
+          "subgenre": "climate-ecologies",
+          "promptText": "acordar controles y compensaciones antes de conectar un invernadero al escape térmico de una fábrica",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

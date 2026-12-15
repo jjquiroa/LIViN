@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-446",
+          "name": "Agustina de la Serna",
+          "subgenre": "print-culture",
+          "promptText": "una impresora que publica horarios de lectura en voz alta para quienes no pueden comprar gacetas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-447",
+          "name": "Martín Dusart",
+          "subgenre": "print-culture",
+          "promptText": "un editor de partituras que deja visibles las correcciones de músicos que ensayaron la primera edición",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-448",
+          "name": "Awa de Montfort",
+          "subgenre": "print-culture",
+          "promptText": "una librera que detecta copias pirateadas y busca una forma de proteger autores sin confiscar libros a lectores pobres",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-449",
+          "name": "Benedetto Ruiz",
+          "subgenre": "print-culture",
+          "promptText": "un traductor que anota qué nombres de plantas cambian entre una edición y otra",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-450",
+          "name": "Mireya Salvatierra",
+          "subgenre": "print-culture",
+          "promptText": "una encuadernadora que prepara fundas reutilizables para que periódicos viajen por varias aldeas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-451",
+          "name": "Hugo Nascimento",
+          "subgenre": "print-culture",
+          "promptText": "un corrector que mantiene un registro de erratas recurrentes de una imprenta y propone una revisión de tipos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-452",
+          "name": "Simone Kibet",
+          "subgenre": "print-culture",
+          "promptText": "una editora que permite a los lectores responder una crítica en la siguiente entrega del periódico",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-453",
+          "name": "Juanita Armand",
+          "subgenre": "print-culture",
+          "promptText": "una grabadora que oculta nombres de informantes en mapas impresos para evitar represalias",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-454",
+          "name": "Farid Alarcón",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un investigador que mide el crecimiento de moho en libros almacenados en sótanos y propone ventilación no costosa",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-455",
+          "name": "Sabine Okoye",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una boticaria que compara la conservación de ungüentos en cerámica, vidrio y estaño",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-456",
+          "name": "Tomás de la Osa",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un ingeniero que estudia cuánta fuerza puede tolerar una cuerda de puente mojada",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-457",
+          "name": "Laleh Moreau",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una observadora que documenta la migración de golondrinas y corrige almanaques que anuncian fechas fijas",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-458",
+          "name": "Nicolás Amari",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un médico que busca una manera de comparar dolor sin pedir a los pacientes que lo describan con la misma escala",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-459",
+          "name": "Ruth de Vries",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una matemática que comprueba si un método de cálculo de seguros favorece sistemáticamente a los mercaderes",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-460",
+          "name": "Aldo Mena",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un naturalista que investiga cómo polen de jardines diferentes llega a una misma colmena",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-446",
+          "name": "El salón de gacetas leídas en voz alta",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde horarios abiertos permiten escuchar noticias sin pagar por un ejemplar",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-447",
+          "name": "La mesa de partituras corregidas",
+          "subgenre": "print-culture",
+          "promptText": "en un taller musical donde intérpretes anotan errores y proponen cambios antes de una nueva edición",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-448",
+          "name": "El puesto de copias y derechos justos",
+          "subgenre": "print-culture",
+          "promptText": "en un mercado donde se venden reediciones baratas junto a información sobre autores y permisos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-449",
+          "name": "El glosario de plantas cambiantes",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta donde nombres botánicos se cotejan entre ediciones y traducciones",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-450",
+          "name": "La estación de periódicos reutilizables",
+          "subgenre": "print-culture",
+          "promptText": "en una encuadernación que prepara fundas para transportar hojas informativas de aldea en aldea",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-451",
+          "name": "El registro de tipos fatigados",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta donde se anotan errores repetidos para determinar cuándo reemplazar letras desgastadas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-452",
+          "name": "La columna de respuesta del lector",
+          "subgenre": "print-culture",
+          "promptText": "en una gaceta que reserva una sección a réplicas y publica la fecha en que llegaron",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-453",
+          "name": "El gabinete de barómetros de viaje",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una sala experimental donde observadores miden cómo cambios de presión alteran la altura del mercurio en barómetros transportados entre puertos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-454",
+          "name": "El sótano de libros ventilados",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una biblioteca donde se comparan moho y humedad para conservar tratados sin equipo costoso",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-455",
+          "name": "La botica de ungüentos conservados",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un gabinete que prueba recipientes de cerámica, vidrio y estaño para preparados medicinales",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-456",
+          "name": "El puente de cuerdas mojadas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un laboratorio exterior donde se miden tensiones de fibras bajo lluvia y uso repetido",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-457",
+          "name": "El observatorio de golondrinas móviles",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una torre donde se registran migraciones reales para corregir almanaques de fechas fijas",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-458",
+          "name": "La sala de escalas del dolor",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una clínica donde médicos comparan descripciones de pacientes sin imponer una única medida verbal",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-459",
+          "name": "La mesa de seguros mercantiles",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una oficina donde matemáticos revisan fórmulas de riesgo usadas por compañías de navegación",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-460",
+          "name": "La colmena de polen mezclado",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un jardín experimental donde se rastrea qué flores distintas alimentan una misma comunidad de abejas",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-446",
+          "name": "Leer gacetas sin comprar un ejemplar",
+          "subgenre": "print-culture",
+          "promptText": "abrir horarios de lectura oral y decidir cómo financiar el acceso sin cobrar a quienes escuchan",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-447",
+          "name": "Incorporar correcciones de intérpretes",
+          "subgenre": "print-culture",
+          "promptText": "revisar partituras con quienes las tocaron antes de presentar una edición como definitiva",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-448",
+          "name": "Vender copias baratas con derechos claros",
+          "subgenre": "print-culture",
+          "promptText": "permitir el acceso a libros sin ocultar quién escribió la obra ni quién autorizó la reproducción",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-449",
+          "name": "Aclarar nombres de plantas entre ediciones",
+          "subgenre": "print-culture",
+          "promptText": "evitar que una traducción cambie la identificación de una especie medicinal",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-450",
+          "name": "Reutilizar periódicos sin perder fechas",
+          "subgenre": "print-culture",
+          "promptText": "transportar noticias a otras aldeas manteniendo visible cuándo y dónde se imprimieron",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-451",
+          "name": "Cambiar tipos que repiten errores",
+          "subgenre": "print-culture",
+          "promptText": "detectar desgaste en la imprenta antes de que una palabra equivocada se multiplique",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-452",
+          "name": "Dar respuesta pública a una crítica",
+          "subgenre": "print-culture",
+          "promptText": "mantener un debate abierto en la gaceta y evitar que el editor seleccione solo réplicas favorables",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-453",
+          "name": "Proteger informantes en mapas",
+          "subgenre": "print-culture",
+          "promptText": "hacer útiles los datos geográficos sin publicar nombres que puedan llevar a represalias",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-454",
+          "name": "Ventilar libros sin costear máquinas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "reducir moho en una colección con cambios de circulación de aire que las bibliotecas puedan mantener",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-455",
+          "name": "Elegir recipientes que conservan ungüentos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar materiales y explicar qué preparados cambian con la luz, humedad o metal",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-456",
+          "name": "Medir cuerdas de puente bajo lluvia",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "revisar seguridad después de mojar fibras y repetir pruebas antes de admitir carruajes pesados",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-457",
+          "name": "Corregir almanaques de migración",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "publicar rangos de fechas y condiciones en lugar de anunciar una llegada fija de golondrinas",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-458",
+          "name": "Comparar dolor sin imponer palabras",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "desarrollar un método que respete distintas formas de describir una experiencia física",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-459",
+          "name": "Revisar seguros que favorecen mercaderes",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "detectar si una fórmula de riesgo distribuye pérdidas de forma injusta entre quienes comercian",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-460",
+          "name": "Rastrear flores que alimentan una colmena",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "proteger diversidad de jardines y reconocer que una comunidad de abejas usa fuentes múltiples",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-416",
+          "name": "Estela Noriega",
+          "subgenre": "corporate",
+          "promptText": "una especialista en compras que detecta que un proveedor usa una certificación vencida para ganar contratos públicos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-417",
+          "name": "Julián Méndez",
+          "subgenre": "corporate",
+          "promptText": "un delegado de empleados que pide que los criterios de teletrabajo incluyan a quienes cuidan familiares",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-418",
+          "name": "Nina Aguilar",
+          "subgenre": "corporate",
+          "promptText": "una contadora que revela que una empresa presenta donaciones obligatorias como voluntarias",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-419",
+          "name": "Rita Cho",
+          "subgenre": "everyday-life",
+          "promptText": "una vecina que comparte un congelador comunitario y crea etiquetas para que nadie pierda alimentos ajenos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-420",
+          "name": "Mauro Vela",
+          "subgenre": "everyday-life",
+          "promptText": "un conductor que organiza viajes compartidos para personas que salen de turnos hospitalarios",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-421",
+          "name": "Dora Yáñez",
+          "subgenre": "everyday-life",
+          "promptText": "una cuidadora de perros mayores que intercambia paseos y medicamentos con otras familias",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-422",
+          "name": "Felipe Sarmiento",
+          "subgenre": "urban-drama",
+          "promptText": "un residente que investiga por qué el alumbrado nuevo deja oscura la parada donde esperan estudiantes",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-423",
+          "name": "Laila Arcos",
+          "subgenre": "urban-drama",
+          "promptText": "una vendedora callejera que negocia un espacio temporal cuando su mercado cierra por obras",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-424",
+          "name": "Néstor Salcedo",
+          "subgenre": "urban-drama",
+          "promptText": "un archivista que recopila testimonios sobre un edificio demolido y conserva desacuerdos entre antiguos vecinos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-425",
+          "name": "María Paz Rivas",
+          "subgenre": "academic-science",
+          "promptText": "una investigadora que descubre que el nombre de una participante se filtró en un conjunto de datos anonimizado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-426",
+          "name": "Javier Urrutia",
+          "subgenre": "academic-science",
+          "promptText": "un técnico que valida un cuestionario traducido con hablantes de distintas regiones antes de usarlo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-427",
+          "name": "Evelyn Tran",
+          "subgenre": "academic-science",
+          "promptText": "una estudiante que observa que el orden de los ejemplos cambia cómo sus compañeros contestan una prueba",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-428",
+          "name": "Tomás Berríos",
+          "subgenre": "civic-media",
+          "promptText": "un reportero que solicita el historial de cambios de un mapa de inundación y publica quién corrigió cada zona",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-429",
+          "name": "Yasmin Salvatierra",
+          "subgenre": "civic-media",
+          "promptText": "una productora de radio que corrige una alerta falsa usando la misma frecuencia y horario de su emisión original",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-430",
+          "name": "Pedro Kuri",
+          "subgenre": "civic-media",
+          "promptText": "un moderador de asambleas que publica el tiempo de palabra por tema, no por persona",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-416",
+          "name": "El mostrador de certificaciones vencidas",
+          "subgenre": "corporate",
+          "promptText": "en una oficina de contratación donde se contrastan sellos de proveedores con registros públicos de vigencia",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-417",
+          "name": "La sala de teletrabajo y cuidado",
+          "subgenre": "corporate",
+          "promptText": "en una empresa que compara criterios para jornadas remotas con las responsabilidades familiares de su plantilla",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-418",
+          "name": "El archivo de donaciones obligatorias",
+          "subgenre": "corporate",
+          "promptText": "en una sede donde aportes descontados de nómina aparecen como contribuciones voluntarias",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-419",
+          "name": "El congelador de etiquetas claras",
+          "subgenre": "everyday-life",
+          "promptText": "en una cocina comunitaria donde alimentos compartidos se fechan y se identifican sin revelar quién tiene menos recursos",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-420",
+          "name": "El estacionamiento de viajes hospitalarios",
+          "subgenre": "everyday-life",
+          "promptText": "en una calle donde trabajadores de turnos distintos coordinan transporte y descansos entre jornadas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-421",
+          "name": "El parque de paseos geriátricos",
+          "subgenre": "everyday-life",
+          "promptText": "en un sendero donde familias intercambian cuidado de perros mayores y horarios de medicación",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-422",
+          "name": "La parada del alumbrado incompleto",
+          "subgenre": "urban-drama",
+          "promptText": "en una esquina recién renovada donde la luz deja una zona de espera estudiantil en penumbra",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-423",
+          "name": "El corredor de puestos temporales",
+          "subgenre": "urban-drama",
+          "promptText": "en un mercado cerrado por obras donde vendedores negocian un espacio seguro hasta la reapertura",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-424",
+          "name": "La maqueta del edificio demolido",
+          "subgenre": "urban-drama",
+          "promptText": "en una biblioteca donde antiguos residentes reconstruyen un bloque desde recuerdos que no siempre coinciden",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-425",
+          "name": "La mesa de datos reidentificables",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio donde se comprueba si una muestra anonimizada todavía permite reconocer participantes",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-426",
+          "name": "El aula de traducciones validadas",
+          "subgenre": "academic-science",
+          "promptText": "en una universidad donde cuestionarios se prueban con hablantes de varias regiones antes de un estudio",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-427",
+          "name": "El banco de pruebas con ejemplos rotados",
+          "subgenre": "academic-science",
+          "promptText": "en un seminario donde se mide si el orden de preguntas altera las respuestas de los estudiantes",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-428",
+          "name": "El mapa de inundaciones versionado",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción que registra quién modificó cada zona y qué evidencia presentó",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-429",
+          "name": "La cabina de retractación sincronizada",
+          "subgenre": "civic-media",
+          "promptText": "en una emisora que reserva el mismo horario y frecuencia para corregir una alerta falsa",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-430",
+          "name": "El reloj de palabra por asunto",
+          "subgenre": "civic-media",
+          "promptText": "en una asamblea donde se compara participación en cada tema y se detectan voces ausentes",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-416",
+          "name": "Comprobar una certificación antes de contratar",
+          "subgenre": "corporate",
+          "promptText": "evitar que un sello expirado decida una licitación sin que otros proveedores tengan oportunidad de responder",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-417",
+          "name": "Incluir cuidado en criterios de teletrabajo",
+          "subgenre": "corporate",
+          "promptText": "rediseñar una política para que flexibilidad no dependa de una definición estrecha de productividad",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-418",
+          "name": "Corregir donaciones mal presentadas",
+          "subgenre": "corporate",
+          "promptText": "distinguir aportes voluntarios de descuentos obligatorios y explicar a empleados cómo se usó el dinero",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-419",
+          "name": "Compartir alimentos sin desperdicio",
+          "subgenre": "everyday-life",
+          "promptText": "mantener un congelador común con información clara sin estigmatizar a quienes toman más comida",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-420",
+          "name": "Viajar tras un turno nocturno",
+          "subgenre": "everyday-life",
+          "promptText": "organizar traslados seguros para trabajadores que salen a horas con poco transporte público",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-421",
+          "name": "Cuidar perros mayores por turnos",
+          "subgenre": "everyday-life",
+          "promptText": "coordinar paseos y tratamientos entre familias sin que el intercambio se vuelva una deuda",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-422",
+          "name": "Iluminar una parada de estudiantes",
+          "subgenre": "urban-drama",
+          "promptText": "documentar el punto ciego del alumbrado y pedir cambios antes del próximo horario escolar",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-423",
+          "name": "Proteger vendedores durante las obras",
+          "subgenre": "urban-drama",
+          "promptText": "conseguir puestos temporales y rutas de carga que mantengan ingresos mientras el mercado está cerrado",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-424",
+          "name": "Reconstruir un edificio con memorias distintas",
+          "subgenre": "urban-drama",
+          "promptText": "preservar testimonios de un inmueble demolido sin forzar una versión única de su historia",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-425",
+          "name": "Revisar una muestra supuestamente anónima",
+          "subgenre": "academic-science",
+          "promptText": "detener una publicación hasta descartar que combinaciones de datos revelen a participantes",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-426",
+          "name": "Validar un cuestionario en varios dialectos",
+          "subgenre": "academic-science",
+          "promptText": "asegurar que una traducción mida el mismo concepto sin borrar diferencias regionales",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-427",
+          "name": "Probar el orden de los ejemplos",
+          "subgenre": "academic-science",
+          "promptText": "determinar si una secuencia sesga las respuestas y publicar el efecto antes de interpretar resultados",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-428",
+          "name": "Rastrear quién cambió el mapa de inundación",
+          "subgenre": "civic-media",
+          "promptText": "mostrar cómo se revisaron las zonas y qué fuentes respaldan cada corrección",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-429",
+          "name": "Corregir una alerta donde nació el error",
+          "subgenre": "civic-media",
+          "promptText": "emitir una retractación con el mismo alcance que la advertencia falsa para reducir confusión",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-430",
+          "name": "Medir turnos por tema y no por cargo",
+          "subgenre": "civic-media",
+          "promptText": "detectar si ciertos asuntos quedan dominados por autoridades aunque se permita hablar a todos",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

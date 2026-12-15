@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-431",
+          "name": "René Alcázar",
+          "subgenre": "corporate",
+          "promptText": "un analista de beneficios que encuentra que el plan de salud ofrece cobertura distinta según la antigüedad que el empleado no controla",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-432",
+          "name": "Sara Okonkwo",
+          "subgenre": "corporate",
+          "promptText": "una supervisora que rechaza usar cámaras de productividad para justificar recortes de personal",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-433",
+          "name": "Emilia Chen",
+          "subgenre": "corporate",
+          "promptText": "una directora de compras que descubre que un proveedor oculta salarios impagos bajo una nueva razón social",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-434",
+          "name": "Víctor Millán",
+          "subgenre": "everyday-life",
+          "promptText": "un jubilado que abre su taller para enseñar a vecinos a reparar electrodomésticos sin pagar una consulta",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-435",
+          "name": "Marta Pineda",
+          "subgenre": "everyday-life",
+          "promptText": "una madre que organiza un calendario de préstamo de instrumentos musicales entre familias",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-436",
+          "name": "Luz de León",
+          "subgenre": "everyday-life",
+          "promptText": "una vecina que coordina agua y refugio para personas cuyos edificios se fumigan contra plagas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-437",
+          "name": "Félix Ochoa",
+          "subgenre": "urban-drama",
+          "promptText": "un residente que negocia dónde guardar bicicletas cuando la administración cambia el uso de un patio",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-438",
+          "name": "Manuela Sáenz",
+          "subgenre": "urban-drama",
+          "promptText": "una conductora de autobús que documenta cómo el cierre de un baño público afecta sus pausas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-439",
+          "name": "Khaled Neri",
+          "subgenre": "urban-drama",
+          "promptText": "un muralista que reúne a inquilinos nuevos y antiguos para decidir qué símbolos del barrio permanecen",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-440",
+          "name": "Sonia de la Paz",
+          "subgenre": "academic-science",
+          "promptText": "una investigadora que descubre que el consentimiento de un estudio no explica quién verá las grabaciones",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-441",
+          "name": "Derek Amaya",
+          "subgenre": "academic-science",
+          "promptText": "un técnico que identifica que las baterías de sensores reducen su precisión al final de cada turno",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-442",
+          "name": "Luciana Ríos",
+          "subgenre": "academic-science",
+          "promptText": "una docente que pide que las revisiones por pares expliquen desacuerdos en lugar de ocultarlos bajo una nota final",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-443",
+          "name": "Berta Quispe",
+          "subgenre": "civic-media",
+          "promptText": "una periodista que sigue qué recomendaciones de una auditoría municipal se implementaron y cuáles quedaron sin respuesta",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-444",
+          "name": "Marco Ellis",
+          "subgenre": "civic-media",
+          "promptText": "un productor de radio que etiqueta llamadas editadas para que los oyentes sepan cuándo se recortó una intervención",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-445",
+          "name": "Nina Morales",
+          "subgenre": "civic-media",
+          "promptText": "una archivista que compara mapas de transporte antes y después de una consulta vecinal",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-431",
+          "name": "El tablero de beneficios por antigüedad",
+          "subgenre": "corporate",
+          "promptText": "en una oficina donde la cobertura médica cambia según años de servicio y decisiones que empleados no controlan",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-432",
+          "name": "La sala de cámaras de productividad",
+          "subgenre": "corporate",
+          "promptText": "en una empresa donde grabaciones de oficina se revisan para justificar recortes y medidas disciplinarias",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-433",
+          "name": "El archivo de proveedores renombrados",
+          "subgenre": "corporate",
+          "promptText": "en una mesa de compras donde se rastrean salarios impagos ocultos tras cambios de razón social",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-434",
+          "name": "El taller vecinal de electrodomésticos",
+          "subgenre": "everyday-life",
+          "promptText": "en un garaje donde residentes aprenden reparaciones básicas y comparten herramientas sin cobrar diagnóstico",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-435",
+          "name": "La biblioteca de instrumentos musicales",
+          "subgenre": "everyday-life",
+          "promptText": "en una escuela donde familias prestan y devuelven instrumentos según calendarios flexibles",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-436",
+          "name": "El refugio de edificios fumigados",
+          "subgenre": "everyday-life",
+          "promptText": "en un centro comunitario donde residentes encuentran agua y descanso mientras tratan sus viviendas contra plagas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-437",
+          "name": "El patio de bicicletas disputado",
+          "subgenre": "urban-drama",
+          "promptText": "en un edificio donde un cambio de administración deja sin lugar seguro a quienes usan bicicleta",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-438",
+          "name": "La ruta de pausas de autobús",
+          "subgenre": "urban-drama",
+          "promptText": "en una terminal donde conductores negocian acceso a baños públicos durante sus turnos",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-439",
+          "name": "La pared de símbolos en disputa",
+          "subgenre": "urban-drama",
+          "promptText": "en una calle donde nuevos y antiguos inquilinos deciden qué imágenes representan al barrio",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-440",
+          "name": "El archivo de consentimientos audiovisuales",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio donde participantes revisan quién puede escuchar o reproducir sus grabaciones",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-441",
+          "name": "La estación de baterías al final del turno",
+          "subgenre": "academic-science",
+          "promptText": "en un aula de campo donde sensores pierden precisión conforme se agotan sus fuentes de energía",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-442",
+          "name": "La mesa de desacuerdos entre pares",
+          "subgenre": "academic-science",
+          "promptText": "en una universidad donde evaluadores registran por qué sus conclusiones divergen antes de emitir una nota",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-443",
+          "name": "El tablero de recomendaciones pendientes",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción donde cada propuesta de una auditoría municipal muestra estado, responsable y respuesta",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-444",
+          "name": "La cabina de llamadas etiquetadas",
+          "subgenre": "civic-media",
+          "promptText": "en una emisora donde fragmentos editados se identifican para que la audiencia pueda evaluar el contexto",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-445",
+          "name": "El mapa comparado de consultas",
+          "subgenre": "civic-media",
+          "promptText": "en una biblioteca donde rutas de transporte se cotejan antes y después de reuniones vecinales",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-431",
+          "name": "Explicar diferencias de cobertura médica",
+          "subgenre": "corporate",
+          "promptText": "revisar beneficios que dependen de antigüedad y buscar criterios que no castiguen trayectorias laborales discontinuas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-432",
+          "name": "Limitar cámaras de productividad",
+          "subgenre": "corporate",
+          "promptText": "negociar qué grabaciones se usan y quién puede decidir despidos a partir de ellas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-433",
+          "name": "Rastrear salarios tras un cambio de razón social",
+          "subgenre": "corporate",
+          "promptText": "proteger a trabajadores de proveedores que reaparecen en contratos con otro nombre",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-434",
+          "name": "Enseñar reparaciones sin cobrar diagnóstico",
+          "subgenre": "everyday-life",
+          "promptText": "compartir conocimientos y repuestos para que vecinos no dependan de reemplazar cada aparato",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-435",
+          "name": "Prestar instrumentos sin calendario rígido",
+          "subgenre": "everyday-life",
+          "promptText": "coordinar uso familiar y escolar sin penalizar a quienes devuelven tarde por falta de transporte",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-436",
+          "name": "Ayudar durante una fumigación sin invadir",
+          "subgenre": "everyday-life",
+          "promptText": "ofrecer refugio temporal a residentes y respetar sus decisiones sobre sus hogares y pertenencias",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-437",
+          "name": "Encontrar espacio seguro para bicicletas",
+          "subgenre": "urban-drama",
+          "promptText": "resolver un cambio de uso del patio que afecta movilidad y propiedad de residentes",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-438",
+          "name": "Garantizar baños para conductores",
+          "subgenre": "urban-drama",
+          "promptText": "cambiar una ruta o convenio para que quienes conducen tengan pausas dignas durante su turno",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-439",
+          "name": "Decidir qué símbolos quedan en el mural",
+          "subgenre": "urban-drama",
+          "promptText": "mediar entre quienes llevan mucho tiempo en el barrio y quienes acaban de llegar",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-440",
+          "name": "Aclarar el destino de grabaciones de estudio",
+          "subgenre": "academic-science",
+          "promptText": "dar consentimiento específico para cada uso y evitar que una firma genérica autorice futuras publicaciones",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-441",
+          "name": "Reemplazar baterías antes de falsear resultados",
+          "subgenre": "academic-science",
+          "promptText": "identificar cuándo cae la precisión y decidir qué mediciones deben repetirse",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-442",
+          "name": "Explicar desacuerdos de evaluación por pares",
+          "subgenre": "academic-science",
+          "promptText": "preservar distintas lecturas de un trabajo y ayudar a autores a saber qué necesitan revisar",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-443",
+          "name": "Seguir recomendaciones hasta su implementación",
+          "subgenre": "civic-media",
+          "promptText": "comprobar qué cambió después de una auditoría y quién debe responder por lo pendiente",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-444",
+          "name": "Etiquetar fragmentos de llamadas editadas",
+          "subgenre": "civic-media",
+          "promptText": "evitar que un recorte de radio se confunda con una declaración completa",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-445",
+          "name": "Comparar cambios de rutas con la consulta",
+          "subgenre": "civic-media",
+          "promptText": "determinar qué propuestas vecinales influyeron en el mapa final y cuáles fueron descartadas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

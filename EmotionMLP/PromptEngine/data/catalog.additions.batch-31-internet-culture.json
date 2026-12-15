@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "internet-culture",
+      "characters": [
+        {
+          "id": "internet-culture-char-431",
+          "name": "parece_que_no_leí",
+          "subgenre": "anonymous-forums",
+          "promptText": "un moderador que solicita a quienes participan resumir la fuente antes de discutir una captura polémica",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-432",
+          "name": "modo_borrador",
+          "subgenre": "anonymous-forums",
+          "promptText": "una usuaria que prueba una herramienta para editar publicaciones antiguas sin borrar las respuestas ajenas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-433",
+          "name": "cita_en_cuarentena",
+          "subgenre": "anonymous-forums",
+          "promptText": "un archivista que conserva enlaces cuestionados aparte hasta verificar si contienen información privada",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-434",
+          "name": "plano_de_ambiente",
+          "subgenre": "streaming-influencers",
+          "promptText": "una creadora que ajusta la cámara para no mostrar la ventana y revelar su dirección durante un directo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-435",
+          "name": "pausa_de_edición",
+          "subgenre": "streaming-influencers",
+          "promptText": "un productor que explica por qué dejó fuera una reacción emocional de un invitado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-436",
+          "name": "ventana_de_escucha",
+          "subgenre": "streaming-influencers",
+          "promptText": "una streamer que ofrece un canal separado para preguntas de la audiencia que no aparecen en pantalla",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-437",
+          "name": "llave_de_biblioteca",
+          "subgenre": "cybersecurity",
+          "promptText": "un voluntario que ayuda a familias a administrar contraseñas de cuentas compartidas sin exponerlas al chat",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-438",
+          "name": "señal_de_reinicio",
+          "subgenre": "cybersecurity",
+          "promptText": "una administradora que distingue una actualización legítima de una ventana falsa que pide credenciales",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-439",
+          "name": "rastreador_de_referidos",
+          "subgenre": "cybersecurity",
+          "promptText": "un auditor que detecta enlaces de afiliado ocultos en una guía comunitaria",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-440",
+          "name": "el_mapa_del_olor",
+          "subgenre": "niche-communities",
+          "promptText": "una integrante de un foro de perfumería que registra cómo cambia una fragancia con clima y piel sin publicar datos identificables",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-441",
+          "name": "página_de_piedras",
+          "subgenre": "niche-communities",
+          "promptText": "un coleccionista que etiqueta minerales con procedencia y método de extracción para desalentar el saqueo",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-442",
+          "name": "club_de_errores_de_máquina",
+          "subgenre": "niche-communities",
+          "promptText": "un archivista de máquinas de escribir que conserva fallos mecánicos y soluciones caseras",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-443",
+          "name": "isla_de_sesiones_cortas",
+          "subgenre": "virtual-worlds",
+          "promptText": "un arquitecto que construye actividades para visitantes que solo pueden entrar unos minutos",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-444",
+          "name": "muelle_de_grabaciones_espaciales",
+          "subgenre": "virtual-worlds",
+          "promptText": "una diseñadora que conserva recorridos de audio sin almacenar nombres de quienes participaron",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-445",
+          "name": "guardiana_de_salas_huerfanas",
+          "subgenre": "virtual-worlds",
+          "promptText": "una moderadora que ayuda a decidir el destino de habitaciones cuyos autores desaparecieron",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "internet-culture-loc-431",
+          "name": "El hilo de lectura antes de opinar",
+          "subgenre": "anonymous-forums",
+          "promptText": "en una comunidad donde participantes resumen la fuente original antes de debatir una captura o fragmento",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-432",
+          "name": "El editor de publicaciones antiguas",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un foro que permite actualizar textos previos sin eliminar respuestas útiles de otras personas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-433",
+          "name": "La cuarentena de enlaces dudosos",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un repositorio donde se revisan direcciones que podrían contener información privada o maliciosa",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-434",
+          "name": "La cabina sin ventanas visibles",
+          "subgenre": "streaming-influencers",
+          "promptText": "en un estudio donde la cámara evita revelar la dirección del creador por el paisaje exterior",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-435",
+          "name": "El registro de reacciones omitidas",
+          "subgenre": "streaming-influencers",
+          "promptText": "en un equipo de edición donde invitados pueden consultar por qué ciertas imágenes no llegaron al corte",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-436",
+          "name": "El canal de preguntas fuera de cuadro",
+          "subgenre": "streaming-influencers",
+          "promptText": "en una transmisión donde espectadores envían consultas sin que sus nombres aparezcan públicamente",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-437",
+          "name": "El mostrador de cuentas compartidas",
+          "subgenre": "cybersecurity",
+          "promptText": "en una biblioteca donde familias aprenden a gestionar accesos sin enviar contraseñas en mensajes",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-438",
+          "name": "La pantalla de reinicios legítimos",
+          "subgenre": "cybersecurity",
+          "promptText": "en una comunidad que compara avisos de actualización y detecta ventanas falsas de acceso",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-439",
+          "name": "La mesa de enlaces afiliados",
+          "subgenre": "cybersecurity",
+          "promptText": "en un sitio colaborativo donde se identifican comisiones ocultas en guías y recomendaciones",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-440",
+          "name": "El catálogo de perfumes por clima",
+          "subgenre": "niche-communities",
+          "promptText": "en un foro donde aficionados comparan aromas con contexto de temperatura y sin registrar identidades",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-441",
+          "name": "La mesa comunitaria de dureza mineral",
+          "subgenre": "niche-communities",
+          "promptText": "en un taller de campo donde aficionados comparan cantos sueltos con luz rasante y escala de Mohs sin extraer muestras de una reserva protegida",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-442",
+          "name": "El taller de fallos mecanográficos",
+          "subgenre": "niche-communities",
+          "promptText": "en un archivo donde máquinas de escribir conservan averías y reparaciones hechas por aficionados",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-443",
+          "name": "El archipiélago de visitas breves",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un mundo virtual con actividades que pueden completarse sin conexión prolongada",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-444",
+          "name": "La pasarela de audio anónimo",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un jardín digital donde se reproducen recorridos sonoros sin almacenar nombres de participantes",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-445",
+          "name": "El censo de habitaciones huérfanas",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un servidor donde comunidades deciden si preservar, cerrar o transformar espacios sin autor activo",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "internet-culture-motive-431",
+          "name": "Leer la fuente antes de debatir la captura",
+          "subgenre": "anonymous-forums",
+          "promptText": "evitar que un recorte falso domine la discusión y mantener un enlace a la publicación original",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-432",
+          "name": "Editar el pasado sin borrar respuestas",
+          "subgenre": "anonymous-forums",
+          "promptText": "permitir que un usuario corrija un post antiguo sin eliminar aportes de personas que ya respondieron",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-433",
+          "name": "Aislar enlaces que podrían filtrar datos",
+          "subgenre": "anonymous-forums",
+          "promptText": "revisar direcciones en un espacio seguro antes de que alguien las abra desde su cuenta personal",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-434",
+          "name": "Evitar que la cámara revele el hogar",
+          "subgenre": "streaming-influencers",
+          "promptText": "encuadrar un directo sin mostrar ventanas, reflejos o señales que permitan localizar al creador",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-435",
+          "name": "Explicar una decisión de edición",
+          "subgenre": "streaming-influencers",
+          "promptText": "dar contexto a invitados cuya reacción emotiva quedó fuera sin exponer imágenes sensibles",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-436",
+          "name": "Recibir preguntas sin exhibir al espectador",
+          "subgenre": "streaming-influencers",
+          "promptText": "crear un canal de consulta que no convierta cada nombre de usuario en parte del espectáculo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-437",
+          "name": "Gestionar claves familiares con seguridad",
+          "subgenre": "cybersecurity",
+          "promptText": "enseñar prácticas de acceso compartido sin copiar contraseñas en chats o documentos abiertos",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-438",
+          "name": "Distinguir actualización de robo de credenciales",
+          "subgenre": "cybersecurity",
+          "promptText": "verificar ventanas emergentes antes de que la comunidad entregue sus accesos",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-439",
+          "name": "Declarar comisiones en una recomendación",
+          "subgenre": "cybersecurity",
+          "promptText": "identificar vínculos de afiliación que pueden influir en una guía aparentemente neutral",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-440",
+          "name": "Comparar perfumes sin perfilar usuarios",
+          "subgenre": "niche-communities",
+          "promptText": "registrar variaciones de aroma según condiciones sin crear una base de datos sobre cuerpos concretos",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-441",
+          "name": "Atribuir minerales a una extracción responsable",
+          "subgenre": "niche-communities",
+          "promptText": "proteger colecciones y desalentar saqueo publicando la procedencia comprobable de cada muestra",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-442",
+          "name": "Conservar averías además de reparaciones",
+          "subgenre": "niche-communities",
+          "promptText": "crear un archivo de máquinas antiguas que ayude a reparar sin fingir que cada modelo funciona igual",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-443",
+          "name": "Diseñar para conexiones breves",
+          "subgenre": "virtual-worlds",
+          "promptText": "crear actividades satisfactorias para visitantes que no pueden permanecer conectados durante horas",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-444",
+          "name": "Compartir audio sin almacenar identidades",
+          "subgenre": "virtual-worlds",
+          "promptText": "conservar recorridos sonoros y permitir que sus autores permanezcan anónimos",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-445",
+          "name": "Decidir qué ocurre con una sala huérfana",
+          "subgenre": "virtual-worlds",
+          "promptText": "respetar la ausencia del autor y las necesidades de una comunidad que todavía usa el espacio",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

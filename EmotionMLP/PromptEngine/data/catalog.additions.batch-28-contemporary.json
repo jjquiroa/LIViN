@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-386",
+          "name": "Maite Roca",
+          "subgenre": "corporate",
+          "promptText": "una analista de recursos humanos que cuestiona un ascenso basado en disponibilidad fuera de horario y propone medir resultados",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-387",
+          "name": "Ernesto Vidal",
+          "subgenre": "corporate",
+          "promptText": "un proveedor pequeño que pide que una cadena publique los plazos reales de pago a subcontratistas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-388",
+          "name": "Yasmin Solano",
+          "subgenre": "corporate",
+          "promptText": "una diseñadora que descubre que el software de selección filtra candidaturas por código postal",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-389",
+          "name": "Vicente Abad",
+          "subgenre": "everyday-life",
+          "promptText": "un vecino que convierte un pasillo vacío en intercambio de plantas y pregunta antes de mover las macetas ajenas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-390",
+          "name": "Rocío Nakai",
+          "subgenre": "everyday-life",
+          "promptText": "una madre que coordina tareas escolares entre familias con turnos rotativos sin elegir un único horario dominante",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-391",
+          "name": "Hassan Villaseñor",
+          "subgenre": "everyday-life",
+          "promptText": "un repartidor que organiza un punto de descanso con comercios dispuestos a ofrecer agua y baño",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-392",
+          "name": "Mireia Salas",
+          "subgenre": "urban-drama",
+          "promptText": "una inquilina que descubre que la nueva terraza del edificio impide a vecinos con movilidad reducida usar el patio",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-393",
+          "name": "Abel Contreras",
+          "subgenre": "urban-drama",
+          "promptText": "un vendedor de mercado que busca una regla justa para el espacio compartido durante una remodelación",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-394",
+          "name": "Karla Méndez",
+          "subgenre": "urban-drama",
+          "promptText": "una adolescente que recopila sonidos del barrio antes de que una avenida nueva cambie su paisaje acústico",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-395",
+          "name": "Fátima Serra",
+          "subgenre": "academic-science",
+          "promptText": "una investigadora que publica datos nulos de un estudio sobre sueño aunque su equipo esperaba un resultado positivo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-396",
+          "name": "Luis Chavarría",
+          "subgenre": "academic-science",
+          "promptText": "un técnico de campo que pide ser autor del informe por haber diseñado el método de muestreo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-397",
+          "name": "Sora Medina",
+          "subgenre": "academic-science",
+          "promptText": "una estudiante que compara las respuestas de una encuesta en papel y en pantalla para detectar sesgo de interfaz",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-398",
+          "name": "Paola Baeza",
+          "subgenre": "civic-media",
+          "promptText": "una editora que hace seguimiento de promesas de transporte y enlaza cada cifra con su documento de origen",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-399",
+          "name": "Amir Salcedo",
+          "subgenre": "civic-media",
+          "promptText": "un verificador que corrige fechas equivocadas en carteles de vacunas antes de que circule la fotografía",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-400",
+          "name": "Rita Campos",
+          "subgenre": "civic-media",
+          "promptText": "una facilitadora de un foro público que registra qué participantes nunca tuvieron turno de palabra",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-386",
+          "name": "La sala de ascensos por resultados",
+          "subgenre": "corporate",
+          "promptText": "en una oficina donde se compara trabajo entregado con presencia nocturna antes de promocionar a alguien",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-387",
+          "name": "El tablero de pagos a proveedores",
+          "subgenre": "corporate",
+          "promptText": "en una cadena comercial donde cada factura muestra cuánto tardó en pagarse a pequeñas empresas",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-388",
+          "name": "El laboratorio de selección ciega",
+          "subgenre": "corporate",
+          "promptText": "en una sala de contratación que compara candidaturas con y sin datos de código postal",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-389",
+          "name": "El pasillo de plantas intercambiables",
+          "subgenre": "everyday-life",
+          "promptText": "en un edificio donde vecinos intercambian esquejes y acuerdan qué espacios pueden ocupar",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-390",
+          "name": "La mesa escolar de turnos variables",
+          "subgenre": "everyday-life",
+          "promptText": "en un centro comunitario que organiza apoyo educativo para familias con horarios laborales cambiantes",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-391",
+          "name": "El descanso abierto a repartidores",
+          "subgenre": "everyday-life",
+          "promptText": "en una red de comercios donde trabajadores móviles pueden hidratarse y usar un baño sin comprar",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-392",
+          "name": "El vestíbulo de cajas numeradas",
+          "subgenre": "urban-drama",
+          "promptText": "en un edificio próximo a la venta donde residentes comparan promesas de conservación con cajas de mudanza que ya tienen etiquetas",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-393",
+          "name": "El mercado bajo remodelación",
+          "subgenre": "urban-drama",
+          "promptText": "en una plaza cubierta donde vendedores negocian lugares y rutas durante obras prolongadas",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-394",
+          "name": "La esquina de sonidos por venir",
+          "subgenre": "urban-drama",
+          "promptText": "en una sala vecinal donde grabaciones del barrio se comparan con el ruido previsto de una nueva avenida",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-395",
+          "name": "El archivo de resultados nulos",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio donde estudios sin efecto se conservan para evitar repetir experimentos innecesarios",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-396",
+          "name": "La mesa de métodos de campo",
+          "subgenre": "academic-science",
+          "promptText": "en una universidad que revisa quién diseñó el muestreo y quién aparece como autor del informe",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-397",
+          "name": "El aula de encuestas paralelas",
+          "subgenre": "academic-science",
+          "promptText": "en un centro de investigación que compara respuestas en papel y pantalla para medir sesgo de interfaz",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-398",
+          "name": "El mapa de promesas de transporte",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción donde cada compromiso se enlaza con su presupuesto, fecha y documento original",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-399",
+          "name": "La pared de fechas vacunales corregidas",
+          "subgenre": "civic-media",
+          "promptText": "en una clínica donde carteles y fotografías virales se cotejan con horarios vigentes",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-400",
+          "name": "El cronómetro de turnos públicos",
+          "subgenre": "civic-media",
+          "promptText": "en un foro municipal que muestra quién habló, cuánto tiempo y quién aún espera participar",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-386",
+          "name": "Promover por resultados, no por desvelo",
+          "subgenre": "corporate",
+          "promptText": "cambiar un criterio de ascenso que penaliza a quienes no pueden permanecer conectados después de su jornada",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-387",
+          "name": "Hacer visibles los retrasos a proveedores",
+          "subgenre": "corporate",
+          "promptText": "negociar plazos de pago que no obliguen a pequeños negocios a financiar a una cadena grande",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-388",
+          "name": "Comprobar el sesgo del código postal",
+          "subgenre": "corporate",
+          "promptText": "investigar si una herramienta de selección excluye candidatos por vivir en ciertos barrios",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-389",
+          "name": "Intercambiar plantas con consentimiento",
+          "subgenre": "everyday-life",
+          "promptText": "mantener un pasillo compartido atractivo sin mover objetos o esquejes sin autorización",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-390",
+          "name": "Organizar tareas para turnos distintos",
+          "subgenre": "everyday-life",
+          "promptText": "crear apoyo escolar que no favorezca solo a las familias con horario tradicional",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-391",
+          "name": "Dar descanso sin exigir una compra",
+          "subgenre": "everyday-life",
+          "promptText": "conseguir que comercios ofrezcan agua y baño a repartidores sin convertir la ayuda en consumo obligatorio",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-392",
+          "name": "Recuperar el patio accesible",
+          "subgenre": "urban-drama",
+          "promptText": "revisar una obra que bloqueó una ruta común y acordar una solución con los residentes afectados",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-393",
+          "name": "Repartir puestos durante remodelación",
+          "subgenre": "urban-drama",
+          "promptText": "proteger el ingreso de vendedores y mantener rutas seguras para clientes mientras dura la obra",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-394",
+          "name": "Registrar qué sonidos desaparecerán",
+          "subgenre": "urban-drama",
+          "promptText": "documentar el paisaje acústico previo y discutir cómo una avenida afectará a quienes viven cerca",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-395",
+          "name": "Publicar un resultado sin efecto",
+          "subgenre": "academic-science",
+          "promptText": "decidir cómo presentar datos nulos para que sean útiles y no se interpreten como fracaso personal",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-396",
+          "name": "Reconocer el diseño del muestreo",
+          "subgenre": "academic-science",
+          "promptText": "corregir la autoría de un informe incorporando a quien creó el método y no solo a quien redactó",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-397",
+          "name": "Detectar sesgos de pantalla",
+          "subgenre": "academic-science",
+          "promptText": "comparar encuestas digitales e impresas antes de atribuir sus diferencias a la opinión pública",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-398",
+          "name": "Rastrear una promesa hasta el presupuesto",
+          "subgenre": "civic-media",
+          "promptText": "distinguir un anuncio de campaña de un compromiso financiado con fecha y responsable",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-399",
+          "name": "Corregir una fecha que sigue circulando",
+          "subgenre": "civic-media",
+          "promptText": "actualizar fotografías virales con información vigente sin culpar a quienes las compartieron",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-400",
+          "name": "Repartir la palabra en el foro",
+          "subgenre": "civic-media",
+          "promptText": "rediseñar turnos para que la participación no dependa de ser la persona más rápida o insistente",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

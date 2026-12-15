@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-326",
+          "name": "Julia Arce",
+          "subgenre": "civic-media",
+          "promptText": "una cronista de rutas escolares que registra cruces peligrosos junto a niños y evita publicar ubicaciones en tiempo real",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-327",
+          "name": "Mateo Beltrán",
+          "subgenre": "civic-media",
+          "promptText": "un bibliotecario de barrio que presta equipos para producir boletines y enseña a corregirlos después de publicados",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-328",
+          "name": "Samira Kuri",
+          "subgenre": "civic-media",
+          "promptText": "una periodista de datos que encuentra que el presupuesto de parques cuenta árboles plantados pero no los que sobrevivieron",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-329",
+          "name": "Raúl Ibáñez",
+          "subgenre": "civic-media",
+          "promptText": "un representante vecinal que adapta las reuniones para que los trabajadores nocturnos envíen preguntas con antelación",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-330",
+          "name": "Eva Machado",
+          "subgenre": "civic-media",
+          "promptText": "una productora de radio que contrasta rumores de cierre de una clínica con documentos y testimonios de pacientes",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-331",
+          "name": "Daniela Osei",
+          "subgenre": "civic-media",
+          "promptText": "una diseñadora de señalética pública que prueba si los avisos de evacuación se entienden sin depender del color",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-332",
+          "name": "Nicolás Sanz",
+          "subgenre": "civic-media",
+          "promptText": "un mediador que conserva desacuerdos en las minutas para que un consenso aparente no borre las objeciones",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-333",
+          "name": "Pilar Benítez",
+          "subgenre": "civic-media",
+          "promptText": "una editora escolar que invita a los citados a revisar contexto sin entregarles control sobre la conclusión",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-334",
+          "name": "Said Alvarado",
+          "subgenre": "civic-media",
+          "promptText": "un archivista de fotografías barriales que pregunta a las familias qué imágenes prefieren no digitalizar",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-335",
+          "name": "Mónica Huerta",
+          "subgenre": "civic-media",
+          "promptText": "una investigadora local que enseña a reconocer gráficas engañosas en campañas sobre transporte",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-336",
+          "name": "Esteban Rojas",
+          "subgenre": "civic-media",
+          "promptText": "un operador de anuncios municipales que detecta una campaña partidaria disfrazada de servicio público",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-337",
+          "name": "Rebeca Pinto",
+          "subgenre": "civic-media",
+          "promptText": "una intérprete de reuniones que hace visibles las dudas cuando una traducción técnica parece demasiado segura",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-338",
+          "name": "Joel Mena",
+          "subgenre": "civic-media",
+          "promptText": "un diseñador de formularios que entrevista a quienes abandonan un trámite antes de decidir qué campos sobran",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-339",
+          "name": "Lina Pacheco",
+          "subgenre": "civic-media",
+          "promptText": "una coordinadora de una radio de emergencia que prueba mensajes con oyentes mayores antes de una temporada de lluvias",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-340",
+          "name": "Braulio Ferrer",
+          "subgenre": "civic-media",
+          "promptText": "un reportero deportivo que sigue el destino de una cancha prometida en campaña y escucha a quienes la usan cada tarde",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-326",
+          "name": "La ruta escolar dibujada en el suelo",
+          "subgenre": "civic-media",
+          "promptText": "en una calle donde estudiantes y cuidadores marcan cruces peligrosos y acuerdan qué datos no deben difundirse",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-327",
+          "name": "El laboratorio de boletines vecinales",
+          "subgenre": "civic-media",
+          "promptText": "en una biblioteca equipada para redactar, publicar y corregir noticias comunitarias sin intermediarios comerciales",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-328",
+          "name": "El tablero de árboles supervivientes",
+          "subgenre": "civic-media",
+          "promptText": "en un parque donde se comparan plantaciones prometidas con la sombra que realmente creció",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-329",
+          "name": "La sala de reuniones por turnos",
+          "subgenre": "civic-media",
+          "promptText": "en un centro comunitario que recibe preguntas de trabajadores nocturnos y publica respuestas junto al acta",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-330",
+          "name": "La cabina de rumores contrastados",
+          "subgenre": "civic-media",
+          "promptText": "en una emisora próxima a una clínica donde se verifican avisos de servicio antes de transmitirlos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-331",
+          "name": "La estación de señalética probada",
+          "subgenre": "civic-media",
+          "promptText": "en un pasillo municipal donde los mensajes de evacuación se ensayan con lectores de distintas edades",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-332",
+          "name": "El archivo de objeciones conservadas",
+          "subgenre": "civic-media",
+          "promptText": "en un salón de asamblea donde las actas registran desacuerdos y versiones sucesivas de cada acuerdo",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-333",
+          "name": "El taller de citas revisables",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción escolar donde los entrevistados pueden señalar errores de contexto antes de la publicación",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-334",
+          "name": "La bóveda de álbumes consentidos",
+          "subgenre": "civic-media",
+          "promptText": "en un archivo local donde cada familia administra el acceso y la digitalización de sus fotografías",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-335",
+          "name": "El aula de gráficas públicas",
+          "subgenre": "civic-media",
+          "promptText": "en un centro de transporte donde residentes comparan cifras de viajes con su experiencia cotidiana",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-336",
+          "name": "La cartelera de avisos autenticados",
+          "subgenre": "civic-media",
+          "promptText": "en una plaza con anuncios municipales verificados y un registro visible de quién pagó cada mensaje",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-337",
+          "name": "El foro de interpretación visible",
+          "subgenre": "civic-media",
+          "promptText": "en una sala donde se proyectan dudas y matices de traducción junto a las declaraciones oficiales",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-338",
+          "name": "El mostrador de trámites abandonados",
+          "subgenre": "civic-media",
+          "promptText": "en una oficina que invita a explicar por qué un formulario quedó incompleto y qué información resultó difícil de dar",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-339",
+          "name": "El estudio de alertas ensayadas",
+          "subgenre": "civic-media",
+          "promptText": "en una radio de barrio que prueba mensajes de lluvia con oyentes antes de emitirlos durante una emergencia",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-340",
+          "name": "La cancha con promesas fechadas",
+          "subgenre": "civic-media",
+          "promptText": "en un campo deportivo con un mural que compara compromisos electorales, presupuestos y el uso actual del espacio",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-326",
+          "name": "Publicar una ruta segura sin rastrear niños",
+          "subgenre": "civic-media",
+          "promptText": "compartir evidencias de cruces peligrosos sin exponer horarios o trayectos personales de estudiantes",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-327",
+          "name": "Corregir una noticia ya distribuida",
+          "subgenre": "civic-media",
+          "promptText": "mantener visible la rectificación de un boletín y explicar qué cambió sin fingir que la primera versión nunca existió",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-328",
+          "name": "Contar los árboles que sobrevivieron",
+          "subgenre": "civic-media",
+          "promptText": "revisar un indicador de parque que premia plantaciones simbólicas aunque los árboles no prosperen",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-329",
+          "name": "Incluir a quienes trabajan de noche",
+          "subgenre": "civic-media",
+          "promptText": "dar peso real a las preguntas enviadas fuera de la hora de asamblea y mostrar cómo influyeron en la decisión",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-330",
+          "name": "Verificar el posible cierre de una clínica",
+          "subgenre": "civic-media",
+          "promptText": "separar rumores, documentos y testimonios antes de alarmar a pacientes que dependen de sus servicios",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-331",
+          "name": "Diseñar alertas que no dependan del color",
+          "subgenre": "civic-media",
+          "promptText": "comprobar que las instrucciones públicas puedan entenderse con daltonismo, baja visión o una pantalla dañada",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-332",
+          "name": "Conservar una objeción en el acta",
+          "subgenre": "civic-media",
+          "promptText": "evitar que la minuta convierta una decisión discutida en unanimidad para facilitar su aprobación",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-333",
+          "name": "Revisar una cita sin censura",
+          "subgenre": "civic-media",
+          "promptText": "corregir contexto y errores fácticos sin conceder a la persona citada veto sobre la investigación",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-334",
+          "name": "Respetar fotografías que no se digitalizan",
+          "subgenre": "civic-media",
+          "promptText": "preservar un archivo útil aceptando que algunas familias prefieren no convertir sus recuerdos en datos públicos",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-335",
+          "name": "Detectar una gráfica engañosa",
+          "subgenre": "civic-media",
+          "promptText": "explicar cómo una escala recortada altera el debate de transporte y publicar los datos para que otros los revisen",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-336",
+          "name": "Distinguir servicio público de propaganda",
+          "subgenre": "civic-media",
+          "promptText": "identificar quién financia un anuncio y retirar la apariencia de neutralidad cuando es partidario",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-337",
+          "name": "Mostrar la incertidumbre de una traducción",
+          "subgenre": "civic-media",
+          "promptText": "evitar que una interpretación demasiado fluida borre una duda relevante en la consulta vecinal",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-338",
+          "name": "Rediseñar el formulario que nadie termina",
+          "subgenre": "civic-media",
+          "promptText": "reducir campos y explicar por qué se pide cada dato sin excluir a quienes abandonaron el trámite",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-339",
+          "name": "Probar avisos antes de la tormenta",
+          "subgenre": "civic-media",
+          "promptText": "hacer que los mensajes de emergencia sean claros para oyentes mayores y para quienes no usan aplicaciones",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-340",
+          "name": "Seguir una cancha prometida",
+          "subgenre": "civic-media",
+          "promptText": "averiguar dónde quedó el presupuesto anunciado y quién decide el futuro del espacio que la comunidad ya utiliza",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

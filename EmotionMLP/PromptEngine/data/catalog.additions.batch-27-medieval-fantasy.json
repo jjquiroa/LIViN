@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [
+        {
+          "id": "medieval-fantasy-char-371",
+          "name": "Isandro Nubealta",
+          "subgenre": "high-fantasy",
+          "promptText": "un jinete de grifos que entrega mensajes entre fortalezas y averigua por qué las aves evitan un valle recién poblado",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-372",
+          "name": "Vela de los Sauces",
+          "subgenre": "high-fantasy",
+          "promptText": "una jardinera de árboles conscientes que ayuda a una aldea a pedir permiso antes de talar un bosque que la protege",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-373",
+          "name": "Tarin Escudorojo",
+          "subgenre": "high-fantasy",
+          "promptText": "un aprendiz de escudo encantado que busca una defensa que proteja también a quienes no portan armas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-374",
+          "name": "Mara Vellón",
+          "subgenre": "dark-fantasy",
+          "promptText": "una costurera que remienda mortajas y encuentra en cada dobladillo una marca dejada por un muerto que no descansó",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-375",
+          "name": "Ovidio del Pozo Ciego",
+          "subgenre": "dark-fantasy",
+          "promptText": "un aguador que escucha nombres bajo el agua y teme que el nuevo señor use el pozo para vigilar a sus vasallos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-376",
+          "name": "Lidia Nacarada",
+          "subgenre": "dark-fantasy",
+          "promptText": "una curandera que puede aliviar pesadillas ajenas pero se niega a decidir qué recuerdos deben olvidarse",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-377",
+          "name": "Peregrín Tazaquieta",
+          "subgenre": "taverns-guilds",
+          "promptText": "un posadero que permite que los viajeros salden una noche contando una historia útil para el siguiente huésped",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-378",
+          "name": "Mara Sidraoscura",
+          "subgenre": "taverns-guilds",
+          "promptText": "una destiladora que reconstruye una receta comunal tras la muerte de quien la guardaba",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-379",
+          "name": "Gil de la Mesa Larga",
+          "subgenre": "taverns-guilds",
+          "promptText": "un organizador de gremio que invita a aprendices a votar sobre las reglas que antes solo decidían los maestros",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-380",
+          "name": "Avelina de Torrefría",
+          "subgenre": "feudal-politics",
+          "promptText": "una regente que propone rotar la custodia de un puente entre tres aldeas que lo repararon juntas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-381",
+          "name": "Rashad Benaluz",
+          "subgenre": "feudal-politics",
+          "promptText": "un emisario que debe negociar un intercambio de rehenes sin convertir a sus familias en moneda política",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-382",
+          "name": "Martín Cendal",
+          "subgenre": "feudal-politics",
+          "promptText": "un notario que descubre que una carta de vasallaje fue copiada con una cláusula que nadie recuerda haber aceptado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-383",
+          "name": "Rocío del Bisel",
+          "subgenre": "arcane-academies",
+          "promptText": "una estudiante de cristales que documenta cómo la luz de cada aula altera el resultado del mismo experimento",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-384",
+          "name": "Maese Fabián Tiralínea",
+          "subgenre": "arcane-academies",
+          "promptText": "un docente de runas que permite que sus alumnos cuestionen el orden tradicional de los símbolos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-385",
+          "name": "Nayeli Esquivel",
+          "subgenre": "arcane-academies",
+          "promptText": "una investigadora que diseña un examen oral donde los estudiantes pueden demostrar razonamiento sin memorizar fórmulas exactas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "medieval-fantasy-loc-371",
+          "name": "El valle que los grifos rehúyen",
+          "subgenre": "high-fantasy",
+          "promptText": "en una cuenca recién habitada donde las aves mensajeras cambian de rumbo y los colonos no saben por qué",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-372",
+          "name": "La arboleda de permiso antiguo",
+          "subgenre": "high-fantasy",
+          "promptText": "en un bosque consciente que protege una aldea y responde a las solicitudes de tala con frutos o silencio",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-373",
+          "name": "El bastión de escudos comunes",
+          "subgenre": "high-fantasy",
+          "promptText": "en una fortaleza donde los encantamientos defensivos cubren tanto a combatientes como a civiles",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-374",
+          "name": "El taller de mortajas marcadas",
+          "subgenre": "dark-fantasy",
+          "promptText": "en una sastrería funeraria donde las prendas aparecen bordadas con señales que los muertos no dejaron en vida",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-375",
+          "name": "El pozo que recuerda nombres",
+          "subgenre": "dark-fantasy",
+          "promptText": "en una plaza donde el agua devuelve voces y los habitantes temen que un gobernante las escuche",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-376",
+          "name": "La enfermería de sueños ajenos",
+          "subgenre": "dark-fantasy",
+          "promptText": "en una casa de curación donde se comparten pesadillas pero nadie puede borrar las de otra persona sin permiso",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-377",
+          "name": "La posada de relatos pagables",
+          "subgenre": "taverns-guilds",
+          "promptText": "en un refugio donde una historia práctica puede saldar una noche y quedar como consejo para futuros viajeros",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-378",
+          "name": "La destilería de la receta común",
+          "subgenre": "taverns-guilds",
+          "promptText": "en un taller gremial donde una fórmula de sidra sobrevivió solo en los recuerdos de sus antiguos aprendices",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-379",
+          "name": "La mesa de votos de aprendices",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una taberna donde jóvenes artesanos pueden proponer y votar cambios a las reglas del gremio",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-380",
+          "name": "El puente de las tres custodias",
+          "subgenre": "feudal-politics",
+          "promptText": "en un cruce reparado por tres aldeas que ahora disputan quién debe vigilarlo y cobrar su paso",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-381",
+          "name": "El patio del intercambio de rehenes",
+          "subgenre": "feudal-politics",
+          "promptText": "en una fortaleza fronteriza donde familias y enviados discuten cómo liberar cautivos sin humillarlos",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-382",
+          "name": "El archivo de vasallajes copiados",
+          "subgenre": "feudal-politics",
+          "promptText": "en una escribanía con versiones de pactos señoriales cuyas cláusulas no coinciden",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-383",
+          "name": "El aula de cristales cambiantes",
+          "subgenre": "arcane-academies",
+          "promptText": "en un laboratorio cuyas ventanas alteran la luz y producen resultados distintos en experimentos supuestamente idénticos",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-384",
+          "name": "La sala de runas reordenables",
+          "subgenre": "arcane-academies",
+          "promptText": "en un taller donde estudiantes prueban secuencias mágicas que contradicen el canon del maestro",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-385",
+          "name": "El tribunal de respuestas razonadas",
+          "subgenre": "arcane-academies",
+          "promptText": "en una cámara de examen donde el alumnado puede explicar su proceso sin recitar fórmulas de memoria",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "medieval-fantasy-motive-371",
+          "name": "Averiguar por qué se apartan los grifos",
+          "subgenre": "high-fantasy",
+          "promptText": "estudiar las rutas de vuelo y las nuevas construcciones antes de acusar a los colonos o a las aves",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-372",
+          "name": "Solicitar permiso al bosque",
+          "subgenre": "high-fantasy",
+          "promptText": "convencer a la aldea de escuchar a los árboles antes de talarlos y decidir qué hacer si la respuesta no es verbal",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-373",
+          "name": "Crear un escudo para quienes no combaten",
+          "subgenre": "high-fantasy",
+          "promptText": "adaptar una defensa mágica que proteja a civiles sin convertirlos en obstáculos para la guardia",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-374",
+          "name": "Leer la marca en la mortaja",
+          "subgenre": "dark-fantasy",
+          "promptText": "averiguar si el bordado expresa un deseo del difunto o una amenaza de alguien vivo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-375",
+          "name": "Proteger las voces del pozo",
+          "subgenre": "dark-fantasy",
+          "promptText": "decidir si cubrir la fuente evita la vigilancia o silencia a quienes la usan para despedirse",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-376",
+          "name": "Respetar la memoria de una pesadilla",
+          "subgenre": "dark-fantasy",
+          "promptText": "aliviar el dolor sin borrar un recuerdo que la persona considera esencial para entenderse",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-377",
+          "name": "Pagar con un consejo útil",
+          "subgenre": "taverns-guilds",
+          "promptText": "diseñar un intercambio de hospitalidad que no obligue a los viajeros a revelar historias íntimas",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-378",
+          "name": "Reconstruir una receta sin dueño único",
+          "subgenre": "taverns-guilds",
+          "promptText": "reunir versiones de una bebida comunal y decidir cómo reconocer a quienes la conservaron",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-379",
+          "name": "Abrir las reglas del gremio a aprendices",
+          "subgenre": "taverns-guilds",
+          "promptText": "negociar voto joven sin dejar que los maestros conviertan la consulta en una ceremonia vacía",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-380",
+          "name": "Rotar la custodia del puente",
+          "subgenre": "feudal-politics",
+          "promptText": "acordar responsabilidades entre aldeas que comparten el costo de reparar el paso",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-381",
+          "name": "Liberar rehenes sin prolongar la disputa",
+          "subgenre": "feudal-politics",
+          "promptText": "negociar garantías que permitan devolver a las personas cautivas sin tratarlas como bienes",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-382",
+          "name": "Restaurar la cláusula original",
+          "subgenre": "feudal-politics",
+          "promptText": "comparar copias de un vasallaje y averiguar si la diferencia fue un error de escribanía o una imposición",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-383",
+          "name": "Repetir el experimento bajo otra luz",
+          "subgenre": "arcane-academies",
+          "promptText": "determinar qué resultados dependen del aula antes de declarar falsa la investigación de una estudiante",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-384",
+          "name": "Cuestionar el orden de las runas",
+          "subgenre": "arcane-academies",
+          "promptText": "probar una secuencia alternativa con seguridad y permitir que la evidencia cambie el canon docente",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-385",
+          "name": "Evaluar razonamiento sin recitación",
+          "subgenre": "arcane-academies",
+          "promptText": "revisar un examen que confunde memoria literal con comprensión de una fórmula",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

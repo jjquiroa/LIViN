@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "cyberpunk",
+      "characters": [
+        {
+          "id": "cyberpunk-char-371",
+          "name": "Gala Osei",
+          "subgenre": "megacorporations",
+          "promptText": "una negociadora de seguros que descubre que la empresa clasifica barrios según datos comprados a clínicas privadas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-372",
+          "name": "Min Park",
+          "subgenre": "megacorporations",
+          "promptText": "un técnico de mantenimiento que busca impedir que la compañía subcontrate reparaciones peligrosas sin informar a residentes",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-373",
+          "name": "Olga Serrat",
+          "subgenre": "megacorporations",
+          "promptText": "una inspectora de compras que rastrea piezas defectuosas hasta una filial que cambió de nombre",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-374",
+          "name": "Rian Salgado",
+          "subgenre": "underground-hackers",
+          "promptText": "un programador que desarrolla una herramienta para que los repartidores revisen si sus rutas son alteradas en tiempo real",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-375",
+          "name": "Tomi Adeyemi",
+          "subgenre": "underground-hackers",
+          "promptText": "una especialista en redes mesh que enseña a bibliotecas a comunicarse durante apagones",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-376",
+          "name": "Nora Vuk",
+          "subgenre": "underground-hackers",
+          "promptText": "una analista de malware que quiere publicar indicadores de ataque sin filtrar archivos privados de las víctimas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-377",
+          "name": "Beatriz Ko",
+          "subgenre": "transhumanism",
+          "promptText": "una usuaria de implante auditivo que diseña filtros para conciertos sin aceptar perfiles comerciales de su escucha",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-378",
+          "name": "Emil Farah",
+          "subgenre": "transhumanism",
+          "promptText": "un técnico de prótesis oculares que ofrece calibración comunitaria cuando el fabricante cierra el servicio local",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-379",
+          "name": "Lucía Téllez",
+          "subgenre": "transhumanism",
+          "promptText": "una paciente con interfaz táctil que pide que su silencio durante el diagnóstico no sea registrado como consentimiento",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-380",
+          "name": "Dara “Soga” Ledesma",
+          "subgenre": "black-market",
+          "promptText": "una compradora de baterías robadas que establece un código para rechazar celdas dañadas aunque sean baratas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-381",
+          "name": "Jonas Abebe",
+          "subgenre": "black-market",
+          "promptText": "un vendedor de mapas de transporte filtrados que oculta ubicaciones de refugios de emergencia",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-382",
+          "name": "Mayra Kato",
+          "subgenre": "black-market",
+          "promptText": "una intermediaria de medicamentos refrigerados que verifica la cadena de frío antes de aceptar un encargo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-383",
+          "name": "Sofía Tambo",
+          "subgenre": "climate-ecologies",
+          "promptText": "una cuidadora de jardines de lluvia que compara inundaciones con mapas de alcantarillas privatizadas",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-384",
+          "name": "Rakesh Imani",
+          "subgenre": "climate-ecologies",
+          "promptText": "un mecánico de compuertas que adapta canales para que peces migratorios atraviesen el distrito industrial",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-385",
+          "name": "Elisa Morán",
+          "subgenre": "climate-ecologies",
+          "promptText": "una productora de sal comestible que prueba métodos solares antes de que el calor vuelva tóxicas las pozas",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "cyberpunk-loc-371",
+          "name": "La cámara de primas sanitarias",
+          "subgenre": "megacorporations",
+          "promptText": "en una oficina donde aseguradoras clasifican riesgos barriales con historiales clínicos comprados a terceros",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-372",
+          "name": "El túnel de mantenimiento subcontratado",
+          "subgenre": "megacorporations",
+          "promptText": "en un complejo corporativo donde residentes ignoran quién repara las conducciones peligrosas bajo sus viviendas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-373",
+          "name": "El depósito de piezas renombradas",
+          "subgenre": "megacorporations",
+          "promptText": "en una bodega donde componentes defectuosos reaparecen bajo el nombre de una filial recién creada",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-374",
+          "name": "El mapa de rutas verificables",
+          "subgenre": "underground-hackers",
+          "promptText": "en un nodo comunitario donde repartidores comparan desvíos impuestos por plataformas y publican alternativas seguras",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-375",
+          "name": "La biblioteca de malla autónoma",
+          "subgenre": "underground-hackers",
+          "promptText": "en un centro de lectura cuyos equipos forman una red local durante cortes eléctricos",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-376",
+          "name": "La mesa de indicadores limpios",
+          "subgenre": "underground-hackers",
+          "promptText": "en un refugio digital donde se comparten señales de malware sin adjuntar archivos privados de víctimas",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-377",
+          "name": "El auditorio de escucha sin perfiles",
+          "subgenre": "transhumanism",
+          "promptText": "en una clínica acústica donde usuarios calibran implantes sin enviar sus hábitos de escucha a anunciantes",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-378",
+          "name": "El taller de prótesis de barrio",
+          "subgenre": "transhumanism",
+          "promptText": "en una cooperativa que repara componentes visuales cuando el fabricante abandona el distrito",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-379",
+          "name": "La consulta del consentimiento táctil",
+          "subgenre": "transhumanism",
+          "promptText": "en un laboratorio donde las interfaces distinguen silencio, pausa y autorización explícita",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-380",
+          "name": "La inspección de baterías de segunda mano",
+          "subgenre": "black-market",
+          "promptText": "en un puesto clandestino donde cada celda se mide antes de venderse y las unidades riesgosas se apartan",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-381",
+          "name": "El puesto de mapas con refugios borrados",
+          "subgenre": "black-market",
+          "promptText": "en un mercado de información donde las rutas filtradas omiten deliberadamente refugios de emergencia",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-382",
+          "name": "El frío de medicamentos sin factura",
+          "subgenre": "black-market",
+          "promptText": "en una cámara de intercambio donde se comprueba la cadena térmica de fármacos fuera del sistema oficial",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-383",
+          "name": "El jardín de lluvia sobre tuberías privadas",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una plaza que se inunda cada temporada y oculta quién controla los desagües que deberían evacuarla",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-384",
+          "name": "La compuerta de paso migratorio",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un canal industrial donde peces y mercancías compiten por una ruta regulada por sensores",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-385",
+          "name": "Las pozas de sal bajo calor extremo",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una costa de producción alimentaria donde el aumento térmico altera la seguridad de la cosecha",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "cyberpunk-motive-371",
+          "name": "Impugnar primas basadas en historiales ajenos",
+          "subgenre": "megacorporations",
+          "promptText": "averiguar cómo una aseguradora obtiene datos clínicos de barrio y exigir una evaluación que no penalice a pacientes",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-372",
+          "name": "Revelar quién mantiene las conducciones",
+          "subgenre": "megacorporations",
+          "promptText": "identificar la subcontrata responsable antes de que una avería exponga a residentes a sustancias peligrosas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-373",
+          "name": "Rastrear piezas tras un cambio de nombre",
+          "subgenre": "megacorporations",
+          "promptText": "probar que una filial vende componentes que ya fueron retirados sin detener reparaciones esenciales",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-374",
+          "name": "Comparar rutas alteradas por plataforma",
+          "subgenre": "underground-hackers",
+          "promptText": "ayudar a repartidores a detectar desvíos que aumentan el riesgo y publicar opciones seguras",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-375",
+          "name": "Mantener una biblioteca conectada sin red",
+          "subgenre": "underground-hackers",
+          "promptText": "organizar una malla local para que los usuarios conserven acceso a información durante apagones",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-376",
+          "name": "Compartir indicadores sin divulgar víctimas",
+          "subgenre": "underground-hackers",
+          "promptText": "publicar señales técnicas útiles mientras se protegen documentos, identidades y comunicaciones privadas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-377",
+          "name": "Escuchar sin vender perfiles biométricos",
+          "subgenre": "transhumanism",
+          "promptText": "calibrar un implante auditivo para un concierto sin convertir la experiencia sensorial en producto comercial",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-378",
+          "name": "Reparar prótesis después del cierre local",
+          "subgenre": "transhumanism",
+          "promptText": "formar técnicos comunitarios para mantener dispositivos visuales sin depender de un servicio remoto desaparecido",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-379",
+          "name": "No confundir pausa con consentimiento",
+          "subgenre": "transhumanism",
+          "promptText": "modificar una interfaz médica que registra como aceptación el silencio de quien está procesando información",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-380",
+          "name": "Rechazar baterías baratas pero dañadas",
+          "subgenre": "black-market",
+          "promptText": "crear controles asequibles para que el mercado clandestino no distribuya celdas que puedan incendiar viviendas",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-381",
+          "name": "Vender mapas sin exponer refugios",
+          "subgenre": "black-market",
+          "promptText": "compartir rutas de transporte útiles sin revelar ubicaciones que deben permanecer protegidas",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-382",
+          "name": "Comprobar frío antes de entregar fármacos",
+          "subgenre": "black-market",
+          "promptText": "decidir si un lote mantuvo temperatura segura cuando sus vendedores no pueden presentar documentación oficial",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-383",
+          "name": "Abrir los desagües privatizados",
+          "subgenre": "climate-ecologies",
+          "promptText": "comparar inundaciones con los mapas de tuberías y exigir mantenimiento que no traslade agua a otro vecindario",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-384",
+          "name": "Dejar pasar peces por el distrito industrial",
+          "subgenre": "climate-ecologies",
+          "promptText": "ajustar las compuertas para la migración sin interrumpir de forma peligrosa las operaciones de la fábrica",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-385",
+          "name": "Asegurar sal comestible durante la ola de calor",
+          "subgenre": "climate-ecologies",
+          "promptText": "validar un método solar de producción antes de que la cosecha contaminada llegue a los mercados",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

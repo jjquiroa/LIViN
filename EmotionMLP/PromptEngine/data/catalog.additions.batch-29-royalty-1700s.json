@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-401",
+          "name": "Noor al-Hakim",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una observadora de cometas que compara cartas de marineros con registros del observatorio y anota cuándo ambos difieren",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-402",
+          "name": "Margaret Duval",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una partera que recoge datos sobre fiebre puerperal y negocia cómo compartirlos sin nombrar pacientes",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-403",
+          "name": "José Carlos de Silva",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un agrimensor que mide caminos con ruedas y pasos para averiguar cuánto cambia una cuenta según el método",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-404",
+          "name": "Emil Nkosi",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un fabricante de termómetros que prueba la expansión del mercurio en distintos climas antes de imprimir instrucciones",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-405",
+          "name": "Clara Sanz",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una botánica que estudia plantas medicinales y deja que las comunidades locales revisen sus descripciones",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-406",
+          "name": "Hassan Leclerc",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un constructor de molinos que calcula el rendimiento del viento y registra las jornadas sin brisa",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-407",
+          "name": "Sophie Mensah",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una química que prueba tintes naturales con muestras de lana donadas y devuelve los restos a sus dueños",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-408",
+          "name": "Mateo de la Croix",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un matemático que revisa una tabla náutica y marca qué datos vienen de observaciones propias y cuáles de copias",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-409",
+          "name": "Eugenia Valdés",
+          "subgenre": "print-culture",
+          "promptText": "una editora que ofrece a lectores una hoja separada para corregir nombres mal impresos sin desechar el libro entero",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-410",
+          "name": "Romain Kader",
+          "subgenre": "print-culture",
+          "promptText": "un vendedor ambulante que entrega recibos de hojas políticas para que los compradores conozcan quién financió la tirada",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-411",
+          "name": "Helena Faria",
+          "subgenre": "print-culture",
+          "promptText": "una grabadora que conserva una plancha gastada para enseñar cómo cambió una imagen a lo largo de varias impresiones",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-412",
+          "name": "Ciro Bensaïd",
+          "subgenre": "print-culture",
+          "promptText": "un traductor que imprime notas al pie cuando una frase diplomática tiene dos lecturas plausibles",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-413",
+          "name": "Lotte van Rijn",
+          "subgenre": "print-culture",
+          "promptText": "una encuadernadora que añade índices a almanaques usados por navegantes con poca luz",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-414",
+          "name": "Amadou Rivière",
+          "subgenre": "print-culture",
+          "promptText": "un impresor que facilita tipos grandes para lectores mayores sin cobrar una edición aparte",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-415",
+          "name": "Elisa Montalbán",
+          "subgenre": "print-culture",
+          "promptText": "una redactora que distingue una columna de opinión de un informe oficial con marcas visuales claras",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-401",
+          "name": "El observatorio de cartas discrepantes",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una torre donde navegantes y astrónomos cotejan trayectorias de cometas y registran observaciones que no coinciden",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-402",
+          "name": "El observatorio de vetas superpuestas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una cantera habilitada como observatorio donde naturalistas comparan granos de piedra de distintas profundidades para reconstruir qué capas se depositaron primero",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-403",
+          "name": "El camino de ruedas y pasos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una ruta de medición donde agrimensores comparan distancias obtenidas con métodos distintos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-404",
+          "name": "El taller de termómetros climáticos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una fábrica de instrumentos donde mercurio y escalas se prueban en lugares cálidos y fríos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-405",
+          "name": "El herbario de descripciones revisables",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un jardín donde botánicos anotan plantas medicinales y expertos locales corrigen sus nombres",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-406",
+          "name": "El molino de jornadas sin viento",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una loma donde se calcula el rendimiento de aspas y se archivan también los días inmóviles",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-407",
+          "name": "La mesa de tintes devueltos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un laboratorio donde muestras de lana se prueban con tintes naturales y se devuelven a sus propietarios",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-408",
+          "name": "La carta náutica de procedencias",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una oficina marítima donde cada dato de ruta indica si fue observado o copiado de otra tabla",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-409",
+          "name": "La hoja de correcciones reemplazables",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde lectores reciben páginas corregidas sin tener que desechar el volumen original",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-410",
+          "name": "El puesto de recibos políticos",
+          "subgenre": "print-culture",
+          "promptText": "en una plaza donde panfletos muestran quién pagó la tirada y quién autorizó su distribución",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-411",
+          "name": "El archivo de planchas gastadas",
+          "subgenre": "print-culture",
+          "promptText": "en un taller donde estampas viejas se conservan para observar qué detalles se perdieron con cada impresión",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-412",
+          "name": "La imprenta de notas diplomáticas",
+          "subgenre": "print-culture",
+          "promptText": "en un obrador donde expresiones ambiguas aparecen con traducciones alternativas en los márgenes",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-413",
+          "name": "La mesa de almanaques de letra ampliada",
+          "subgenre": "print-culture",
+          "promptText": "en un muelle donde navegantes consultan índices legibles durante guardias nocturnas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-414",
+          "name": "El taller de tipos grandes",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta que adapta tamaño y espaciado para lectores mayores sin tratarlos como una edición de lujo",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-415",
+          "name": "La cartelera de opinión diferenciada",
+          "subgenre": "print-culture",
+          "promptText": "en una gaceta donde reportes oficiales y columnas personales usan marcas visuales distintas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-401",
+          "name": "Conciliar cartas celestes que no coinciden",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "decidir qué trayectoria publicar y conservar observaciones divergentes en vez de elegir la del observatorio más prestigioso",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-402",
+          "name": "Compartir datos médicos sin nombres",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar tratamientos entre parteras protegiendo la identidad y la voluntad de cada paciente",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-403",
+          "name": "Acordar una medida de camino reproducible",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "determinar por qué pasos y ruedas dan distancias distintas y explicarlo antes de fijar una tasa",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-404",
+          "name": "Calibrar termómetros para varios climas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "imprimir instrucciones que no asuman que el mercurio se comporta igual en todos los puertos",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-405",
+          "name": "Dejar que expertos locales corrijan el herbario",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "publicar conocimientos botánicos sin reducir sus nombres a una equivalencia académica incompleta",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-406",
+          "name": "Contar también los días sin viento",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "calcular rendimiento de molinos sin seleccionar solo jornadas que favorecen la inversión",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-407",
+          "name": "Devolver muestras después de probar tintes",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "investigar colores naturales sin apropiarse de lana ni ocultar daños en las fibras donadas",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-408",
+          "name": "Marcar el origen de cada dato náutico",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "distinguir observación directa y copia para que navegantes conozcan la incertidumbre de la tabla",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-409",
+          "name": "Corregir nombres sin destruir el libro",
+          "subgenre": "print-culture",
+          "promptText": "insertar una hoja revisada y permitir que la edición inicial conserve su valor documental",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-410",
+          "name": "Identificar quién financió un panfleto",
+          "subgenre": "print-culture",
+          "promptText": "hacer visibles patrocinadores políticos para que los compradores evalúen el mensaje con contexto",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-411",
+          "name": "Conservar una plancha como evidencia",
+          "subgenre": "print-culture",
+          "promptText": "documentar el desgaste de una estampa sin vender una copia tardía como impresión original",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-412",
+          "name": "Imprimir alternativas para una frase ambigua",
+          "subgenre": "print-culture",
+          "promptText": "evitar que una traducción diplomática obligue al lector a aceptar una sola interpretación",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-413",
+          "name": "Hacer legible un almanaque en cubierta",
+          "subgenre": "print-culture",
+          "promptText": "adaptar índices y tamaño de letra para guardias nocturnas sin subir el precio de consulta",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-414",
+          "name": "Compartir tipos grandes sin recargo",
+          "subgenre": "print-culture",
+          "promptText": "producir ediciones accesibles para lectores mayores sin cobrarles como si fueran un lujo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-415",
+          "name": "Distinguir informe de opinión en la gaceta",
+          "subgenre": "print-culture",
+          "promptText": "usar señales claras para que el lector sepa qué texto comunica un hecho y cuál defiende una postura",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

@@ -1,0 +1,70 @@
+# ==========================================
+# SECURITY AND CREDENTIALS
+# ==========================================
+.env
+.env*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+!appsettings.json
+*.pem
+*.key
+*.pfx
+*.p12
+
+# ==========================================
+# .NET 10 AND VISUAL STUDIO
+# ==========================================
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+publish/
+*.nupkg
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ==========================================
+# DATABASES
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+
+# ==========================================
+# OS AND IDES
+# ==========================================
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json

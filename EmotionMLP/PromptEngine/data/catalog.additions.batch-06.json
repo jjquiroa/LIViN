@@ -1,0 +1,2751 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [
+        {
+          "id": "medieval-fantasy-char-71",
+          "name": "Rhoswen Bell",
+          "subgenre": "taverns-guilds",
+          "promptText": "una organizadora de juegos de feria que cambia las reglas cuando descubre que una prueba de fuerza excluye a quienes construyeron el premio",
+          "tags": [
+            "role:organizer",
+            "theme:fair-play"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-72",
+          "name": "Tavik Merrow",
+          "subgenre": "high-fantasy",
+          "promptText": "un cuidador de árboles frutales que injerta variedades de regiones lejanas y registra qué sabores sobreviven al cambio de suelo",
+          "tags": [
+            "skill:horticulture",
+            "knowledge:botany"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-73",
+          "name": "Inara Cleft",
+          "subgenre": "dark-fantasy",
+          "promptText": "una talladora de exvotos que deja sin rostro las figuras ofrecidas por personas que no desean que su plegaria se vuelva pública",
+          "tags": [
+            "craft:woodcarving",
+            "theme:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-74",
+          "name": "Maese Pell Ordan",
+          "subgenre": "feudal-politics",
+          "promptText": "un inspector de caminos que verifica las reparaciones con los carreteros que usan la ruta antes de certificar el trabajo ante el señor local",
+          "tags": [
+            "role:inspector",
+            "theme:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-75",
+          "name": "Leda Wyn",
+          "subgenre": "taverns-guilds",
+          "promptText": "una maestra de cocina de gremio que enseña a reconocer plantas comestibles por el olor y pide a cada aprendiz que describa sus propios límites al recolectar",
+          "tags": [
+            "role:teacher",
+            "knowledge:herbalism"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-76",
+          "name": "Odo Tern",
+          "subgenre": "high-fantasy",
+          "promptText": "un afinador de piedras resonantes que detecta cámaras huecas bajo los caminos, pero no abre ninguna sin averiguar quién depende de ella",
+          "tags": [
+            "skill:acoustics",
+            "value:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-77",
+          "name": "Sister Yara Pell",
+          "subgenre": "dark-fantasy",
+          "promptText": "una copista de epitafios que deja que las familias revisen cada palabra y mantiene dos versiones cuando no logran ponerse de acuerdo",
+          "tags": [
+            "role:scribe",
+            "theme:grief"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-78",
+          "name": "Corbel Dane",
+          "subgenre": "feudal-politics",
+          "promptText": "un administrador de molinos que publica las horas de molienda y reserva una franja para aldeas que no pueden llegar al río durante el día",
+          "tags": [
+            "role:administrator",
+            "theme:access"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-79",
+          "name": "Mira Solenne",
+          "subgenre": "taverns-guilds",
+          "promptText": "una intérprete de danzas regionales que enseña los pasos sin exigir vestimenta ceremonial y anota qué movimientos cada comunidad considera propios",
+          "tags": [
+            "craft:dance",
+            "theme:cultural-respect"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-80",
+          "name": "Edrin Pike",
+          "subgenre": "high-fantasy",
+          "promptText": "un cuidador de faros interiores que enciende señales en pasos de montaña y ha recibido una respuesta desde una cumbre sin torre",
+          "tags": [
+            "role:beacon-keeper",
+            "theme:communication"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-81",
+          "name": "Alda Vey",
+          "subgenre": "dark-fantasy",
+          "promptText": "una lavandera de vendajes que distingue heridas antiguas de recientes por las manchas y se niega a revelar quién llegó primero al refugio",
+          "tags": [
+            "role:launderer",
+            "value:confidentiality"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-82",
+          "name": "Rennic Holt",
+          "subgenre": "feudal-politics",
+          "promptText": "un árbitro de disputas entre aprendices que pide a cada parte demostrar una tarea antes de escuchar quién heredará el puesto de maestro",
+          "tags": [
+            "role:arbiter",
+            "theme:merit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-83",
+          "name": "Fara Noll",
+          "subgenre": "taverns-guilds",
+          "promptText": "una reparadora de carros que cambia piezas entre viajeros varados y lleva un cuaderno para devolver cada favor cuando alguien vuelve a tener recursos",
+          "tags": [
+            "craft:cart-repair",
+            "theme:mutual-aid"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-84",
+          "name": "Veylan Oris",
+          "subgenre": "high-fantasy",
+          "promptText": "un guardián de jardines de piedra que escucha voces distintas en cada estatua y registra cuáles aparecen solo después de una poda",
+          "tags": [
+            "role:groundskeeper",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-85",
+          "name": "Dessa Marr",
+          "subgenre": "dark-fantasy",
+          "promptText": "una cuidadora de refugios de invierno que pregunta a los viajeros qué historia desean contar antes de asignarles una cama junto a otros huéspedes",
+          "tags": [
+            "role:host",
+            "theme:dignity"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "medieval-fantasy-loc-51",
+          "name": "La feria de los premios reparados",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una feria donde los premios se fabrican con herramientas reparadas y cada objeto conserva el nombre de quien lo salvó del desuso",
+          "tags": [
+            "setting:fairground",
+            "theme:craft"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-52",
+          "name": "El huerto de injertos extranjeros",
+          "subgenre": "high-fantasy",
+          "promptText": "en un huerto donde árboles de tierras lejanas dan frutos con semillas que no corresponden a ninguna de sus especies conocidas",
+          "tags": [
+            "setting:orchard",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-53",
+          "name": "El cobertizo de los exvotos sin rostro",
+          "subgenre": "dark-fantasy",
+          "promptText": "en un cobertizo de ofrendas talladas donde las figuras anónimas cambian de postura cuando sus dueños regresan a visitarlas",
+          "tags": [
+            "setting:shrine",
+            "bridge:dream"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-54",
+          "name": "La calzada de las reparaciones certificadas",
+          "subgenre": "feudal-politics",
+          "promptText": "en una calzada con marcas de cada reparación y un tramo intacto que figura como reconstruido por tres cuadrillas distintas",
+          "tags": [
+            "setting:road",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-55",
+          "name": "La cocina de plantas reconocibles",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una cocina gremial donde las plantas recolectadas conservan el aroma de las colinas donde crecieron, incluso después de secarse",
+          "tags": [
+            "setting:guild-kitchen",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-56",
+          "name": "La cámara bajo las piedras cantoras",
+          "subgenre": "high-fantasy",
+          "promptText": "en una cámara subterránea que responde con notas diferentes según quién golpea el suelo y desde qué camino llegó",
+          "tags": [
+            "setting:underground-chamber",
+            "bridge:portal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-57",
+          "name": "El claustro de epitafios dobles",
+          "subgenre": "dark-fantasy",
+          "promptText": "en un claustro donde algunas lápidas tienen dos epitafios y ambos describen vidas incompatibles de la misma persona",
+          "tags": [
+            "setting:cloister",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-58",
+          "name": "El molino de las horas reservadas",
+          "subgenre": "feudal-politics",
+          "promptText": "en un molino con horarios grabados en la rueda y un espacio vacío entre turnos que nadie recuerda haber concedido",
+          "tags": [
+            "setting:mill",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-59",
+          "name": "La pista de danzas sin traje",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una pista de baile abierta donde los pasos se enseñan sin atuendo ritual y las huellas dibujan patrones de varias aldeas",
+          "tags": [
+            "setting:dance-hall",
+            "community:travelers"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-60",
+          "name": "El faro de la cumbre muda",
+          "subgenre": "high-fantasy",
+          "promptText": "en un faro de paso montañoso que recibe señales luminosas desde una cumbre donde no hay torre, camino ni asentamiento",
+          "tags": [
+            "setting:mountain-pass",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-61",
+          "name": "La lavandería del refugio",
+          "subgenre": "dark-fantasy",
+          "promptText": "en una lavandería de refugio donde los vendajes se ordenan por tamaño y las etiquetas describen lesiones que todavía no han ocurrido",
+          "tags": [
+            "setting:refuge",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-62",
+          "name": "El patio de pruebas del gremio",
+          "subgenre": "feudal-politics",
+          "promptText": "en un patio de oficios donde los aprendices demuestran tareas ante sus pares y una herramienta se adelanta a los movimientos de quien la usa",
+          "tags": [
+            "setting:guild-yard",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-63",
+          "name": "La herrería de carros varados",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una herrería junto al camino donde piezas de carros llegan solas durante la noche y encajan en vehículos que nadie ha visto",
+          "tags": [
+            "setting:roadside-forge",
+            "bridge:accident"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-64",
+          "name": "El jardín de estatuas podadas",
+          "subgenre": "high-fantasy",
+          "promptText": "en un jardín cuyas estatuas cambian de expresión después de cada poda y parecen responder a preguntas que se hicieron en otro idioma",
+          "tags": [
+            "setting:sculpture-garden",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-65",
+          "name": "El dormitorio de los huéspedes sin relato",
+          "subgenre": "dark-fantasy",
+          "promptText": "en un refugio invernal donde las camas se asignan según el relato que cada viajero desea compartir y una plaza permanece siempre apartada",
+          "tags": [
+            "setting:winter-refuge",
+            "theme:dignity"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "medieval-fantasy-motive-51",
+          "name": "El premio hecho con herramientas ajenas",
+          "subgenre": "taverns-guilds",
+          "promptText": "decidir quién merece recibir una herramienta reparada por varias manos cuando la feria solo permite entregar el premio a una persona",
+          "tags": [
+            "theme:craft",
+            "conflict:credit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-52",
+          "name": "La semilla que no pertenece al árbol",
+          "subgenre": "high-fantasy",
+          "promptText": "averiguar si un fruto imposible debe plantarse o conservarse como evidencia cuando su semilla podría alterar los cultivos de toda la comarca",
+          "tags": [
+            "theme:botany",
+            "conflict:stewardship"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-53",
+          "name": "La ofrenda que cambia de postura",
+          "subgenre": "dark-fantasy",
+          "promptText": "decidir si devolver una talla anónima a su dueño cuando la figura parece modificar su gesto cada vez que alguien la visita",
+          "tags": [
+            "theme:privacy",
+            "conflict:interpretation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-54",
+          "name": "La calzada reconstruida tres veces",
+          "subgenre": "feudal-politics",
+          "promptText": "averiguar por qué varias cuadrillas figuran como responsables de una reparación que nadie recuerda haber visto y quién debe responder por el tramo dañado",
+          "tags": [
+            "theme:accountability",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-55",
+          "name": "El aroma de la colina distante",
+          "subgenre": "taverns-guilds",
+          "promptText": "identificar una planta de origen desconocido antes de servirla en la cocina del gremio, aunque su olor sea familiar para todos los aprendices",
+          "tags": [
+            "theme:food-safety",
+            "conflict:uncertainty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-56",
+          "name": "La nota bajo el camino",
+          "subgenre": "high-fantasy",
+          "promptText": "decidir si abrir una cámara que responde a quienes la llaman cuando varias aldeas dependen de la calzada construida encima",
+          "tags": [
+            "conflict:safety",
+            "theme:curiosity"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-57",
+          "name": "Los dos epitafios de una vida",
+          "subgenre": "dark-fantasy",
+          "promptText": "determinar cuál de dos epitafios conservar cuando ambos parecen sinceros y las familias no coinciden en cómo recordar a la persona",
+          "tags": [
+            "theme:grief",
+            "conflict:memory"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-58",
+          "name": "El turno que nadie concedió",
+          "subgenre": "feudal-politics",
+          "promptText": "averiguar quién reservó un intervalo de molienda y si mantenerlo beneficia a una aldea que no puede acudir al río durante el día",
+          "tags": [
+            "theme:access",
+            "conflict:authority"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-59",
+          "name": "La danza sin pertenencia",
+          "subgenre": "taverns-guilds",
+          "promptText": "acordar cómo enseñar una danza compartida por varias aldeas sin declarar que una sola comunidad es su dueña legítima",
+          "tags": [
+            "theme:cultural-respect",
+            "conflict:credit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-60",
+          "name": "La señal desde la cumbre vacía",
+          "subgenre": "high-fantasy",
+          "promptText": "responder a una señal de auxilio que proviene de una montaña sin torre y decidir quién puede emprender la subida con recursos limitados",
+          "tags": [
+            "theme:communication",
+            "conflict:safety"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-61",
+          "name": "Los vendajes del día siguiente",
+          "subgenre": "dark-fantasy",
+          "promptText": "decidir si advertir a los viajeros sobre lesiones que aún no han sufrido cuando las etiquetas del refugio describen heridas con precisión",
+          "tags": [
+            "theme:care",
+            "conflict:uncertainty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-62",
+          "name": "La herramienta que anticipa el gesto",
+          "subgenre": "feudal-politics",
+          "promptText": "determinar si una prueba de oficio es justa cuando una herramienta altera el resultado antes de que el aprendiz complete la tarea",
+          "tags": [
+            "theme:merit",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-63",
+          "name": "Las piezas que llegaron solas",
+          "subgenre": "taverns-guilds",
+          "promptText": "encontrar a quién pertenecen piezas que encajan en carros ausentes y decidir cuánto puede retrasarse una caravana para averiguarlo",
+          "tags": [
+            "theme:provenance",
+            "conflict:time-limit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-64",
+          "name": "La estatua que responde en otra lengua",
+          "subgenre": "high-fantasy",
+          "promptText": "interpretar las respuestas de un jardín de estatuas sin asumir que sus expresiones significan lo mismo para todos los visitantes",
+          "tags": [
+            "theme:communication",
+            "conflict:interpretation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-65",
+          "name": "La cama apartada",
+          "subgenre": "dark-fantasy",
+          "promptText": "decidir si ocupar una cama reservada para alguien que aún no llega cuando otra persona necesita refugio y nadie conoce el motivo de la espera",
+          "tags": [
+            "theme:dignity",
+            "conflict:scarcity"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    },
+    {
+      "id": "cyberpunk",
+      "characters": [
+        {
+          "id": "cyberpunk-char-56",
+          "name": "Mara Vennix",
+          "subgenre": "black-market",
+          "promptText": "una restauradora de medidores de agua que devuelve a cada edificio los datos sin corregir y explica qué lecturas fueron estimadas",
+          "tags": [
+            "craft:meter-repair",
+            "value:transparency"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-57",
+          "name": "Tilo Senn",
+          "subgenre": "transhumanism",
+          "promptText": "un asesor de ergonomía neural que ayuda a usuarios a desactivar sugerencias automáticas sin perder acceso a funciones básicas",
+          "tags": [
+            "role:advisor",
+            "theme:agency"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-58",
+          "name": "Rika Omari",
+          "subgenre": "underground-hackers",
+          "promptText": "una mensajera de boletines impresos que lleva actualizaciones de red a zonas desconectadas y marca dónde sus lectores piden menos información",
+          "tags": [
+            "role:courier",
+            "theme:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-59",
+          "name": "Galen Rook",
+          "subgenre": "megacorporations",
+          "promptText": "un auditor de créditos de carbono que visita los techos verdes financiados por la empresa para comprobar quién los mantiene después de la inauguración",
+          "tags": [
+            "role:auditor",
+            "theme:stewardship"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-60",
+          "name": "Vina Korr",
+          "subgenre": "black-market",
+          "promptText": "una comerciante de prótesis modulares que entrega diagramas de mantenimiento para que sus clientes no dependan de una sola clínica",
+          "tags": [
+            "role:merchant",
+            "value:education"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-61",
+          "name": "Juno Arlen",
+          "subgenre": "transhumanism",
+          "promptText": "una investigadora de fatiga sensorial que pregunta a cada voluntario qué señales quiere medir y cuáles considera demasiado íntimas",
+          "tags": [
+            "role:researcher",
+            "theme:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-62",
+          "name": "Basil Kade",
+          "subgenre": "underground-hackers",
+          "promptText": "un cartógrafo de redes de agua que publica mapas sin coordenadas exactas para revelar cortes repetidos sin exponer hogares vulnerables",
+          "tags": [
+            "skill:mapping",
+            "theme:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-63",
+          "name": "Olen Sato",
+          "subgenre": "megacorporations",
+          "promptText": "un portavoz de una empresa de reciclaje que invita a los trabajadores de clasificación a revisar los anuncios antes de llamarlos sostenibles",
+          "tags": [
+            "role:spokesperson",
+            "theme:worker-voice"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-64",
+          "name": "Demi Quill",
+          "subgenre": "black-market",
+          "promptText": "una restauradora de juguetes mecánicos que conserva las reparaciones anteriores y reconoce qué piezas fueron sustituidas para ocultar un defecto",
+          "tags": [
+            "craft:toy-restoration",
+            "skill:forensics"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-65",
+          "name": "Ishan Vale",
+          "subgenre": "transhumanism",
+          "promptText": "un diseñador de interfaces de memoria que permite a sus clientes ordenar recuerdos por sensación y no por las categorías clínicas del sistema",
+          "tags": [
+            "role:designer",
+            "theme:identity"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-66",
+          "name": "Kori Dune",
+          "subgenre": "underground-hackers",
+          "promptText": "una coordinadora de radios de azotea que organiza turnos de transmisión para que los barrios no compitan por la misma frecuencia durante emergencias",
+          "tags": [
+            "role:coordinator",
+            "community:mutual-aid"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-67",
+          "name": "Nima Rell",
+          "subgenre": "megacorporations",
+          "promptText": "una técnica de clasificación de residuos que registra qué productos no pueden reciclarse pese a llevar el sello verde de la compañía",
+          "tags": [
+            "role:technician",
+            "value:honesty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-68",
+          "name": "Sorin Pax",
+          "subgenre": "black-market",
+          "promptText": "un corredor de baterías reparadas que prueba cada celda con los compradores presentes en lugar de aceptar certificados emitidos por vendedores",
+          "tags": [
+            "role:broker",
+            "value:verification"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-69",
+          "name": "Aya Morrow",
+          "subgenre": "transhumanism",
+          "promptText": "una terapeuta de adaptación a implantes que deja espacio para que sus pacientes describan una sensación antes de nombrarla como síntoma",
+          "tags": [
+            "role:therapist",
+            "value:patient-led-care"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-70",
+          "name": "Lexi Ordan",
+          "subgenre": "underground-hackers",
+          "promptText": "un técnico de agua comunitaria que instala alarmas locales sin enviar lecturas a servidores corporativos y enseña a interpretar cada aviso",
+          "tags": [
+            "role:technician",
+            "theme:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "cyberpunk-loc-51",
+          "name": "El archivo de medidores sin corregir",
+          "subgenre": "black-market",
+          "promptText": "en un depósito de medidores usados donde las lecturas originales reaparecen después de que cada aparato se reinicia",
+          "tags": [
+            "setting:warehouse",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-52",
+          "name": "La clínica de sugerencias apagadas",
+          "subgenre": "transhumanism",
+          "promptText": "en una clínica donde las interfaces neuronales muestran las recomendaciones que el usuario rechazó y las registran como decisiones aceptadas",
+          "tags": [
+            "setting:clinic",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-53",
+          "name": "La imprenta del distrito sin red",
+          "subgenre": "underground-hackers",
+          "promptText": "en una imprenta comunitaria que recibe boletines impresos desde barrios sin conexión y encuentra una edición firmada por un colectivo aún no formado",
+          "tags": [
+            "setting:print-shop",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-54",
+          "name": "El jardín de créditos verdes",
+          "subgenre": "megacorporations",
+          "promptText": "en una terraza corporativa donde las plantas están etiquetadas como créditos de carbono y algunas raíces atraviesan el piso de la oficina",
+          "tags": [
+            "setting:rooftop-garden",
+            "bridge:accident"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-55",
+          "name": "El mostrador de prótesis desmontables",
+          "subgenre": "black-market",
+          "promptText": "en un mostrador de módulos protésicos donde cada pieza incluye un diagrama de reparación y una conexión no documentada",
+          "tags": [
+            "setting:market",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-56",
+          "name": "El pabellón de fatiga sensorial",
+          "subgenre": "transhumanism",
+          "promptText": "en una sala de pruebas donde luces y sonidos se detienen si el participante lo solicita, excepto una señal que sigue activa sin explicación",
+          "tags": [
+            "setting:research-clinic",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-57",
+          "name": "La cartoteca de cañerías veladas",
+          "subgenre": "underground-hackers",
+          "promptText": "en una cartoteca de agua donde los mapas omiten números de vivienda y muestran el mismo corte en barrios que no comparten tuberías",
+          "tags": [
+            "setting:map-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-58",
+          "name": "El auditorio de anuncios revisados",
+          "subgenre": "megacorporations",
+          "promptText": "en un auditorio de reciclaje donde los anuncios pasan por revisión de los clasificadores y una pantalla reproduce comentarios de una sesión futura",
+          "tags": [
+            "setting:corporate-auditorium",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-59",
+          "name": "El taller de juguetes de precisión",
+          "subgenre": "black-market",
+          "promptText": "en un taller mecánico donde los juguetes restaurados se mueven con mecanismos distintos a los que sus dueños recuerdan",
+          "tags": [
+            "setting:repair-shop",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-60",
+          "name": "El archivo de sensaciones ordenables",
+          "subgenre": "transhumanism",
+          "promptText": "en un archivo de memoria donde los recuerdos se ordenan por sensaciones y una carpeta contiene una emoción que nadie reconoce como propia",
+          "tags": [
+            "setting:memory-archive",
+            "bridge:dream"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-61",
+          "name": "La azotea de frecuencias alternas",
+          "subgenre": "underground-hackers",
+          "promptText": "en una azotea de radios donde cada barrio recibe una frecuencia diferente y todas las transmisiones se oyen desde una antena desconectada",
+          "tags": [
+            "setting:rooftop",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-62",
+          "name": "La planta de reciclaje transparente",
+          "subgenre": "megacorporations",
+          "promptText": "en una planta de reciclaje con ventanales públicos donde los materiales sellados como recuperables terminan en una cinta sin salida",
+          "tags": [
+            "setting:recycling-plant",
+            "theme:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-63",
+          "name": "El corredor de baterías probadas",
+          "subgenre": "black-market",
+          "promptText": "en un corredor de energía donde las baterías se descargan al mismo ritmo aunque tengan capacidades y fechas de fabricación distintas",
+          "tags": [
+            "setting:market",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-64",
+          "name": "El consultorio de sensaciones sin nombre",
+          "subgenre": "transhumanism",
+          "promptText": "en un consultorio donde los pacientes describen sensaciones antes de ver una lista de síntomas y una respuesta aparece escrita antes de que terminen",
+          "tags": [
+            "setting:clinic",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-65",
+          "name": "La cisterna de alarmas locales",
+          "subgenre": "underground-hackers",
+          "promptText": "en una cisterna comunal donde las alarmas de nivel se activan sin conexión y los indicadores apuntan a depósitos de otros distritos",
+          "tags": [
+            "setting:water-plant",
+            "bridge:portal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "cyberpunk-motive-51",
+          "name": "La lectura original del medidor",
+          "subgenre": "black-market",
+          "promptText": "decidir si publicar lecturas sin corregir que contradicen la facturación de varios edificios y podrían revelar quién manipuló los contadores",
+          "tags": [
+            "theme:evidence",
+            "conflict:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-52",
+          "name": "La sugerencia aceptada por error",
+          "subgenre": "transhumanism",
+          "promptText": "corregir el historial de una interfaz que registró recomendaciones rechazadas como decisiones del usuario sin borrar sus preferencias legítimas",
+          "tags": [
+            "theme:agency",
+            "conflict:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-53",
+          "name": "El boletín del colectivo futuro",
+          "subgenre": "underground-hackers",
+          "promptText": "decidir si imprimir y distribuir un boletín firmado por un grupo que aún no existe y contiene instrucciones útiles para una emergencia próxima",
+          "tags": [
+            "theme:communication",
+            "conflict:uncertainty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-54",
+          "name": "Las raíces del jardín corporativo",
+          "subgenre": "megacorporations",
+          "promptText": "determinar quién debe reparar una terraza verde cuyas raíces dañaron oficinas y si los créditos ambientales siguen siendo válidos",
+          "tags": [
+            "theme:stewardship",
+            "conflict:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-55",
+          "name": "La conexión sin diagrama",
+          "subgenre": "black-market",
+          "promptText": "decidir si instalar un módulo protésico con una conexión no documentada cuando la pieza resuelve una necesidad que la clínica oficial no puede atender",
+          "tags": [
+            "theme:bodily-autonomy",
+            "conflict:safety"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-56",
+          "name": "La señal que no se detuvo",
+          "subgenre": "transhumanism",
+          "promptText": "averiguar por qué una señal continuó después de que un participante pidió detener la prueba y si sus datos deben descartarse o investigarse",
+          "tags": [
+            "theme:consent",
+            "conflict:research-ethics"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-57",
+          "name": "El corte de agua compartido",
+          "subgenre": "underground-hackers",
+          "promptText": "averiguar por qué barrios sin tuberías comunes sufren el mismo corte y comunicar la falla sin revelar las viviendas afectadas",
+          "tags": [
+            "theme:infrastructure",
+            "conflict:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-58",
+          "name": "El anuncio que aún no se revisó",
+          "subgenre": "megacorporations",
+          "promptText": "decidir si detener una campaña de reciclaje cuando sus anuncios incluyen comentarios de trabajadores que todavía no han revisado el contenido",
+          "tags": [
+            "theme:worker-voice",
+            "conflict:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-59",
+          "name": "El mecanismo recordado distinto",
+          "subgenre": "black-market",
+          "promptText": "establecer si un juguete fue reparado con una pieza equivocada o si sus propietarios recuerdan mecanismos distintos de una misma infancia",
+          "tags": [
+            "theme:memory",
+            "conflict:provenance"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-60",
+          "name": "La carpeta con una emoción ajena",
+          "subgenre": "transhumanism",
+          "promptText": "decidir qué hacer con una emoción almacenada en un archivo de recuerdos cuando nadie la reclama y su origen no puede rastrearse",
+          "tags": [
+            "theme:identity",
+            "conflict:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-61",
+          "name": "La antena que escucha todos los barrios",
+          "subgenre": "underground-hackers",
+          "promptText": "averiguar por qué una antena desconectada recibe frecuencias de todos los barrios y quién podría estar oyendo las transmisiones simultáneas",
+          "tags": [
+            "theme:privacy",
+            "conflict:security"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-62",
+          "name": "La cinta sin salida",
+          "subgenre": "megacorporations",
+          "promptText": "documentar adónde van los materiales declarados recuperables cuando salen de la cinta visible y qué trabajadores pueden hablar sin arriesgar su empleo",
+          "tags": [
+            "theme:accountability",
+            "conflict:worker-safety"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-63",
+          "name": "Las baterías de edades distintas",
+          "subgenre": "black-market",
+          "promptText": "explicar por qué baterías de capacidades diferentes se agotan juntas antes de venderlas como lote y decidir qué prueba sería suficiente",
+          "tags": [
+            "theme:verification",
+            "conflict:trust"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-64",
+          "name": "La respuesta escrita antes de la consulta",
+          "subgenre": "transhumanism",
+          "promptText": "averiguar cómo apareció una respuesta clínica antes de que el paciente describiera su sensación y si el sistema influyó en lo que dijo después",
+          "tags": [
+            "theme:methodology",
+            "conflict:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-65",
+          "name": "La alarma de otro distrito",
+          "subgenre": "underground-hackers",
+          "promptText": "decidir si evacuar una cisterna cuando sus indicadores señalan depósitos distantes y los sensores locales no muestran peligro",
+          "tags": [
+            "theme:safety",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    },
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-56",
+          "name": "Mónica Larios",
+          "subgenre": "everyday-life",
+          "promptText": "una encargada de un taller de costura que guarda retazos de prendas reparadas para que sus dueños puedan elegir cómo remendarlas de nuevo",
+          "tags": [
+            "craft:sewing",
+            "theme:reuse"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-57",
+          "name": "Víctor Palau",
+          "subgenre": "academic-science",
+          "promptText": "un técnico de microscopía que enseña a estudiantes a conservar imágenes borrosas cuando muestran detalles que una limpieza digital podría inventar",
+          "tags": [
+            "role:technician",
+            "value:methodology"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-58",
+          "name": "Carmen Saldívar",
+          "subgenre": "corporate",
+          "promptText": "una asesora de compras que pide a proveedores explicar cómo se fabrican sus productos antes de compararlos solo por precio",
+          "tags": [
+            "role:advisor",
+            "theme:provenance"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-59",
+          "name": "Ivette Robles",
+          "subgenre": "urban-drama",
+          "promptText": "una jardinera de camellones que consulta a vendedores ambulantes sobre dónde plantar árboles para que la sombra no obstruya sus puestos",
+          "tags": [
+            "role:gardener",
+            "community:vendors"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-60",
+          "name": "Noé Garmendia",
+          "subgenre": "everyday-life",
+          "promptText": "un afinador de pianos que deja constancia de las notas que sus clientes prefieren no corregir porque les recuerdan a otra persona",
+          "tags": [
+            "craft:piano-tuning",
+            "theme:memory"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-61",
+          "name": "Elisa Nájera",
+          "subgenre": "academic-science",
+          "promptText": "una investigadora de suelos que organiza recorridos con residentes antes de escoger puntos de muestreo para su estudio",
+          "tags": [
+            "role:researcher",
+            "value:participation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-62",
+          "name": "Gaspar Mena",
+          "subgenre": "corporate",
+          "promptText": "un capacitador de atención al cliente que deja a los nuevos agentes practicar negativas respetuosas cuando una petición rebasa sus atribuciones",
+          "tags": [
+            "role:trainer",
+            "theme:boundaries"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-63",
+          "name": "Yésica Durán",
+          "subgenre": "urban-drama",
+          "promptText": "una organizadora de cine al aire libre que incluye subtítulos y mantiene una zona sin sonido para quienes prefieren seguir la película de otra manera",
+          "tags": [
+            "role:organizer",
+            "theme:accessibility"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-64",
+          "name": "Nicanor Siles",
+          "subgenre": "everyday-life",
+          "promptText": "un reparador de calzado que identifica qué zapatos llevan años en una familia por las suelas superpuestas y anota quién aprendió a repararlos",
+          "tags": [
+            "craft:shoemaking",
+            "theme:heritage"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-65",
+          "name": "Bárbara Téllez",
+          "subgenre": "academic-science",
+          "promptText": "una editora científica que pide a los equipos describir qué observaciones no pudieron medir antes de resumir sus hallazgos",
+          "tags": [
+            "role:editor",
+            "value:transparency"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-66",
+          "name": "Ernesto Puga",
+          "subgenre": "corporate",
+          "promptText": "un jefe de mantenimiento que compara los reportes del edificio con los recorridos de quienes lo limpian antes de cerrar una incidencia",
+          "tags": [
+            "role:supervisor",
+            "theme:worker-voice"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-67",
+          "name": "Alicia Barrera",
+          "subgenre": "urban-drama",
+          "promptText": "una mediadora de espacios públicos que prueba horarios de uso con músicos, comerciantes y residentes antes de proponer una ordenanza",
+          "tags": [
+            "role:mediator",
+            "community:neighbors"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-68",
+          "name": "Ulises Tovar",
+          "subgenre": "everyday-life",
+          "promptText": "un técnico de bicicletas eléctricas que enseña a sus clientes a detectar cuándo una batería necesita descanso y no reemplazo",
+          "tags": [
+            "role:technician",
+            "value:repairability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-69",
+          "name": "Mara Santacruz",
+          "subgenre": "academic-science",
+          "promptText": "una bibliotecaria de datos que ayuda a investigadores a documentar qué permisos recibieron antes de abrir una base de entrevistas",
+          "tags": [
+            "role:librarian",
+            "theme:research-ethics"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-70",
+          "name": "Pilar Zamora",
+          "subgenre": "corporate",
+          "promptText": "una diseñadora de horarios de clínica que consulta a quienes acompañan pacientes antes de decidir cuánto debe durar cada cita",
+          "tags": [
+            "role:planner",
+            "theme:care"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-51",
+          "name": "El cuarto de retazos familiares",
+          "subgenre": "everyday-life",
+          "promptText": "en un taller de costura donde cada retazo tiene el nombre de una prenda anterior y uno conserva una etiqueta de una tienda que nunca existió",
+          "tags": [
+            "setting:sewing-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-52",
+          "name": "El laboratorio de imágenes borrosas",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio donde las imágenes desenfocadas muestran estructuras que desaparecen al aplicar cualquier mejora digital",
+          "tags": [
+            "setting:microscopy-lab",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-53",
+          "name": "La sala de proveedores transparentes",
+          "subgenre": "corporate",
+          "promptText": "en una sala de compras donde cada proveedor presenta la cadena de fabricación y una empresa entrega un diagrama que termina en la misma sala",
+          "tags": [
+            "setting:procurement-office",
+            "bridge:portal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-54",
+          "name": "El camellón de las sombras medidas",
+          "subgenre": "urban-drama",
+          "promptText": "en un camellón donde las sombras de los árboles proyectados cubren puestos que aún no se han instalado",
+          "tags": [
+            "setting:street-median",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-55",
+          "name": "La sala de pianos desafinados",
+          "subgenre": "everyday-life",
+          "promptText": "en una sala de ensayo donde los pianos conservan una nota distinta para cada músico y todos aseguran que el instrumento sonaba así al llegar",
+          "tags": [
+            "setting:music-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-56",
+          "name": "El sendero de muestras vecinales",
+          "subgenre": "academic-science",
+          "promptText": "en un sendero de muestreo donde las estacas aparecen junto a jardines privados cuyos residentes no recuerdan haber autorizado el estudio",
+          "tags": [
+            "setting:field-site",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-57",
+          "name": "La sala de prácticas de negativas",
+          "subgenre": "corporate",
+          "promptText": "en una sala de capacitación donde los guiones de atención cambian cada vez que alguien dice que no puede ayudar",
+          "tags": [
+            "setting:training-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-58",
+          "name": "El cine de la plaza sin altavoces",
+          "subgenre": "urban-drama",
+          "promptText": "en una plaza de cine al aire libre donde los subtítulos describen sonidos que nadie oye y una zona permanece silenciosa aunque la película termina",
+          "tags": [
+            "setting:public-square",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-59",
+          "name": "La zapatería de suelas superpuestas",
+          "subgenre": "everyday-life",
+          "promptText": "en una zapatería donde las suelas usadas se guardan como moldes y una marca reciente coincide con un calzado que todavía no llegó al taller",
+          "tags": [
+            "setting:shoe-repair",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-60",
+          "name": "La mesa de observaciones no medidas",
+          "subgenre": "academic-science",
+          "promptText": "en una sala editorial donde los manuscritos dejan espacio para observaciones que el equipo no pudo cuantificar y esos espacios se llenan solos",
+          "tags": [
+            "setting:editorial-office",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-61",
+          "name": "El cuarto de recorridos de limpieza",
+          "subgenre": "corporate",
+          "promptText": "en un edificio de oficinas con mapas de limpieza que no coinciden con las huellas de las personas que trabajan por la noche",
+          "tags": [
+            "setting:office-building",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-62",
+          "name": "La explanada de usos probados",
+          "subgenre": "urban-drama",
+          "promptText": "en una explanada municipal donde las marcas de músicos y vendedores se conservan entre pruebas de horarios incompatibles",
+          "tags": [
+            "setting:public-plaza",
+            "community:vendors"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-63",
+          "name": "El taller de baterías descansadas",
+          "subgenre": "everyday-life",
+          "promptText": "en un taller de bicicletas donde las baterías guardadas recuperan carga y las que están en uso muestran un nivel que no corresponde a su medidor",
+          "tags": [
+            "setting:bicycle-shop",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-64",
+          "name": "La biblioteca de permisos de entrevistas",
+          "subgenre": "academic-science",
+          "promptText": "en una biblioteca de datos donde cada entrevista conserva su permiso y una grabación permanece cerrada aunque todas las firmas estén completas",
+          "tags": [
+            "setting:data-library",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-65",
+          "name": "La recepción de citas acompañadas",
+          "subgenre": "corporate",
+          "promptText": "en una recepción de clínica donde los acompañantes reciben horarios distintos de los pacientes y el sistema afirma que ambos deben llegar juntos",
+          "tags": [
+            "setting:clinic-reception",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-51",
+          "name": "El retazo de una tienda inexistente",
+          "subgenre": "everyday-life",
+          "promptText": "averiguar de dónde proviene una etiqueta desconocida en un retazo familiar y decidir si conservarla cambia el recuerdo que la prenda representa",
+          "tags": [
+            "theme:heritage",
+            "conflict:provenance"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-52",
+          "name": "La imagen que mejora al dejarla borrosa",
+          "subgenre": "academic-science",
+          "promptText": "decidir si publicar una imagen sin procesar cuando las mejoras digitales eliminan detalles que podrían ser artefactos o evidencia del fenómeno",
+          "tags": [
+            "theme:methodology",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-53",
+          "name": "La cadena que termina en la sala",
+          "subgenre": "corporate",
+          "promptText": "identificar el origen de una cadena de fabricación que parece cerrar sobre la oficina de compras y determinar si el diagrama describe un error o una práctica interna",
+          "tags": [
+            "theme:provenance",
+            "conflict:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-54",
+          "name": "La sombra para quien aún no llega",
+          "subgenre": "urban-drama",
+          "promptText": "decidir dónde plantar árboles cuando las sombras parecen cubrir puestos futuros y los vendedores actuales necesitan conservar sus lugares",
+          "tags": [
+            "theme:public-space",
+            "conflict:planning"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-55",
+          "name": "La nota que cada músico reclama",
+          "subgenre": "everyday-life",
+          "promptText": "resolver si un piano debe corregirse cuando cada músico escucha una nota distinta y todos la asocian con una persona que ya no está",
+          "tags": [
+            "theme:memory",
+            "conflict:interpretation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-56",
+          "name": "Las estacas sin autorización",
+          "subgenre": "academic-science",
+          "promptText": "suspender un muestreo cuando las estacas aparecen en terrenos privados y el permiso del estudio solo cubre espacios públicos",
+          "tags": [
+            "theme:research-ethics",
+            "conflict:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-57",
+          "name": "El guion que cambia al negarse",
+          "subgenre": "corporate",
+          "promptText": "revisar una capacitación donde cada negativa modifica el guion y asegurar que los agentes puedan respetar límites sin parecer indiferentes",
+          "tags": [
+            "theme:boundaries",
+            "conflict:communication"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-58",
+          "name": "Los subtítulos de sonidos ausentes",
+          "subgenre": "urban-drama",
+          "promptText": "averiguar por qué los subtítulos de una función pública describen sonidos que nadie escucha y decidir si detener la proyección afecta a quienes dependen de ellos",
+          "tags": [
+            "theme:accessibility",
+            "conflict:uncertainty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-59",
+          "name": "La suela que llegó antes",
+          "subgenre": "everyday-life",
+          "promptText": "identificar quién dejó en la zapatería la marca de un calzado que todavía no llegó y decidir cuánto debe esperar el taller antes de usar el molde",
+          "tags": [
+            "theme:provenance",
+            "conflict:uncertainty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-60",
+          "name": "La observación que se escribió sola",
+          "subgenre": "academic-science",
+          "promptText": "decidir si incluir anotaciones que aparecieron en espacios reservados para datos no medidos cuando el equipo no reconoce la letra",
+          "tags": [
+            "theme:integrity",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-61",
+          "name": "El turno nocturno invisible",
+          "subgenre": "corporate",
+          "promptText": "reconstruir las tareas de limpieza que no coinciden con los mapas oficiales y negociar cómo registrarlas sin convertir el edificio en un sistema de vigilancia",
+          "tags": [
+            "theme:worker-voice",
+            "conflict:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-62",
+          "name": "La explanada sin horario común",
+          "subgenre": "urban-drama",
+          "promptText": "acordar usos de una plaza entre músicos y vendedores cuando las pruebas de horario mantienen marcas de decisiones que nadie recuerda haber tomado",
+          "tags": [
+            "theme:public-space",
+            "conflict:fairness"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-63",
+          "name": "La batería que recupera carga guardada",
+          "subgenre": "everyday-life",
+          "promptText": "averiguar si una batería recuperó energía por descanso, por una lectura defectuosa o por un mecanismo que el taller no debería volver a usar",
+          "tags": [
+            "theme:repairability",
+            "conflict:safety"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-64",
+          "name": "El permiso completo y la grabación cerrada",
+          "subgenre": "academic-science",
+          "promptText": "determinar por qué una entrevista no puede abrirse pese a tener permisos firmados y si contactar de nuevo a sus participantes vulneraría su privacidad",
+          "tags": [
+            "theme:research-ethics",
+            "conflict:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-65",
+          "name": "Los horarios de quienes acompañan",
+          "subgenre": "corporate",
+          "promptText": "reorganizar citas de clínica cuando el sistema exige que pacientes y acompañantes lleguen juntos pero les asigna horas diferentes",
+          "tags": [
+            "theme:care",
+            "conflict:procedure"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    },
+    {
+      "id": "internet-culture",
+      "characters": [
+        {
+          "id": "internet-culture-char-56",
+          "name": "borde_de_coral",
+          "subgenre": "anonymous-forums",
+          "promptText": "una editora de guías de foro que añade ejemplos de desacuerdos respetuosos sin convertirlos en respuestas obligatorias",
+          "tags": [
+            "role:editor",
+            "theme:community-care"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-57",
+          "name": "RondaDeLuz",
+          "subgenre": "streaming-influencers",
+          "promptText": "un anfitrión que invita a una persona de la audiencia a explicar una experiencia y acuerda de antemano qué preguntas no se harán",
+          "tags": [
+            "role:host",
+            "theme:boundaries"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-58",
+          "name": "hash_de_oliva",
+          "subgenre": "cybersecurity",
+          "promptText": "una auditora de dispositivos domésticos que enseña a revisar permisos y distingue una conexión necesaria de otra añadida por conveniencia",
+          "tags": [
+            "role:auditor",
+            "theme:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-59",
+          "name": "MorsaDeCartón",
+          "subgenre": "niche-communities",
+          "promptText": "un constructor de utilería para juegos de mesa que documenta qué piezas pueden hacerse con materiales reciclados y cuáles requieren herramientas compartidas",
+          "tags": [
+            "craft:prop-making",
+            "community:sharing"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-60",
+          "name": "cita_sin_autor",
+          "subgenre": "anonymous-forums",
+          "promptText": "una investigadora de rumores que rastrea cómo cambia una frase al pasar por comunidades distintas antes de señalar su origen",
+          "tags": [
+            "skill:source-tracing",
+            "theme:context"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-61",
+          "name": "TildeEnDirecto",
+          "subgenre": "streaming-influencers",
+          "promptText": "una moderadora que ofrece a participantes una manera discreta de pedir subtítulos corregidos sin interrumpir el ritmo de la transmisión",
+          "tags": [
+            "role:moderator",
+            "theme:accessibility"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-62",
+          "name": "nodo_de_menta",
+          "subgenre": "cybersecurity",
+          "promptText": "un voluntario de respuesta a incidentes que ayuda a pequeños grupos a distinguir fallas técnicas de ataques sin prometer certezas prematuras",
+          "tags": [
+            "role:volunteer",
+            "value:epistemic-humility"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-63",
+          "name": "TallerMínimo",
+          "subgenre": "niche-communities",
+          "promptText": "una moderadora de una comunidad de miniaturas que crea desafíos con materiales comunes para que la habilidad no dependa de herramientas caras",
+          "tags": [
+            "role:moderator",
+            "theme:inclusion"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-64",
+          "name": "cuenta_de_sombra",
+          "subgenre": "anonymous-forums",
+          "promptText": "un participante que prueba cómo se presenta una discusión a lectores nuevos y descubre que los resúmenes automáticos omiten las correcciones",
+          "tags": [
+            "skill:interface-testing",
+            "theme:context"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-65",
+          "name": "CalaDeFondo",
+          "subgenre": "streaming-influencers",
+          "promptText": "una creadora de videoensayos que publica una lista de fuentes y señala cuáles contradicen su interpretación",
+          "tags": [
+            "role:creator",
+            "value:transparency"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-66",
+          "name": "llave_morena",
+          "subgenre": "cybersecurity",
+          "promptText": "un consultor de seguridad que ayuda a una comunidad a planear qué hacer si pierde el acceso a la cuenta principal",
+          "tags": [
+            "role:consultant",
+            "theme:resilience"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-67",
+          "name": "PatchworkCometa",
+          "subgenre": "niche-communities",
+          "promptText": "una diseñadora de juegos colaborativos que reserva espacio en cada proyecto para contribuciones que aún no tienen una categoría prevista",
+          "tags": [
+            "craft:game-design",
+            "theme:participation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-68",
+          "name": "cascabel_de_cache",
+          "subgenre": "anonymous-forums",
+          "promptText": "un archivista que compara copias guardadas de hilos y mantiene las respuestas editadas junto al registro de los cambios",
+          "tags": [
+            "role:archivist",
+            "theme:provenance"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-69",
+          "name": "LenteDePausa",
+          "subgenre": "streaming-influencers",
+          "promptText": "un editor que añade pausas entre segmentos de una transmisión para que la audiencia pueda procesar instrucciones antes de la siguiente actividad",
+          "tags": [
+            "role:editor",
+            "theme:accessibility"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-70",
+          "name": "brújula_localhost",
+          "subgenre": "cybersecurity",
+          "promptText": "una facilitadora de migraciones digitales que compara las funciones de dos plataformas antes de ayudar a una comunidad a mudarse",
+          "tags": [
+            "role:facilitator",
+            "theme:continuity"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "internet-culture-loc-51",
+          "name": "El manual de desacuerdos practicables",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un manual colaborativo donde cada ejemplo de discusión puede abrir una respuesta distinta según quién lo lea",
+          "tags": [
+            "setting:forum-wiki",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-52",
+          "name": "La sala de testimonios acordados",
+          "subgenre": "streaming-influencers",
+          "promptText": "en una sala de transmisión donde una silla vacía conserva la lista de preguntas que la persona invitada decidió no responder",
+          "tags": [
+            "setting:streaming-studio",
+            "theme:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-53",
+          "name": "El tablero de permisos domésticos",
+          "subgenre": "cybersecurity",
+          "promptText": "en un tablero de dispositivos conectados donde cada permiso se marca con su motivo y una línea nueva aparece sin que nadie la añada",
+          "tags": [
+            "setting:security-lab",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-54",
+          "name": "El taller de utilería compartida",
+          "subgenre": "niche-communities",
+          "promptText": "en un taller donde las herramientas se prestan por turnos y los materiales reciclados se clasifican según el proyecto que todavía no los ha pedido",
+          "tags": [
+            "setting:makerspace",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-55",
+          "name": "El archivo de frases viajeras",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un archivo que muestra las versiones de una frase según la comunidad que la repitió y conserva visibles sus cambios de sentido",
+          "tags": [
+            "setting:forum-archive",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-56",
+          "name": "La cabina de subtítulos discretos",
+          "subgenre": "streaming-influencers",
+          "promptText": "en una cabina donde las correcciones de subtítulos llegan en una pista privada y la pista pública empieza a responderlas antes de recibirlas",
+          "tags": [
+            "setting:streaming-booth",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-57",
+          "name": "El centro de respuesta sin diagnóstico",
+          "subgenre": "cybersecurity",
+          "promptText": "en un canal de incidentes donde las fallas se clasifican sin asignarles causa y una alarma insiste en etiquetar cada una como ataque",
+          "tags": [
+            "setting:incident-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-58",
+          "name": "El taller de miniaturas accesibles",
+          "subgenre": "niche-communities",
+          "promptText": "en un taller de modelos en miniatura donde las piezas se describen al tacto y una caja contiene versiones demasiado grandes para la mesa",
+          "tags": [
+            "setting:makerspace",
+            "bridge:portal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-59",
+          "name": "La vista previa de lectores nuevos",
+          "subgenre": "anonymous-forums",
+          "promptText": "en una pantalla de vista previa donde cada resumen de un hilo omite una corrección diferente y atribuye la frase original a otra cuenta",
+          "tags": [
+            "setting:forum-interface",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-60",
+          "name": "El estudio de fuentes contradictorias",
+          "subgenre": "streaming-influencers",
+          "promptText": "en un estudio de videoensayos donde las fuentes aparecen en pantallas opuestas y una referencia solo se lee cuando el creador admite su incertidumbre",
+          "tags": [
+            "setting:studio",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-61",
+          "name": "La bóveda de recuperación comunitaria",
+          "subgenre": "cybersecurity",
+          "promptText": "en una bóveda de claves donde ninguna persona conoce la combinación completa y un cierre adicional se abre desde una cuenta perdida",
+          "tags": [
+            "setting:server-vault",
+            "bridge:portal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-62",
+          "name": "El tablero de proyectos sin categorías",
+          "subgenre": "niche-communities",
+          "promptText": "en un tablero colaborativo con una columna vacía para aportes no previstos y una tarjeta aparece en ella antes de ser escrita",
+          "tags": [
+            "setting:project-board",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-63",
+          "name": "El archivo de cambios junto al hilo",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un archivo donde cada respuesta editada se conserva junto a su versión anterior y una modificación aparece con la fecha del día siguiente",
+          "tags": [
+            "setting:forum-archive",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-64",
+          "name": "La sala de edición con pausas",
+          "subgenre": "streaming-influencers",
+          "promptText": "en una sala de montaje donde los intervalos entre instrucciones se alargan según el ritmo de lectura de cada espectador",
+          "tags": [
+            "setting:editing-suite",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-65",
+          "name": "La mesa de migración comparada",
+          "subgenre": "cybersecurity",
+          "promptText": "en una mesa donde dos plataformas exportan el mismo grupo y producen listas de miembros incompatibles",
+          "tags": [
+            "setting:migration-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "internet-culture-motive-51",
+          "name": "El desacuerdo sin respuesta modelo",
+          "subgenre": "anonymous-forums",
+          "promptText": "decidir si publicar ejemplos de desacuerdo sin una resolución sugerida cuando algunos miembros buscan orientación y otros temen que se conviertan en reglas",
+          "tags": [
+            "theme:community-care",
+            "conflict:authority"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-52",
+          "name": "La silla de las preguntas reservadas",
+          "subgenre": "streaming-influencers",
+          "promptText": "acordar cómo respetar preguntas que una persona invitada no desea responder sin dejar que la audiencia interprete el silencio como confirmación",
+          "tags": [
+            "theme:consent",
+            "conflict:reputation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-53",
+          "name": "El permiso añadido sin motivo",
+          "subgenre": "cybersecurity",
+          "promptText": "investigar por qué un dispositivo doméstico obtuvo un permiso nuevo y decidir cómo retirarlo sin interrumpir una función que alguien necesita",
+          "tags": [
+            "theme:privacy",
+            "conflict:accessibility"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-54",
+          "name": "La herramienta para el proyecto futuro",
+          "subgenre": "niche-communities",
+          "promptText": "decidir si reservar herramientas y materiales para una propuesta que aún no existe o dejarlos disponibles para proyectos confirmados",
+          "tags": [
+            "theme:sharing",
+            "conflict:resources"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-55",
+          "name": "La frase que cambió al viajar",
+          "subgenre": "anonymous-forums",
+          "promptText": "aclarar qué versión de una frase representa mejor su contexto cuando cada comunidad la adoptó para expresar una idea distinta",
+          "tags": [
+            "theme:context",
+            "conflict:interpretation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-56",
+          "name": "La corrección que llegó antes",
+          "subgenre": "streaming-influencers",
+          "promptText": "averiguar cómo una pista pública respondió a correcciones privadas que aún no se habían enviado y si la moderación debe pausar la transmisión",
+          "tags": [
+            "theme:accessibility",
+            "conflict:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-57",
+          "name": "La alarma que insiste en una causa",
+          "subgenre": "cybersecurity",
+          "promptText": "decidir si confiar en un diagnóstico automático de ataque cuando las fallas del grupo no comparten origen y el sistema no permite dejar la causa en blanco",
+          "tags": [
+            "theme:epistemic-humility",
+            "conflict:security"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-58",
+          "name": "La miniatura demasiado grande",
+          "subgenre": "niche-communities",
+          "promptText": "rediseñar un desafío de modelismo para incluir piezas táctiles y voluminosas sin presentar las versiones accesibles como una categoría aparte",
+          "tags": [
+            "theme:accessibility",
+            "conflict:inclusion"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-59",
+          "name": "El resumen que borra la corrección",
+          "subgenre": "anonymous-forums",
+          "promptText": "decidir cómo corregir resúmenes automáticos que eliminan rectificaciones y reproducen la versión más popular de un hilo",
+          "tags": [
+            "theme:context",
+            "conflict:reputation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-60",
+          "name": "La fuente que solo aparece con dudas",
+          "subgenre": "streaming-influencers",
+          "promptText": "explicar por qué una referencia se vuelve visible solo cuando el creador expresa incertidumbre y decidir si la transmisión debe conservar ese comportamiento",
+          "tags": [
+            "theme:transparency",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-61",
+          "name": "La clave completa en manos de nadie",
+          "subgenre": "cybersecurity",
+          "promptText": "recuperar una comunidad después de perder una cuenta cuando las claves se dividieron para protegerla y ninguna persona conserva el conjunto completo",
+          "tags": [
+            "theme:resilience",
+            "conflict:security"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-62",
+          "name": "La tarjeta antes de la propuesta",
+          "subgenre": "niche-communities",
+          "promptText": "averiguar quién añadió una tarea al tablero antes de que existiera el proyecto y si alguien debe asumirla o retirarla",
+          "tags": [
+            "theme:participation",
+            "conflict:uncertainty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-63",
+          "name": "La edición del día siguiente",
+          "subgenre": "anonymous-forums",
+          "promptText": "determinar si una modificación anticipada de un mensaje es una falla del archivo o una edición programada por su autor",
+          "tags": [
+            "theme:provenance",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-64",
+          "name": "La pausa a ritmo de lectura",
+          "subgenre": "streaming-influencers",
+          "promptText": "decidir cómo ajustar el montaje para dar tiempo a lectores distintos sin revelar qué espectadores solicitaron una pausa específica",
+          "tags": [
+            "theme:accessibility",
+            "conflict:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-65",
+          "name": "La comunidad con dos listas",
+          "subgenre": "cybersecurity",
+          "promptText": "reconciliar exportaciones incompatibles de miembros cuando cada plataforma omite perfiles diferentes y el grupo necesita migrar antes de perder el acceso",
+          "tags": [
+            "theme:continuity",
+            "conflict:identity"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    },
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-56",
+          "name": "Doña Matilde Arce",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una botánica de expediciones que registra quién recogió cada planta y pregunta a las comunidades locales cómo la nombran antes de enviarla a la capital",
+          "tags": [
+            "role:botanist",
+            "value:provenance"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-57",
+          "name": "Sir Lionel Firth",
+          "subgenre": "european-courts",
+          "promptText": "un fabricante de sellos de lacre que identifica encargos por el tipo de cera y sospecha que alguien copia impresiones antes de que las cartas se cierren",
+          "tags": [
+            "craft:seal-making",
+            "skill:inspection"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-58",
+          "name": "Doña Felipa Orduña",
+          "subgenre": "high-society",
+          "promptText": "una lavandera de la corte que distingue prendas ceremoniales de las personales y devuelve cada una sin revelar quién la llevó",
+          "tags": [
+            "role:court-laundress",
+            "value:confidentiality"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-59",
+          "name": "Mr. Gideon Marsh",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "un agrimensor de canales que consulta a quienes limpian las compuertas antes de proponer nuevas cuotas de riego para las haciendas",
+          "tags": [
+            "role:surveyor",
+            "theme:local-knowledge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-60",
+          "name": "Condesa Elisa de Montalbán",
+          "subgenre": "european-courts",
+          "promptText": "una patrona de una escuela de música que exige que las becas se asignen por audición y no por la familia que presenta al estudiante",
+          "tags": [
+            "role:patron",
+            "theme:fairness"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-61",
+          "name": "Don Gaspar Niebla",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "un cirujano de navío que dibuja las lesiones durante una travesía y registra qué remedios se agotaron antes de llegar al puerto",
+          "tags": [
+            "role:surgeon",
+            "value:record-keeping"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-62",
+          "name": "Miss Prudence Hale",
+          "subgenre": "high-society",
+          "promptText": "una anfitriona de reuniones de lectura que permite a sus invitadas retirar una carta antes de que el secretario la copie",
+          "tags": [
+            "role:host",
+            "theme:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-63",
+          "name": "Lord André de Vauclaire",
+          "subgenre": "european-courts",
+          "promptText": "un maestro de cetrería que registra qué aves son entregadas como obsequio y cuáles vuelven a sus cuidadores por voluntad propia",
+          "tags": [
+            "role:falconer",
+            "theme:animal-care"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-64",
+          "name": "Doña Mariana Quiñones",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una mediadora de mercados de cacao que escucha a las mujeres que pesan y secan el grano antes de resolver disputas entre comerciantes",
+          "tags": [
+            "role:mediator",
+            "theme:worker-voice"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-65",
+          "name": "Madame Agnès Fournier",
+          "subgenre": "high-society",
+          "promptText": "una modista que ofrece a sus clientas elegir qué partes de un vestido muestran su rango y cuáles preservan su comodidad",
+          "tags": [
+            "craft:dressmaking",
+            "theme:agency"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-66",
+          "name": "Mr. Thomas Redfern",
+          "subgenre": "european-courts",
+          "promptText": "un bibliotecario de mapas que deja a los visitantes explicar por qué consultan cada carta antes de registrar sus nombres en el libro de acceso",
+          "tags": [
+            "role:librarian",
+            "theme:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-67",
+          "name": "Doña Sara de Olivares",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una recaudadora de diezmos que conserva recibos entregados por comunidades y compara las sumas con los granos que llegaron al almacén real",
+          "tags": [
+            "role:collector",
+            "theme:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-68",
+          "name": "Lady Francesca Wynn",
+          "subgenre": "high-society",
+          "promptText": "una traductora de cartas de viaje que distingue las observaciones de los viajeros de las palabras añadidas por sus patrocinadores",
+          "tags": [
+            "role:translator",
+            "value:transparency"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-69",
+          "name": "Capitán Joaquín Lleras",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "un farero que organiza relevos con pescadores para mantener la luz durante tormentas y apunta qué turnos quedaron sin cubrir",
+          "tags": [
+            "role:lighthouse-keeper",
+            "community:fisherfolk"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-70",
+          "name": "Duquesa Anaïs de Miremont",
+          "subgenre": "european-courts",
+          "promptText": "una administradora de huertos medicinales que reparte semillas entre boticarios y hospitales antes de aceptar una oferta exclusiva de la corte",
+          "tags": [
+            "role:estate-manager",
+            "theme:public-service"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-51",
+          "name": "El invernadero de plantas nombradas",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en un invernadero donde cada planta conserva su nombre local junto al asignado por los botánicos de la Corona y una etiqueta cambia de idioma por la noche",
+          "tags": [
+            "setting:greenhouse",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-52",
+          "name": "El obrador de lacres sin cerrar",
+          "subgenre": "european-courts",
+          "promptText": "en un obrador de sellos donde las impresiones aparecen completas antes de que se caliente la cera",
+          "tags": [
+            "setting:seal-workshop",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-53",
+          "name": "La lavandería de los dos guardarropas",
+          "subgenre": "high-society",
+          "promptText": "en la lavandería palaciega donde las prendas de ceremonia y las de uso diario llegan mezcladas con etiquetas que no corresponden a sus dueños",
+          "tags": [
+            "setting:laundry",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-54",
+          "name": "La compuerta de los turnos de riego",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en una compuerta donde los turnos se anuncian con tablillas y una de ellas lleva el nombre de un canal que no está construido",
+          "tags": [
+            "setting:irrigation-canal",
+            "bridge:portal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-55",
+          "name": "El aula de audiciones abiertas",
+          "subgenre": "european-courts",
+          "promptText": "en una escuela de música donde las audiciones se realizan tras una cortina y una voz reconoce a los intérpretes antes de que toquen",
+          "tags": [
+            "setting:music-school",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-56",
+          "name": "La enfermería del navío correo",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en la enfermería de un barco donde los dibujos de lesiones muestran síntomas de personas que aún no han embarcado",
+          "tags": [
+            "setting:ship-infirmary",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-57",
+          "name": "El gabinete de cartas retiradas",
+          "subgenre": "high-society",
+          "promptText": "en un gabinete donde las cartas retiradas antes de copiarse permanecen visibles como marcas de presión sobre el papel inferior",
+          "tags": [
+            "setting:reading-room",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-58",
+          "name": "El patio de cetrería sin jaulas",
+          "subgenre": "european-courts",
+          "promptText": "en un patio de cetrería donde las aves vuelan libres y regresan con cintas que llevan los escudos de casas todavía no fundadas",
+          "tags": [
+            "setting:falconry-yard",
+            "bridge:temporal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-59",
+          "name": "La lonja de cacao por jornadas",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en una lonja donde el cacao se pesa por jornada de trabajo y las balanzas conservan marcas de las manos que las calibraron",
+          "tags": [
+            "setting:cocoa-market",
+            "theme:trade"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-60",
+          "name": "El salón de pruebas de vestuario",
+          "subgenre": "high-society",
+          "promptText": "en un salón de pruebas donde los espejos muestran vestidos con cortes distintos y cada reflejo espera una respuesta antes de moverse",
+          "tags": [
+            "setting:dressing-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-61",
+          "name": "La cartoteca de visitantes anónimos",
+          "subgenre": "european-courts",
+          "promptText": "en una biblioteca de mapas donde el libro de acceso registra las preguntas de los visitantes, pero nunca sus nombres",
+          "tags": [
+            "setting:map-library",
+            "theme:privacy"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-62",
+          "name": "El almacén de recibos y granos",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en un almacén donde los recibos de diezmos se cuentan junto a los sacos y una partida documental no tiene equivalente físico",
+          "tags": [
+            "setting:royal-warehouse",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-63",
+          "name": "La mesa de traducciones patrocinadas",
+          "subgenre": "high-society",
+          "promptText": "en una mesa de traducción donde las cartas de viaje conservan dos columnas, una con las palabras del viajero y otra con las correcciones del patrón",
+          "tags": [
+            "setting:translation-room",
+            "bridge:simulation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-64",
+          "name": "El faro de relevos incompletos",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en un faro donde los turnos de pescadores se registran con marcas de luz y una noche aparece cubierta de señales sin autor",
+          "tags": [
+            "setting:lighthouse",
+            "bridge:signal"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-65",
+          "name": "El huerto de semillas compartidas",
+          "subgenre": "european-courts",
+          "promptText": "en un huerto medicinal donde cada semilla se acompaña de una nota sobre quién podría necesitarla y una caja no tiene destinatario",
+          "tags": [
+            "setting:medicinal-garden",
+            "bridge:dream"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-51",
+          "name": "El nombre de la planta",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "decidir qué nombre usar en un catálogo cuando las comunidades locales y los botánicos de la Corona describen usos distintos de la misma planta",
+          "tags": [
+            "theme:local-knowledge",
+            "conflict:authorship"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-52",
+          "name": "El sello antes de la cera",
+          "subgenre": "european-courts",
+          "promptText": "averiguar quién preparó impresiones de sellos antes de cerrar las cartas y si avisar a los destinatarios pondría en duda correspondencia legítima",
+          "tags": [
+            "theme:security",
+            "conflict:trust"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-53",
+          "name": "La prenda sin dueña reconocible",
+          "subgenre": "high-society",
+          "promptText": "determinar a quién pertenece un vestido ceremonial cuando sus etiquetas discrepan y la única persona capaz de reconocerlo pidió no ser nombrada",
+          "tags": [
+            "theme:privacy",
+            "conflict:provenance"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-54",
+          "name": "El canal que aún no existe",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "decidir si reservar agua para un canal anunciado en una tablilla cuando los agricultores actuales necesitan riego y nadie ha aprobado la obra",
+          "tags": [
+            "conflict:scarcity",
+            "theme:planning"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-55",
+          "name": "La voz tras la cortina",
+          "subgenre": "european-courts",
+          "promptText": "averiguar cómo una voz identifica a los músicos antes de la audición y si mantener la cortina protege o impide una evaluación justa",
+          "tags": [
+            "theme:fairness",
+            "conflict:evidence"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-56",
+          "name": "Las lesiones del próximo viaje",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "decidir si cambiar la ruta de un navío cuando sus dibujos médicos anticipan lesiones y todavía no se sabe qué las causaría",
+          "tags": [
+            "theme:safety",
+            "conflict:uncertainty"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-57",
+          "name": "La carta que no llegó a copiarse",
+          "subgenre": "high-society",
+          "promptText": "reconstruir una carta retirada antes de su copia a partir de las marcas de presión sin revelar lo que su autora decidió reservar",
+          "tags": [
+            "theme:privacy",
+            "conflict:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-58",
+          "name": "La cinta del ave sin casa",
+          "subgenre": "european-courts",
+          "promptText": "identificar a quién pertenece una cinta de cetrería con un escudo desconocido y decidir si el ave debe volver a su cuidador",
+          "tags": [
+            "theme:provenance",
+            "conflict:animal-care"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-59",
+          "name": "La balanza calibrada por las trabajadoras",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "resolver una disputa de cacao cuando las medidas de la lonja no reflejan el tiempo de trabajo de quienes secan y pesan el grano",
+          "tags": [
+            "theme:worker-voice",
+            "conflict:trade"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-60",
+          "name": "El espejo que espera una respuesta",
+          "subgenre": "high-society",
+          "promptText": "decidir si modificar un vestido ceremonial cuando los reflejos muestran cortes diferentes y cada invitada interpreta de otro modo su silencio",
+          "tags": [
+            "theme:agency",
+            "conflict:interpretation"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-61",
+          "name": "La pregunta sin nombre",
+          "subgenre": "european-courts",
+          "promptText": "determinar si conservar en el registro la pregunta de un visitante anónimo cuando su respuesta podría cambiar una decisión de la corte",
+          "tags": [
+            "theme:privacy",
+            "conflict:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-62",
+          "name": "El recibo sin saco",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "averiguar qué ocurrió con un diezmo registrado sin grano correspondiente y cómo corregir las cuentas sin culpar a quienes transportaron los sacos",
+          "tags": [
+            "theme:evidence",
+            "conflict:accountability"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-63",
+          "name": "La voz del patrón en la traducción",
+          "subgenre": "high-society",
+          "promptText": "decidir qué versión de una carta publicar cuando el patrón corrigió su traducción y el viajero aún no ha podido leer la copia final",
+          "tags": [
+            "theme:authorship",
+            "conflict:consent"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-64",
+          "name": "El turno cubierto de señales",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "organizar la vigilancia del faro cuando aparecen señales sin autor y los pescadores no pueden asumir otra noche de guardia",
+          "tags": [
+            "theme:safety",
+            "conflict:resources"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-65",
+          "name": "La semilla sin destinatario",
+          "subgenre": "european-courts",
+          "promptText": "decidir qué hospital recibirá una semilla medicinal sin destinatario cuando varios centros han solicitado la misma variedad y la cosecha es pequeña",
+          "tags": [
+            "theme:public-service",
+            "conflict:priority"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [
+        {
+          "id": "medieval-fantasy-char-386",
+          "name": "Mara del Viento Ámbar",
+          "subgenre": "high-fantasy",
+          "promptText": "una jinete de mantícora que traduce patrones de vuelo para evitar que una patrulla confunda migración con invasión",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-387",
+          "name": "Eloy Mareaalta",
+          "subgenre": "high-fantasy",
+          "promptText": "un buzo de un lago encantado que busca una campana sumergida antes de que despierte a un leviatán",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-388",
+          "name": "Suni Piedraluz",
+          "subgenre": "high-fantasy",
+          "promptText": "una escultora que talla señales de orientación para peregrinos en un desierto que cambia de color",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-389",
+          "name": "Adrián de la Séptima Vela",
+          "subgenre": "dark-fantasy",
+          "promptText": "un sacristán que descubre que las llamas de un santuario se apagan cuando alguien miente sobre una desaparición",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-390",
+          "name": "Mica Orfebregris",
+          "subgenre": "dark-fantasy",
+          "promptText": "una orfebre que descubre que las joyas malditas enfrían cualquier herramienta que las toca y diseña un inventario seguro para devolverlas sin contacto directo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-391",
+          "name": "Ysela Tranquebosque",
+          "subgenre": "dark-fantasy",
+          "promptText": "una enterradora que cuida un cementerio donde algunos muertos regresan solo para terminar una conversación",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-392",
+          "name": "Tadeo Mantelrojo",
+          "subgenre": "taverns-guilds",
+          "promptText": "un sastre que ofrece ropa de abrigo a viajeros a cambio de reparar prendas de otros huéspedes",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-393",
+          "name": "Nuria Cántaro",
+          "subgenre": "taverns-guilds",
+          "promptText": "una tabernera que mantiene una mesa abierta para viajeros sin gremio y media cuando los miembros los excluyen",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-394",
+          "name": "Doro Sieteollas",
+          "subgenre": "taverns-guilds",
+          "promptText": "un cocinero que reconstruye un menú de temporada tras la pérdida de semillas y recetas locales",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-395",
+          "name": "Elvira de Arremanso",
+          "subgenre": "feudal-politics",
+          "promptText": "una administradora de graneros que cuestiona el impuesto de guerra cuando la cosecha apenas cubre el invierno",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-396",
+          "name": "Fadrique Niebla",
+          "subgenre": "feudal-politics",
+          "promptText": "un heraldo que lleva una propuesta de frontera y debe asegurarse de que las aldeas afectadas puedan responder",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-397",
+          "name": "Mariam de la Calzada",
+          "subgenre": "feudal-politics",
+          "promptText": "una noble recién nombrada que ofrece auditar sus propios títulos ante quienes trabajaban las tierras",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-398",
+          "name": "Aroa Caldera",
+          "subgenre": "arcane-academies",
+          "promptText": "una estudiante de magia elemental que pide cambiar el experimento final para incluir fenómenos que no se pueden medir con fuego",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-399",
+          "name": "Nilo Ardent",
+          "subgenre": "arcane-academies",
+          "promptText": "un tutor que enseña a detectar sesgos en oráculos predictivos antes de que influyan en decisiones escolares",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-400",
+          "name": "Crisanta Robín",
+          "subgenre": "arcane-academies",
+          "promptText": "una restauradora de mapas mágicos que documenta cada trazo perdido antes de completar una ruta",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "medieval-fantasy-loc-386",
+          "name": "La ruta de mantícoras migratorias",
+          "subgenre": "high-fantasy",
+          "promptText": "en un paso de montaña donde las criaturas vuelan cada estación y los soldados interpretan su regreso como amenaza",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-387",
+          "name": "El campanario bajo el lago",
+          "subgenre": "high-fantasy",
+          "promptText": "en una torre sumergida cuya campana vibra cuando algo inmenso se mueve por debajo del lecho",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-388",
+          "name": "El desierto de señales cambiantes",
+          "subgenre": "high-fantasy",
+          "promptText": "en un camino de arena cuyos colores alteran la orientación y donde peregrinos dejan esculturas como guía",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-389",
+          "name": "El santuario de llamas sinceras",
+          "subgenre": "dark-fantasy",
+          "promptText": "en una capilla donde las velas se apagan ante una mentira sobre personas desaparecidas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-390",
+          "name": "La fragua de herencias malditas",
+          "subgenre": "dark-fantasy",
+          "promptText": "en un taller donde las joyas familiares pueden fundirse y sus recuerdos separarse del metal",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-391",
+          "name": "El camposanto de conversaciones pendientes",
+          "subgenre": "dark-fantasy",
+          "promptText": "en un cementerio donde algunos difuntos regresan durante una noche para concluir un diálogo",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-392",
+          "name": "La ropería de viajeros recíprocos",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una posada donde el abrigo se presta y los huéspedes reparan las prendas que recibirán otros",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-393",
+          "name": "La mesa de quienes no tienen gremio",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una taberna cuya mesa común recibe a trabajadores independientes y sirve de lugar para apelar exclusiones",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-394",
+          "name": "La despensa de semillas perdidas",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una cocina de gremio que conserva recetas de una cosecha que ya no puede reproducirse",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-395",
+          "name": "El granero del impuesto de guerra",
+          "subgenre": "feudal-politics",
+          "promptText": "en un almacén donde los recaudadores comparan reservas de invierno con tributos exigidos por la corona",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-396",
+          "name": "La sala de respuesta de frontera",
+          "subgenre": "feudal-politics",
+          "promptText": "en un puesto de mensajería donde aldeas reciben tiempo y medios para contestar un nuevo trazado territorial",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-397",
+          "name": "El registro de títulos auditables",
+          "subgenre": "feudal-politics",
+          "promptText": "en un salón señorial donde los arrendatarios revisan los documentos que justifican derechos sobre sus tierras",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-398",
+          "name": "El laboratorio de elementos no ardientes",
+          "subgenre": "arcane-academies",
+          "promptText": "en un aula donde estudiantes estudian aire, presión y sonido sin reducir la magia elemental al fuego",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-399",
+          "name": "La cámara de oráculos cuestionables",
+          "subgenre": "arcane-academies",
+          "promptText": "en una escuela donde predicciones se cotejan con errores pasados antes de orientar decisiones",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-400",
+          "name": "El archivo de mapas incompletos",
+          "subgenre": "arcane-academies",
+          "promptText": "en una biblioteca de cartografía mágica que conserva trazos borrados junto con las rutas reconstruidas",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "medieval-fantasy-motive-386",
+          "name": "Distinguir migración de amenaza",
+          "subgenre": "high-fantasy",
+          "promptText": "explicar a una patrulla que las mantícoras siguen un ciclo y negociar un paso seguro para ambas especies",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-387",
+          "name": "Silenciar una campana peligrosa",
+          "subgenre": "high-fantasy",
+          "promptText": "averiguar qué despierta el sonido subacuático antes de que los curiosos hagan sonar la torre",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-388",
+          "name": "Orientarse con señales que mutan",
+          "subgenre": "high-fantasy",
+          "promptText": "acordar cómo mantener una ruta peregrina legible aunque cambien los colores del desierto",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-389",
+          "name": "Encender una vela sin acusar a ciegas",
+          "subgenre": "dark-fantasy",
+          "promptText": "interpretar el silencio del santuario y encontrar evidencia de una desaparición antes de señalar a alguien",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-390",
+          "name": "Separar recuerdo de maldición",
+          "subgenre": "dark-fantasy",
+          "promptText": "fundir una joya dañina sin borrar la historia familiar que todavía importa a sus herederos",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-391",
+          "name": "Permitir una conversación final",
+          "subgenre": "dark-fantasy",
+          "promptText": "decidir quién puede acompañar a un muerto que regresa y cuándo debe terminar el encuentro",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-392",
+          "name": "Mantener ropa de abrigo en circulación",
+          "subgenre": "taverns-guilds",
+          "promptText": "organizar préstamos y reparaciones sin hacer que viajeros pobres acumulen obligaciones imposibles",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-393",
+          "name": "Apelar la exclusión de un trabajador",
+          "subgenre": "taverns-guilds",
+          "promptText": "lograr que una mesa de posada escuche a quien no pertenece a ningún gremio reconocido",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-394",
+          "name": "Conservar recetas sin cosecha",
+          "subgenre": "taverns-guilds",
+          "promptText": "registrar un menú local con sustituciones honestas en vez de fingir que los ingredientes originales siguen disponibles",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-395",
+          "name": "Reducir el impuesto ante el invierno",
+          "subgenre": "feudal-politics",
+          "promptText": "presentar las reservas reales a la corte y proponer una obligación que no deje a las aldeas sin semilla",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-396",
+          "name": "Devolver voz a las aldeas fronterizas",
+          "subgenre": "feudal-politics",
+          "promptText": "garantizar que quienes viven en un territorio puedan responder antes de que un mapa se convierta en ley",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-397",
+          "name": "Auditar un título desde abajo",
+          "subgenre": "feudal-politics",
+          "promptText": "invitar a los trabajadores de una finca a verificar documentos que justifican derechos señoriales",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-398",
+          "name": "Ampliar qué cuenta como magia elemental",
+          "subgenre": "arcane-academies",
+          "promptText": "diseñar una prueba que incluya fuerzas distintas del fuego y explique cómo se medirán",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-399",
+          "name": "Contrastar un oráculo antes de obedecerlo",
+          "subgenre": "arcane-academies",
+          "promptText": "revisar predicciones anteriores y decidir cuándo una profecía no debe dirigir una política escolar",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-400",
+          "name": "Reconstruir un mapa sin borrar el original",
+          "subgenre": "arcane-academies",
+          "promptText": "completar una ruta mágica manteniendo visibles las lagunas y la incertidumbre de cada trazo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

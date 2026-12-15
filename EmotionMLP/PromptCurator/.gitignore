@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+*.suo
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.partial
+*.building

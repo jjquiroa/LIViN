@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [
+        {
+          "id": "medieval-fantasy-char-16",
+          "name": "Runa Calder",
+          "subgenre": "taverns-guilds",
+          "promptText": "una maestra vidriera que fabrica paneles con fragmentos rescatados de casas incendiadas; reconoce el origen de cada pieza y se niega a ocultar sus grietas bajo pintura",
+          "tags": ["craft:glasswork", "value:honesty"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-17",
+          "name": "Beren Orl",
+          "subgenre": "feudal-politics",
+          "promptText": "un escribano de lindes que mide parcelas con una cuerda anudada heredada de su madre y guarda memoria de los acuerdos que nunca llegaron al pergamino",
+          "tags": ["role:scribe", "skill:surveying"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-18",
+          "name": "Talia Sern",
+          "subgenre": "high-fantasy",
+          "promptText": "una aprendiz de astrónoma que calcula mareas a partir de constelaciones ausentes; su cuaderno anticipó una crecida que el río todavía niega",
+          "tags": ["skill:astronomy", "knowledge:tides"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-19",
+          "name": "Padre Lucen Arda",
+          "subgenre": "dark-fantasy",
+          "promptText": "un cuidador de osario que ofrece descanso y conversación a las familias antes del entierro, aunque jamás pronuncia los nombres inscritos en las lápidas nuevas",
+          "tags": ["role:caretaker", "theme:mourning"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-20",
+          "name": "Sorin Valejo",
+          "subgenre": "taverns-guilds",
+          "promptText": "un cocinero de caravana que adapta cada comida a las provisiones del camino y conoce qué viajeros comparten mesa solo para vigilarse",
+          "tags": ["role:traveler", "skill:cooking"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-21",
+          "name": "Edda Morn",
+          "subgenre": "feudal-politics",
+          "promptText": "una jueza de mercado que resuelve disputas de peso con una balanza portátil; mantiene en secreto que una de sus pesas perteneció al príncipe que destituyó",
+          "tags": ["role:judge", "institution:market"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-22",
+          "name": "Kael de las Tres Sendas",
+          "subgenre": "high-fantasy",
+          "promptText": "un guardabosques que nunca toma el mismo sendero dos noches seguidas y ha empezado a encontrar señales propias colocadas por alguien que conoce su recorrido",
+          "tags": ["role:ranger", "skill:tracking"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-23",
+          "name": "Mireya Dornal",
+          "subgenre": "dark-fantasy",
+          "promptText": "una cantora de duelo que compone elegías con testimonios de ambos bandos y se resiste a convertir la pena de una familia en propaganda de guerra",
+          "tags": ["craft:music", "value:impartiality"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-24",
+          "name": "Jorek Flint",
+          "subgenre": "taverns-guilds",
+          "promptText": "un herrero de herramientas agrícolas que identifica por el desgaste quién usó cada azada; una pieza devuelta sin explicación lleva la marca de un castillo sitiado",
+          "tags": ["craft:smithing", "knowledge:agriculture"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-25",
+          "name": "Aveline Ro",
+          "subgenre": "feudal-politics",
+          "promptText": "una copista de peticiones campesinas que conserva las versiones originales antes de pulir su lenguaje y sabe que un error de cortesía puede volver invisible una demanda justa",
+          "tags": ["role:advocate", "skill:copying"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-26",
+          "name": "Nim Tallow",
+          "subgenre": "dark-fantasy",
+          "promptText": "un farolero que enciende lámparas en calles abandonadas y deja una mecha sin prender frente a cada vivienda cuyos moradores no quieren ser encontrados",
+          "tags": ["role:lamplighter", "theme:secrecy"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-27",
+          "name": "Dama Ysoria Bel",
+          "subgenre": "feudal-politics",
+          "promptText": "una tutora de herederos que enseña genealogía mediante disputas reales en vez de listas; su pupilo menor ha detectado una rama familiar que ella omitió",
+          "tags": ["role:tutor", "knowledge:genealogy"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-28",
+          "name": "Perrin Lazo",
+          "subgenre": "taverns-guilds",
+          "promptText": "un titiritero itinerante cuyas funciones terminan con preguntas del público; una marioneta de madera repite en escena una frase que él nunca escribió",
+          "tags": ["craft:performance", "role:itinerant"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-29",
+          "name": "Sava Neral",
+          "subgenre": "high-fantasy",
+          "promptText": "una pastora de cabras montesas que predice desprendimientos por el modo en que los animales evitan ciertas laderas, pero no consigue que los señores abandonen una mina rentable",
+          "tags": ["knowledge:mountains", "skill:animal-care"],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-30",
+          "name": "Maese Corbel Vint",
+          "subgenre": "taverns-guilds",
+          "promptText": "un reparador de campanas que puede reconocer el metal de una ciudad por su resonancia; una campana recién fundida suena como la que fue confiscada hace veinte años",
+          "tags": ["craft:bellmaking", "skill:acoustics"],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [],
+      "motives": []
+    }
+  ],
+  "dynamics": []
+}

@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "cyberpunk",
+      "characters": [
+        {
+          "id": "cyberpunk-char-341",
+          "name": "Mara Vélez",
+          "subgenre": "climate-ecologies",
+          "promptText": "una agrónoma de barrio que compara la floración de balcones con mapas de contaminación que la empresa de sensores mantiene privados",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-342",
+          "name": "Sefu Ouma",
+          "subgenre": "climate-ecologies",
+          "promptText": "un recolector de líquenes que detecta cambios de aire en pasos elevados y enseña a sus vecinos a leerlos",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-343",
+          "name": "Yuki Tan",
+          "subgenre": "climate-ecologies",
+          "promptText": "una ingeniera de edificios frescos que quiere publicar qué materiales reducen calor sin elevar el alquiler",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-344",
+          "name": "Camilo “Morse” Abarca",
+          "subgenre": "climate-ecologies",
+          "promptText": "un radioaficionado que coordina alertas de tormenta cuando las torres comerciales reservan señal para clientes premium",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-345",
+          "name": "Dara Mensah",
+          "subgenre": "climate-ecologies",
+          "promptText": "una cuidadora de tortugas urbanas que busca un corredor entre dos canales convertidos en estacionamientos",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-346",
+          "name": "Paz Cárdenas",
+          "subgenre": "climate-ecologies",
+          "promptText": "una recolectora de condensación que reparte agua y registra la pérdida de cada depósito para reclamar reparación",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-347",
+          "name": "Yared Tesfaye",
+          "subgenre": "climate-ecologies",
+          "promptText": "un técnico de toldos comunales que diseña sombras móviles para mercados que cambian de lugar",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-348",
+          "name": "Nika Varga",
+          "subgenre": "climate-ecologies",
+          "promptText": "una buzo de acuíferos que encuentra una colonia de peces en una estación inundada y discute cómo protegerla",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-349",
+          "name": "Dionisio Rell",
+          "subgenre": "climate-ecologies",
+          "promptText": "un reparador de ventilación que mantiene filtros antiguos porque los nuevos bloquean el polen necesario para jardines verticales",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-350",
+          "name": "Farah Okeke",
+          "subgenre": "climate-ecologies",
+          "promptText": "una mediadora de cosechas que enfrenta a dos barrios por una variedad de hongo que limpia el suelo",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-351",
+          "name": "Silvio Marín",
+          "subgenre": "climate-ecologies",
+          "promptText": "un mensajero de semillas que evita los drones de patente y deja instrucciones de cultivo en recipientes reutilizables",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-352",
+          "name": "Oksana Vale",
+          "subgenre": "black-market",
+          "promptText": "una intermediaria que consigue filtros de aire sin marca y exige saber qué taller los fabricó antes de revenderlos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-353",
+          "name": "Rafi “Checksum” Iqbal",
+          "subgenre": "underground-hackers",
+          "promptText": "un auditor clandestino que publica pruebas de sensores manipulados sin filtrar los nombres de sus operadores menores",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-354",
+          "name": "Mikel Arce",
+          "subgenre": "transhumanism",
+          "promptText": "un paciente con pulmones sintéticos que quiere desconectar el diagnóstico remoto de su clínica sin perder soporte de emergencia",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-355",
+          "name": "Sanae Mori",
+          "subgenre": "black-market",
+          "promptText": "una intermediaria que vende copias clandestinas de mapas climáticos alterados y comprueba que las familias puedan verificarlos antes de pagar",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "cyberpunk-loc-341",
+          "name": "El invernadero de datos cerrados",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un techo donde las plantas florecen fuera de temporada y sus registros ambientales pertenecen a una empresa que no los comparte",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-342",
+          "name": "El paso elevado de líquenes",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una pasarela donde organismos sensibles a la calidad del aire trazan franjas de contaminación con más precisión que los anuncios",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-343",
+          "name": "La fachada de materiales auditables",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una torre experimental que exhibe su composición térmica y el costo de mantenimiento para sus inquilinos",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-344",
+          "name": "La estación de radio tormentera",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una azotea con transmisores vecinales que siguen emitiendo cuando la red comercial se satura",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-345",
+          "name": "El corredor de tortugas de canal",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una cadena de estanques urbanos que conecta dos humedales aislados por estacionamientos automatizados",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-346",
+          "name": "El patio de condensación medida",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una plaza con depósitos que muestran cuánto agua se pierde por grietas y quién debe repararlas",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-347",
+          "name": "El mercado de toldos móviles",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un distrito donde cooperativas trasladan las sombras según la posición del sol y el horario de venta",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-348",
+          "name": "La estación sumergida de peces",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un andén inundado que se convirtió en refugio de especies y en objetivo de una obra de drenaje",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-349",
+          "name": "El jardín de filtros polinizables",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un bloque donde filtros de aire viejos sostienen insectos que visitan cultivos verticales",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-350",
+          "name": "El vivero de hongos limpiadores",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un terreno compartido donde dos barrios disputan los organismos que absorben metales del suelo",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-351",
+          "name": "La ruta de semillas reutilizables",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una red de buzones de cultivo que distribuyen semillas y consejos sin pasar por plataformas comerciales",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-352",
+          "name": "La clínica de órganos sintéticos reparables",
+          "subgenre": "transhumanism",
+          "promptText": "en un taller médico donde componentes pulmonares pueden abrirse y repararse sin transmitir diagnósticos a distancia",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-353",
+          "name": "El nodo de sensores alterados",
+          "subgenre": "underground-hackers",
+          "promptText": "en un cuarto de mantenimiento clandestino donde se guardan registros originales antes de que una corporación los sobrescriba",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-354",
+          "name": "La clínica de diagnósticos desconectables",
+          "subgenre": "transhumanism",
+          "promptText": "en un consultorio donde prótesis y órganos sintéticos pueden funcionar sin enviar datos constantes a la nube médica",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-355",
+          "name": "La sala de mapas de riesgo comprados",
+          "subgenre": "megacorporations",
+          "promptText": "en una oficina donde los terrenos cambian de clasificación poco antes de que la compañía los adquiera",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "cyberpunk-motive-341",
+          "name": "Hacer públicos los datos de floración",
+          "subgenre": "climate-ecologies",
+          "promptText": "demostrar que los balcones detectan contaminación antes que los sensores privados y acordar quién controla esa evidencia",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-342",
+          "name": "Leer el aire sin suscripción",
+          "subgenre": "climate-ecologies",
+          "promptText": "enseñar a la comunidad a interpretar líquenes y decidir cómo convertir sus señales en una alerta colectiva",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-343",
+          "name": "Publicar el costo real de enfriar",
+          "subgenre": "climate-ecologies",
+          "promptText": "comparar materiales de fachada y revelar quién termina pagando el mantenimiento de una torre experimental",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-344",
+          "name": "Mantener alertas fuera de la red comercial",
+          "subgenre": "climate-ecologies",
+          "promptText": "restablecer comunicaciones vecinales para una tormenta sin interferir con los canales de emergencia",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-345",
+          "name": "Abrir un corredor para tortugas",
+          "subgenre": "climate-ecologies",
+          "promptText": "convencer a una autoridad de conectar humedales aunque el paso atraviese infraestructura privada",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-346",
+          "name": "Reparar depósitos antes de racionar",
+          "subgenre": "climate-ecologies",
+          "promptText": "usar mediciones compartidas para demostrar que la escasez del barrio viene de fugas y no de consumo excesivo",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-347",
+          "name": "Repartir sombra entre mercados móviles",
+          "subgenre": "climate-ecologies",
+          "promptText": "definir turnos de toldo que sigan el calor real y no solo el orden de llegada de los vendedores",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-348",
+          "name": "Salvar un refugio sumergido",
+          "subgenre": "climate-ecologies",
+          "promptText": "decidir si drenar una estación abandonada compensa destruir el único hábitat local de ciertas especies",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-349",
+          "name": "Conservar filtros que sostienen vida",
+          "subgenre": "climate-ecologies",
+          "promptText": "mejorar la ventilación sin eliminar el polen que mantiene los cultivos verticales del edificio",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-350",
+          "name": "Compartir un hongo reparador",
+          "subgenre": "climate-ecologies",
+          "promptText": "distribuir organismos que limpian el suelo entre dos comunidades sin patentar una especie descubierta por ambas",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-351",
+          "name": "Circular semillas sin rastrear hogares",
+          "subgenre": "climate-ecologies",
+          "promptText": "mantener una red de cultivo resistente sin crear perfiles de las personas que reciben cada variedad",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-352",
+          "name": "Verificar filtros de procedencia incierta",
+          "subgenre": "black-market",
+          "promptText": "rastrear el origen de una pieza vital sin cerrar el único acceso asequible que tiene el vecindario",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-353",
+          "name": "Publicar sensores manipulados con cuidado",
+          "subgenre": "underground-hackers",
+          "promptText": "probar una alteración corporativa protegiendo a trabajadores menores que solo siguieron órdenes",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-354",
+          "name": "Desconectar un órgano de la nube",
+          "subgenre": "transhumanism",
+          "promptText": "proteger la autonomía médica de un paciente y conservar una vía de soporte durante emergencias",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-355",
+          "name": "Publicar compras tras mapas alterados",
+          "subgenre": "underground-hackers",
+          "promptText": "usar registros obtenidos de forma segura para probar que la empresa cambió mapas climáticos antes de adquirir viviendas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

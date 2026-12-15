@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-491",
+          "name": "Javier Salcedo",
+          "subgenre": "corporate",
+          "promptText": "un contador que descubre que la empresa descuenta del salario pausas para evacuación durante simulacros",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-492",
+          "name": "Tina Wu",
+          "subgenre": "corporate",
+          "promptText": "una especialista de contratación que propone publicar las preguntas y criterios de cada entrevista",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-493",
+          "name": "Néstor Campos",
+          "subgenre": "corporate",
+          "promptText": "un encargado de nómina que corrige una regla que no paga los minutos de relevo entre turnos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-494",
+          "name": "Lucía Kader",
+          "subgenre": "everyday-life",
+          "promptText": "una jubilada que coordina un club para enseñar a reconocer llamadas automatizadas fraudulentas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-495",
+          "name": "Miguel Lara",
+          "subgenre": "everyday-life",
+          "promptText": "un vecino que organiza un ropero de temporada y acuerda cómo reparar prendas antes de donarlas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-496",
+          "name": "Sofia Trent",
+          "subgenre": "everyday-life",
+          "promptText": "una madre que crea una lista de alimentos compartidos para familias con alergias distintas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-497",
+          "name": "Mateo Saldívar",
+          "subgenre": "urban-drama",
+          "promptText": "un encargado de edificio que busca cómo conservar una rampa temporal cuando terminan las obras",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-498",
+          "name": "Lara Okafor",
+          "subgenre": "urban-drama",
+          "promptText": "una dueña de cafetería que negocia dónde pueden esperar estudiantes que salen tarde de clases",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-499",
+          "name": "Damián Rojas",
+          "subgenre": "urban-drama",
+          "promptText": "un repartidor que demuestra que una nueva zona peatonal no tiene un espacio seguro de carga",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-500",
+          "name": "Inés Villar",
+          "subgenre": "academic-science",
+          "promptText": "una investigadora que encuentra que sus pruebas solo se hicieron en días laborales y pide incluir fines de semana",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-501",
+          "name": "Rashid Mena",
+          "subgenre": "academic-science",
+          "promptText": "un técnico que identifica que el protocolo de laboratorio no registra el lote de reactivos usado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-502",
+          "name": "Vera Hsu",
+          "subgenre": "academic-science",
+          "promptText": "una estudiante que compara cómo se entienden instrucciones médicas con dibujos y texto solamente",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-503",
+          "name": "Raquel Navas",
+          "subgenre": "civic-media",
+          "promptText": "una verificadora que revisa si un gráfico de empleo usa el mismo periodo para todas las ciudades",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-504",
+          "name": "Simón Leung",
+          "subgenre": "civic-media",
+          "promptText": "un editor que publica el orden y los criterios usados para seleccionar llamadas a un programa radial",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-505",
+          "name": "Amina Torres",
+          "subgenre": "civic-media",
+          "promptText": "una facilitadora que solicita respuesta escrita cuando una oficina evita contestar preguntas en una audiencia",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-491",
+          "name": "La nómina de simulacros descontados",
+          "subgenre": "corporate",
+          "promptText": "en un centro laboral donde minutos de evacuación aparecen como pausas no pagadas",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-492",
+          "name": "La mesa de preguntas de entrevista",
+          "subgenre": "corporate",
+          "promptText": "en una oficina de contratación donde candidatos pueden revisar criterios antes de responder",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-493",
+          "name": "El registro de minutos de relevo",
+          "subgenre": "corporate",
+          "promptText": "en una planta donde cambios de turno dejan tiempo de trabajo fuera de las horas pagadas",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-494",
+          "name": "El aula de llamadas fraudulentas",
+          "subgenre": "everyday-life",
+          "promptText": "en una biblioteca donde jubilados comparan ejemplos de estafas telefónicas y practican respuestas seguras",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-495",
+          "name": "El ropero de temporadas reparadas",
+          "subgenre": "everyday-life",
+          "promptText": "en un centro vecinal donde prendas se arreglan antes de intercambiarse para el siguiente invierno",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-496",
+          "name": "La cocina de listas alergénicas",
+          "subgenre": "everyday-life",
+          "promptText": "en un comedor comunitario donde familias comparten alimentos y etiquetan riesgos sin exponer historiales",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-497",
+          "name": "La rampa que debe permanecer",
+          "subgenre": "urban-drama",
+          "promptText": "en un edificio donde una obra temporal mejoró el acceso y residentes temen que sea retirada",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-498",
+          "name": "La cafetería de esperas escolares",
+          "subgenre": "urban-drama",
+          "promptText": "en una calle donde estudiantes esperan después de clases y negocios negocian un espacio seguro",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-499",
+          "name": "El muelle de carga peatonal",
+          "subgenre": "urban-drama",
+          "promptText": "en un corredor peatonal donde repartidores no encuentran dónde dejar mercancías sin bloquear la ruta",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-500",
+          "name": "El laboratorio de fines de semana",
+          "subgenre": "academic-science",
+          "promptText": "en una universidad donde el estudio solo registra condiciones de días laborales y debe ampliar su muestra",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-501",
+          "name": "La bandeja de reactivos trazables",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio que añade lote y fecha a cada muestra antes de interpretar resultados",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-502",
+          "name": "El aula de instrucciones médicas",
+          "subgenre": "academic-science",
+          "promptText": "en una clínica donde pacientes comparan dibujos y texto para comprobar qué entienden",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-503",
+          "name": "El gráfico de empleo comparable",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción donde se revisan los periodos y definiciones usados para comparar ciudades",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-504",
+          "name": "La mesa de selección de llamadas",
+          "subgenre": "civic-media",
+          "promptText": "en una emisora que publica qué criterios eligió para dejar unas voces al aire y otras fuera",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-505",
+          "name": "El atril de respuestas escritas",
+          "subgenre": "civic-media",
+          "promptText": "en una audiencia donde preguntas sin respuesta verbal reciben un seguimiento por documento",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-491",
+          "name": "Pagar el tiempo de simulacros",
+          "subgenre": "corporate",
+          "promptText": "corregir nóminas que descuentan minutos dedicados a evacuar y proteger al personal durante emergencias",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-492",
+          "name": "Hacer transparentes entrevistas laborales",
+          "subgenre": "corporate",
+          "promptText": "dar a candidatos criterios verificables y evitar preguntas improvisadas que favorecen a conocidos",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-493",
+          "name": "Reconocer los relevos entre turnos",
+          "subgenre": "corporate",
+          "promptText": "contar como jornada el tiempo que trabajadores necesitan para traspasar tareas con seguridad",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-494",
+          "name": "Enseñar a reconocer llamadas fraudulentas",
+          "subgenre": "everyday-life",
+          "promptText": "reducir estafas sin culpar a quienes respondieron ni exigir que compartan sus números",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-495",
+          "name": "Reparar ropa antes del intercambio",
+          "subgenre": "everyday-life",
+          "promptText": "organizar un ropero común que distribuya prendas útiles y enseñe arreglos básicos",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-496",
+          "name": "Compartir alimentos sin ocultar alergias",
+          "subgenre": "everyday-life",
+          "promptText": "etiquetar riesgos y opciones sin pedir a las familias que revelen información médica innecesaria",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-497",
+          "name": "Mantener una rampa tras la obra",
+          "subgenre": "urban-drama",
+          "promptText": "demostrar que el acceso temporal sigue siendo necesario y negociar quién cubre su mantenimiento",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-498",
+          "name": "Ofrecer espera segura a estudiantes",
+          "subgenre": "urban-drama",
+          "promptText": "coordinar con negocios y familias un lugar protegido para quienes salen tarde de clases",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-499",
+          "name": "Crear carga segura en una calle peatonal",
+          "subgenre": "urban-drama",
+          "promptText": "permitir entregas sin bloquear rampas ni obligar a repartidores a circular entre peatones",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-500",
+          "name": "Incluir fines de semana en un estudio",
+          "subgenre": "academic-science",
+          "promptText": "revisar resultados que pueden reflejar horarios laborales y no el fenómeno investigado",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-501",
+          "name": "Registrar lote de reactivos",
+          "subgenre": "academic-science",
+          "promptText": "reconstruir qué materiales produjeron cada resultado antes de declarar que un hallazgo es reproducible",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-502",
+          "name": "Comparar dibujos y texto médico",
+          "subgenre": "academic-science",
+          "promptText": "averiguar qué formato permite entender mejor una instrucción sin asumir alfabetización idéntica",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-503",
+          "name": "Comparar empleos con el mismo periodo",
+          "subgenre": "civic-media",
+          "promptText": "corregir un gráfico que presenta cifras de ciudades medidas en fechas distintas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-504",
+          "name": "Explicar por qué unas llamadas salieron al aire",
+          "subgenre": "civic-media",
+          "promptText": "hacer públicos criterios editoriales sin desproteger a oyentes que llamaron de forma confidencial",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-505",
+          "name": "Responder por escrito lo que se evitó en audiencia",
+          "subgenre": "civic-media",
+          "promptText": "mantener registro y plazo para preguntas que una oficina dejó sin contestar",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

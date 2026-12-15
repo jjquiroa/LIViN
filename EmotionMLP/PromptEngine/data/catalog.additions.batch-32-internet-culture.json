@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "internet-culture",
+      "characters": [
+        {
+          "id": "internet-culture-char-446",
+          "name": "lector_de_hilos_largos",
+          "subgenre": "anonymous-forums",
+          "promptText": "un moderador que crea resúmenes con enlaces para que usuarios nuevos no repitan acusaciones ya desmentidas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-447",
+          "name": "nube_de_contexto",
+          "subgenre": "anonymous-forums",
+          "promptText": "una participante que recuerda cuándo una cita salió de una conversación privada y pide retirarla",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-448",
+          "name": "voz_sin_captura",
+          "subgenre": "anonymous-forums",
+          "promptText": "un usuario que enseña a denunciar acoso sin volver a publicar imágenes que lo amplifican",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-449",
+          "name": "mesa_de_prueba",
+          "subgenre": "streaming-influencers",
+          "promptText": "una creadora que consulta a su comunidad antes de probar un producto de salud en directo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-450",
+          "name": "cortinilla_de_pausa",
+          "subgenre": "streaming-influencers",
+          "promptText": "un editor que añade avisos antes de segmentos con destellos para espectadores sensibles",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-451",
+          "name": "chat_de_segunda_lectura",
+          "subgenre": "streaming-influencers",
+          "promptText": "una moderadora que revisa comentarios después de una transmisión para señalar bromas que causaron daño",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-452",
+          "name": "nombre_de_archivo_limpio",
+          "subgenre": "cybersecurity",
+          "promptText": "un técnico que muestra cómo metadatos de una foto revelan más que lo que aparece en pantalla",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-453",
+          "name": "botón_de_revocación",
+          "subgenre": "cybersecurity",
+          "promptText": "una defensora que guía a usuarios para quitar permisos a aplicaciones antiguas sin perder sus documentos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-454",
+          "name": "señuelo_de_respaldo",
+          "subgenre": "cybersecurity",
+          "promptText": "un investigador que detecta copias de seguridad falsas diseñadas para robar claves",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-455",
+          "name": "baraja_de_meteoritos",
+          "subgenre": "niche-communities",
+          "promptText": "una coleccionista que comparte métodos no destructivos para distinguir meteoritos de escoria industrial",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-456",
+          "name": "mapa_de_bordes_de_libro",
+          "subgenre": "niche-communities",
+          "promptText": "un restaurador que cataloga marcas de uso sin asumir que cada mancha es daño",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-457",
+          "name": "coro_de_silbatos",
+          "subgenre": "niche-communities",
+          "promptText": "un aficionado que preserva códigos de silbido de comunidades montañesas con permiso de sus transmisores",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-458",
+          "name": "puente_de_cuentas_migrantes",
+          "subgenre": "virtual-worlds",
+          "promptText": "un diseñador que ayuda a comunidades a trasladar objetos y vínculos cuando cambia la plataforma",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-459",
+          "name": "anfiteatro_de_puntos_ciegos",
+          "subgenre": "virtual-worlds",
+          "promptText": "una arquitecta que busca esquinas donde avatares pueden descansar fuera de la vista de cámaras",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-460",
+          "name": "registro_de_hogares_vacíos",
+          "subgenre": "virtual-worlds",
+          "promptText": "un mediador que ayuda a conservar casas virtuales sin convertirlas en propiedad del servidor",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "internet-culture-loc-446",
+          "name": "El índice de hilos ya aclarados",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un foro donde resúmenes y fuentes enlazadas ayudan a nuevos usuarios a no reabrir acusaciones falsas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-447",
+          "name": "La sala de citas retirables",
+          "subgenre": "anonymous-forums",
+          "promptText": "en una comunidad donde frases privadas pueden eliminarse de publicaciones sin borrar el resto del debate",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-448",
+          "name": "El canal de denuncias sin amplificación",
+          "subgenre": "anonymous-forums",
+          "promptText": "en un espacio de moderación que recibe reportes sin volver a circular imágenes dañinas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-449",
+          "name": "El laboratorio de productos consultados",
+          "subgenre": "streaming-influencers",
+          "promptText": "en un estudio donde la audiencia puede preguntar por pruebas antes de una demostración de salud",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-450",
+          "name": "La cortina de avisos visuales",
+          "subgenre": "streaming-influencers",
+          "promptText": "en una cabina que marca segmentos con destellos y permite a espectadores saltarlos",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-451",
+          "name": "El archivo de comentarios revisados",
+          "subgenre": "streaming-influencers",
+          "promptText": "en un equipo donde moderadores revisan bromas y reacciones después de una emisión",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-452",
+          "name": "La mesa de metadatos invisibles",
+          "subgenre": "cybersecurity",
+          "promptText": "en un aula donde fotos se inspeccionan para descubrir datos de ubicación y dispositivo que no se ven en pantalla",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-453",
+          "name": "El panel de permisos revocables",
+          "subgenre": "cybersecurity",
+          "promptText": "en una cuenta donde usuarios retiran accesos antiguos sin perder sus propios archivos",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-454",
+          "name": "El servidor de respaldos señuelo",
+          "subgenre": "cybersecurity",
+          "promptText": "en una red de investigación donde copias falsas prueban si un sistema entrega claves por error",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:signal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-455",
+          "name": "El banco de meteoritos sin corte",
+          "subgenre": "niche-communities",
+          "promptText": "en una colección donde aficionados examinan muestras con imanes y densidad sin romperlas",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-456",
+          "name": "El atlas de marcas de uso",
+          "subgenre": "niche-communities",
+          "promptText": "en una biblioteca que cataloga manchas y dobleces de libros como señales de historia, no como defectos",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-457",
+          "name": "La fonoteca de silbidos consentidos",
+          "subgenre": "niche-communities",
+          "promptText": "en un archivo donde comunidades deciden qué códigos de montaña pueden conservarse y enseñarse",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-458",
+          "name": "El portal de cuentas migrantes",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una terminal que traslada relaciones y objetos de un mundo virtual a otro",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-459",
+          "name": "El anfiteatro de descanso invisible",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una plaza digital con rincones fuera de cámaras donde avatares pueden pausar sin abandonar el evento",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-460",
+          "name": "El registro de hogares sin dueño activo",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una ciudad virtual donde habitantes deciden cómo cuidar casas cuyos propietarios ya no se conectan",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "internet-culture-motive-446",
+          "name": "Evitar repetir una acusación ya resuelta",
+          "subgenre": "anonymous-forums",
+          "promptText": "crear resúmenes verificables para nuevos participantes sin borrar la historia de cómo se corrigió el error",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-447",
+          "name": "Retirar citas privadas del debate",
+          "subgenre": "anonymous-forums",
+          "promptText": "proteger una conversación que alguien publicó sin permiso y conservar argumentos que no dependen de ella",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-448",
+          "name": "Denunciar sin amplificar imágenes dañinas",
+          "subgenre": "anonymous-forums",
+          "promptText": "permitir que moderadores revisen pruebas sin hacer que el acoso vuelva a circular",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-449",
+          "name": "Consultar pruebas antes de una demostración",
+          "subgenre": "streaming-influencers",
+          "promptText": "evitar que una recomendación de salud en directo convierta al público en sujetos de un experimento",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-450",
+          "name": "Avisar de destellos antes de mostrarlos",
+          "subgenre": "streaming-influencers",
+          "promptText": "hacer una transmisión accesible sin eliminar contenido para espectadores que sí desean verlo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-451",
+          "name": "Revisar el humor después de la emisión",
+          "subgenre": "streaming-influencers",
+          "promptText": "ayudar a una comunidad a corregir bromas dañinas y mantener a salvo a quienes las señalaron",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-452",
+          "name": "Limpiar metadatos antes de compartir fotos",
+          "subgenre": "cybersecurity",
+          "promptText": "reducir datos de ubicación y dispositivo que la imagen conserva sin mostrarlos a simple vista",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-453",
+          "name": "Revocar aplicaciones antiguas sin perder archivos",
+          "subgenre": "cybersecurity",
+          "promptText": "cerrar accesos innecesarios mientras se preserva el contenido que el usuario creó",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-454",
+          "name": "Detectar respaldos falsos que roban claves",
+          "subgenre": "cybersecurity",
+          "promptText": "mostrar cómo una copia de seguridad puede ser una trampa y verificar su origen",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-455",
+          "name": "Examinar meteoritos sin destruir la muestra",
+          "subgenre": "niche-communities",
+          "promptText": "comparar densidad y magnetismo para distinguir materiales sin dañarlos ni agotar una colección",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-456",
+          "name": "Leer marcas de uso sin llamar daño a toda mancha",
+          "subgenre": "niche-communities",
+          "promptText": "documentar la historia de libros consultados y decidir qué reparaciones sí hacen falta",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-457",
+          "name": "Preservar silbidos con permiso comunitario",
+          "subgenre": "niche-communities",
+          "promptText": "registrar códigos de montaña respetando qué señales pueden transmitirse fuera de su grupo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-458",
+          "name": "Migrar una comunidad sin perder sus vínculos",
+          "subgenre": "virtual-worlds",
+          "promptText": "trasladar casas, objetos y relaciones cuando una plataforma se cierra o cambia sus reglas",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-459",
+          "name": "Crear descanso fuera de las cámaras",
+          "subgenre": "virtual-worlds",
+          "promptText": "diseñar rincones donde visitantes puedan pausar sin abandonar un evento virtual",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-460",
+          "name": "Cuidar una casa virtual sin apropiársela",
+          "subgenre": "virtual-worlds",
+          "promptText": "definir mantenimiento temporal para espacios abandonados y respetar el derecho de sus dueños a regresar",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

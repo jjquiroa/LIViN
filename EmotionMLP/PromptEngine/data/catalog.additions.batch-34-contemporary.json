@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-476",
+          "name": "Mónica Rivero",
+          "subgenre": "corporate",
+          "promptText": "una analista que descubre que la empresa vende a anunciantes los motivos de devolución de sus clientes",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-477",
+          "name": "Fabián Dorsey",
+          "subgenre": "corporate",
+          "promptText": "un supervisor que quiere reconocer tareas de mantenimiento invisibles en los informes de productividad",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-478",
+          "name": "Alma Herrera",
+          "subgenre": "corporate",
+          "promptText": "una negociadora que pide que empleados participen en decidir qué datos del edificio se publican",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-479",
+          "name": "Cristina Ocampo",
+          "subgenre": "everyday-life",
+          "promptText": "una vecina que organiza una red de préstamo de herramientas de cocina entre personas que viven solas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-480",
+          "name": "Raúl Barrenechea",
+          "subgenre": "everyday-life",
+          "promptText": "un cuidador que acompaña a personas mayores a hacer compras y registra qué tiendas son accesibles a petición suya",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-481",
+          "name": "Yasmin de León",
+          "subgenre": "everyday-life",
+          "promptText": "una voluntaria que organiza un banco de baterías para audífonos y controles médicos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-482",
+          "name": "Pablo Neri",
+          "subgenre": "urban-drama",
+          "promptText": "un arrendatario que documenta filtraciones de agua y reúne testimonios de pisos que no reciben mantenimiento",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-483",
+          "name": "Dina Solís",
+          "subgenre": "urban-drama",
+          "promptText": "una comerciante que negocia el uso de una plaza cuando conciertos gratuitos bloquean sus accesos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-484",
+          "name": "Moisés Albor",
+          "subgenre": "urban-drama",
+          "promptText": "un ciclista que pide que un carril nuevo no termine abruptamente en una avenida peligrosa",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-485",
+          "name": "Rebeca Trejo",
+          "subgenre": "academic-science",
+          "promptText": "una investigadora que pide depositar cuestionarios en un archivo con acceso controlado y fechas de eliminación",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-486",
+          "name": "Santiago Osei",
+          "subgenre": "academic-science",
+          "promptText": "un técnico que prueba si un sensor de ruido mide música, tráfico y obras de forma comparable",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-487",
+          "name": "Mayra Shimizu",
+          "subgenre": "academic-science",
+          "promptText": "una profesora que invita a comunidades a revisar las categorías usadas en un censo de oficios",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-488",
+          "name": "Emilio Valle",
+          "subgenre": "civic-media",
+          "promptText": "un periodista que rastrea cuánto tarda una solicitud de información según el departamento que la recibe",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-489",
+          "name": "Dalia Ferrer",
+          "subgenre": "civic-media",
+          "promptText": "una editora que agrega texto alternativo a mapas para que lectores con baja visión sigan una investigación",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-490",
+          "name": "Rafael Mena",
+          "subgenre": "civic-media",
+          "promptText": "un moderador que lleva las preguntas sin respuesta de un debate a la sesión siguiente",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-476",
+          "name": "El archivo de devoluciones segmentadas",
+          "subgenre": "corporate",
+          "promptText": "en una empresa donde motivos de devolución se venden a anunciantes sin que clientes lo sepan",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-477",
+          "name": "El informe de mantenimiento invisible",
+          "subgenre": "corporate",
+          "promptText": "en una oficina donde tareas de reparación y limpieza no aparecen en la productividad del personal",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-478",
+          "name": "La sala de datos del edificio",
+          "subgenre": "corporate",
+          "promptText": "en un centro laboral donde empleados negocian qué sensores publican información del lugar de trabajo",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-479",
+          "name": "El armario de utensilios compartidos",
+          "subgenre": "everyday-life",
+          "promptText": "en un edificio donde residentes prestan herramientas de cocina y acuerdan cómo limpiarlas y reponerlas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-480",
+          "name": "El mapa de compras accesibles",
+          "subgenre": "everyday-life",
+          "promptText": "en un barrio donde cuidadores señalan tiendas con rampas y rutas de descanso para personas mayores",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-481",
+          "name": "La estación de baterías auditivas",
+          "subgenre": "everyday-life",
+          "promptText": "en una biblioteca comunitaria donde aparatos médicos pueden recargarse y sus usuarios acceder a repuestos",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-482",
+          "name": "La escalera de filtraciones registradas",
+          "subgenre": "urban-drama",
+          "promptText": "en un edificio donde inquilinos comparan manchas y fechas para probar fallas de mantenimiento",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-483",
+          "name": "La plaza de accesos compartidos",
+          "subgenre": "urban-drama",
+          "promptText": "en un centro donde conciertos bloquean entradas de comercios y vecinos negocian corredores alternativos",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-484",
+          "name": "El carril que acaba en peligro",
+          "subgenre": "urban-drama",
+          "promptText": "en una avenida donde una ciclovía se interrumpe antes de una intersección de alto riesgo",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-485",
+          "name": "El archivo de cuestionarios con fecha de borrado",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio que controla quién accede a encuestas y cuándo se eliminan",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-486",
+          "name": "La estación de ruido comparable",
+          "subgenre": "academic-science",
+          "promptText": "en un campus donde se calibra un sensor con música, tráfico y obras de construcción",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-487",
+          "name": "La mesa de oficios nombrados",
+          "subgenre": "academic-science",
+          "promptText": "en un centro estadístico donde comunidades revisan cómo se clasifican sus trabajos",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-488",
+          "name": "El reloj de solicitudes de información",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción donde se publica cuánto tardan distintas oficinas en responder peticiones",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-489",
+          "name": "El mapa con texto alternativo",
+          "subgenre": "civic-media",
+          "promptText": "en una página de investigación que describe visualizaciones para lectores con baja visión",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-490",
+          "name": "El registro de preguntas pendientes",
+          "subgenre": "civic-media",
+          "promptText": "en un foro público donde interrogantes sin respuesta pasan a la próxima sesión con responsable asignado",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-476",
+          "name": "Impedir la venta de motivos de devolución",
+          "subgenre": "corporate",
+          "promptText": "averiguar qué datos se comparten con anunciantes y permitir a clientes controlar el uso de sus razones",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-477",
+          "name": "Contar reparaciones en la productividad",
+          "subgenre": "corporate",
+          "promptText": "revisar informes que solo reconocen tareas visibles y omiten mantenimiento que sostiene el trabajo",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-478",
+          "name": "Negociar datos del edificio con empleados",
+          "subgenre": "corporate",
+          "promptText": "publicar mediciones útiles sin permitir que sensores rastreen a cada trabajador",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-479",
+          "name": "Prestar utensilios sin acumular deuda",
+          "subgenre": "everyday-life",
+          "promptText": "coordinar uso y limpieza entre vecinos que viven solos y tienen presupuestos distintos",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-480",
+          "name": "Acompañar compras sin quitar autonomía",
+          "subgenre": "everyday-life",
+          "promptText": "identificar rutas accesibles y ayudar a personas mayores a elegir cuándo desean apoyo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-481",
+          "name": "Recargar baterías de dispositivos médicos",
+          "subgenre": "everyday-life",
+          "promptText": "crear un recurso compartido y mantener disponibles controles y audífonos durante cortes",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-482",
+          "name": "Documentar filtraciones entre pisos",
+          "subgenre": "urban-drama",
+          "promptText": "reunir evidencia de daños repetidos y exigir mantenimiento sin exponer a inquilinos a represalias",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-483",
+          "name": "Mantener entradas durante un concierto gratuito",
+          "subgenre": "urban-drama",
+          "promptText": "coordinar accesos a comercios y plaza para que el evento no cierre el paso a residentes",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-484",
+          "name": "Extender una ciclovía antes del cruce peligroso",
+          "subgenre": "urban-drama",
+          "promptText": "revisar un diseño que deja a ciclistas sin protección justo donde más la necesitan",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-485",
+          "name": "Fijar acceso y borrado de encuestas",
+          "subgenre": "academic-science",
+          "promptText": "proteger participantes y permitir auditoría sin conservar datos identificables por tiempo indefinido",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-486",
+          "name": "Calibrar ruido de fuentes distintas",
+          "subgenre": "academic-science",
+          "promptText": "averiguar si una medición permite comparar obras, música y tránsito sin sesgos del sensor",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-487",
+          "name": "Dejar que trabajadores revisen categorías",
+          "subgenre": "academic-science",
+          "promptText": "clasificar oficios con quienes los realizan y evitar que un censo vuelva invisibles tareas informales",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-488",
+          "name": "Comparar tiempos de respuesta oficiales",
+          "subgenre": "civic-media",
+          "promptText": "publicar qué departamentos contestan solicitudes y cómo cambia la demora según el tema",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-489",
+          "name": "Describir un mapa para lectores con baja visión",
+          "subgenre": "civic-media",
+          "promptText": "hacer que una investigación sea accesible sin reducir el detalle de sus datos",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-490",
+          "name": "Dar seguimiento a preguntas sin respuesta",
+          "subgenre": "civic-media",
+          "promptText": "asignar responsables y fechas para que una reunión no reinicie el debate cada vez",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

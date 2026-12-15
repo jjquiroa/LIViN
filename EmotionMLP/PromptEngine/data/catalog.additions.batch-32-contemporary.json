@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-446",
+          "name": "Alicia Merino",
+          "subgenre": "corporate",
+          "promptText": "una especialista en capacitación que reclama que el tiempo de cursos obligatorios cuente como jornada pagada",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-447",
+          "name": "Rashad Benítez",
+          "subgenre": "corporate",
+          "promptText": "un comprador que compara contratos de limpieza con las condiciones reales de quienes realizan el servicio",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-448",
+          "name": "Irene Kwon",
+          "subgenre": "corporate",
+          "promptText": "una diseñadora de atención al cliente que detecta que el chatbot deriva más rápido a usuarios con cuentas caras",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-449",
+          "name": "Celia Porras",
+          "subgenre": "everyday-life",
+          "promptText": "una costurera que organiza arreglos de uniformes escolares para que las familias intercambien tallas en vez de comprar",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-450",
+          "name": "Tomás Kuri",
+          "subgenre": "everyday-life",
+          "promptText": "un voluntario que convierte una escalera comunitaria en biblioteca de plantas para balcones pequeños",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-451",
+          "name": "Miriam Valdés",
+          "subgenre": "everyday-life",
+          "promptText": "una cuidadora que acompaña a vecinos a citas médicas y anota rutas accesibles a petición de ellos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-452",
+          "name": "Beto Salinas",
+          "subgenre": "urban-drama",
+          "promptText": "un guardia de estacionamiento que documenta cambios de acceso que impiden a repartidores usar un mercado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-453",
+          "name": "Rina Correa",
+          "subgenre": "urban-drama",
+          "promptText": "una vecina que negocia horarios de carga y descarga con una escuela y negocios de la misma calle",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-454",
+          "name": "Dalia Fonseca",
+          "subgenre": "urban-drama",
+          "promptText": "una pintora que propone restaurar mosaicos de una estación junto con quienes la limpian cada noche",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-455",
+          "name": "Camila Quirós",
+          "subgenre": "academic-science",
+          "promptText": "una estudiante que encuentra que un estudio sobre movilidad no incluyó a personas que caminan con bastón",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-456",
+          "name": "Andrés Wei",
+          "subgenre": "academic-science",
+          "promptText": "un técnico que compara temperaturas de muestras registradas por sensores y por observación manual",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-457",
+          "name": "Mónica Herrera",
+          "subgenre": "academic-science",
+          "promptText": "una profesora que pide publicar cuánto trabajo no remunerado hizo su equipo de asistentes",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-458",
+          "name": "Germán Cobo",
+          "subgenre": "civic-media",
+          "promptText": "un periodista que identifica que un mapa de delitos omite cambios en el método de reporte",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-459",
+          "name": "Anahí López",
+          "subgenre": "civic-media",
+          "promptText": "una editora que corrige una entrevista tras descubrir que la grabación perdió una frase contextual",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-460",
+          "name": "Nabil Santos",
+          "subgenre": "civic-media",
+          "promptText": "un organizador que facilita una sesión donde participantes priorizan qué preguntas debe responder un concejo",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-446",
+          "name": "La sala de cursos no remunerados",
+          "subgenre": "corporate",
+          "promptText": "en una empresa donde capacitaciones obligatorias ocurren fuera de la jornada y no aparecen en la nómina",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-447",
+          "name": "El archivo de limpieza contratada",
+          "subgenre": "corporate",
+          "promptText": "en un edificio que compara contratos con las condiciones y horarios reales del personal externo",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-448",
+          "name": "El centro de atención por tarifa",
+          "subgenre": "corporate",
+          "promptText": "en una oficina donde un chatbot atiende más rápido a clientes con cuentas más caras",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-449",
+          "name": "La mesa de uniformes intercambiables",
+          "subgenre": "everyday-life",
+          "promptText": "en una escuela donde familias reparan y cambian prendas antes de comprar tallas nuevas",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-450",
+          "name": "La escalera de plantas prestadas",
+          "subgenre": "everyday-life",
+          "promptText": "en un edificio donde vecinos comparten esquejes adecuados para balcones pequeños y soleados",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-451",
+          "name": "El mapa de citas accesibles",
+          "subgenre": "everyday-life",
+          "promptText": "en una clínica donde usuarios registran rutas con rampas y transporte solo si desean colaborar",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-452",
+          "name": "La entrada de mercado bloqueada",
+          "subgenre": "urban-drama",
+          "promptText": "en un estacionamiento donde nuevos controles impiden descargar mercancía a los puestos cercanos",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-453",
+          "name": "La calle de horarios cruzados",
+          "subgenre": "urban-drama",
+          "promptText": "en una cuadra donde escuela y comercios comparten espacio de carga en horas que se superponen",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-454",
+          "name": "La estación de mosaicos nocturnos",
+          "subgenre": "urban-drama",
+          "promptText": "en un andén donde limpiadores y artistas proponen restaurar piezas dañadas sin interrumpir el servicio",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-455",
+          "name": "La sala de movilidad omitida",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio donde el protocolo de tránsito no contempla a participantes que usan bastón",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-456",
+          "name": "La mesa de sensores y cuadernos",
+          "subgenre": "academic-science",
+          "promptText": "en una estación de estudio donde lecturas automáticas se cotejan con observaciones manuales",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-457",
+          "name": "El registro de horas invisibles",
+          "subgenre": "academic-science",
+          "promptText": "en una universidad que calcula el trabajo no remunerado de asistentes de investigación",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-458",
+          "name": "El tablero de métodos del mapa",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción donde cada edición de un mapa de delitos explica cómo se recopilaron los datos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-459",
+          "name": "La cabina de entrevistas completas",
+          "subgenre": "civic-media",
+          "promptText": "en un estudio que conserva contexto y correcciones cuando una grabación corta una frase",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-460",
+          "name": "La mesa de prioridades del concejo",
+          "subgenre": "civic-media",
+          "promptText": "en un foro donde residentes deciden qué preguntas necesitan respuesta pública primero",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-446",
+          "name": "Pagar la capacitación obligatoria",
+          "subgenre": "corporate",
+          "promptText": "determinar cuántas horas de aprendizaje exige la empresa y corregir jornadas que no las reconocen",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-447",
+          "name": "Verificar condiciones del personal externo",
+          "subgenre": "corporate",
+          "promptText": "comparar contrato, horarios y pagos de limpieza sin exponer a trabajadores a represalias",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-448",
+          "name": "Medir si la tarifa cambia la atención",
+          "subgenre": "corporate",
+          "promptText": "probar si el chatbot prioriza clientes caros y proponer una cola de servicio transparente",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-449",
+          "name": "Intercambiar uniformes antes de comprar",
+          "subgenre": "everyday-life",
+          "promptText": "organizar reparación y cambio de tallas para reducir gasto familiar y desperdicio textil",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-450",
+          "name": "Cuidar plantas en balcones pequeños",
+          "subgenre": "everyday-life",
+          "promptText": "compartir especies y consejos que se adapten a espacios reducidos sin imponer una estética común",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-451",
+          "name": "Mapear rutas médicas con permiso",
+          "subgenre": "everyday-life",
+          "promptText": "hacer visibles accesos útiles a citas sin registrar desplazamientos de quienes prefieren privacidad",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-452",
+          "name": "Mantener entregas al mercado",
+          "subgenre": "urban-drama",
+          "promptText": "revisar controles de estacionamiento para que repartidores puedan descargar sin bloquear a residentes",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-453",
+          "name": "Coordinar carga entre escuela y negocios",
+          "subgenre": "urban-drama",
+          "promptText": "establecer ventanas horarias con evidencia de tráfico para que ninguna parte pierda acceso",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-454",
+          "name": "Restaurar mosaicos con quienes limpian",
+          "subgenre": "urban-drama",
+          "promptText": "incorporar conocimiento de mantenimiento y evitar que la intervención artística deteriore el material",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-455",
+          "name": "Incluir caminantes con bastón en el estudio",
+          "subgenre": "academic-science",
+          "promptText": "revisar resultados de movilidad y diseñar un protocolo que no trate la exclusión como ausencia de datos",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-456",
+          "name": "Cotejar sensor con observación humana",
+          "subgenre": "academic-science",
+          "promptText": "investigar qué método se desvía y qué mediciones deben corregirse antes de publicar",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-457",
+          "name": "Contar horas no remuneradas de asistentes",
+          "subgenre": "academic-science",
+          "promptText": "mostrar el costo real de un estudio y renegociar responsabilidades académicas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-458",
+          "name": "Explicar cambios de método en mapas de delito",
+          "subgenre": "civic-media",
+          "promptText": "evitar comparar cifras de periodos distintos como si fueran medidos de la misma manera",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-459",
+          "name": "Restituir contexto perdido en una entrevista",
+          "subgenre": "civic-media",
+          "promptText": "corregir una cita cuando un corte eliminó una frase que cambia su sentido",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-460",
+          "name": "Priorizar preguntas para el concejo",
+          "subgenre": "civic-media",
+          "promptText": "conseguir respuestas a las dudas más urgentes sin que la agenda oficial excluya temas vecinales",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

@@ -1,0 +1,2806 @@
+{
+  "schemaVersion": 1,
+  "worlds": [],
+  "dynamics": [
+    {
+      "id": "dyn-batch36-001",
+      "name": "El recibo que no cuadra",
+      "subgenre": "transversal",
+      "promptText": "Cada persona reconstruye una transacción desde un comprobante distinto; la cifra coincide, pero una renuncia oculta cambia quién asumió el costo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-002",
+      "name": "La silla vacía en el acta",
+      "subgenre": "transversal",
+      "promptText": "Un acuerdo cita a alguien ausente como testigo; los interlocutores deben decidir qué puede atribuirse a esa persona sin poner palabras en su boca.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-003",
+      "name": "Tres versiones de la misma llamada",
+      "subgenre": "transversal",
+      "promptText": "Los participantes recuerdan una llamada breve con énfasis incompatibles; comparan frases exactas para separar lo dicho de lo supuesto.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-004",
+      "name": "El mapa con una calle borrada",
+      "subgenre": "transversal",
+      "promptText": "Un plano reciente omite una ruta que ambos usaban; investigan quién la quitó y qué seguridad o acceso dependía de ella.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-005",
+      "name": "El inventario de objetos prestados",
+      "subgenre": "transversal",
+      "promptText": "Un inventario mezcla pertenencias propias y prestadas; cada quien reconoce una pieza cuya procedencia nadie documentó.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-006",
+      "name": "La fecha escrita al reverso",
+      "subgenre": "transversal",
+      "promptText": "Un objeto conserva una fecha que contradice el relato familiar; acuerdan qué evidencia falta antes de corregir la historia.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-007",
+      "name": "La grabación con un minuto perdido",
+      "subgenre": "transversal",
+      "promptText": "Una grabación crucial tiene un corte justo antes de la respuesta; los participantes distinguen inferencia, recuerdo y prueba verificable.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-008",
+      "name": "La firma que cambió de mano",
+      "subgenre": "transversal",
+      "promptText": "Un formulario parece firmado por una persona que asegura no haberlo visto; rastrean quién pudo completarlo y con qué intención.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-009",
+      "name": "El rumor con dos fuentes",
+      "subgenre": "transversal",
+      "promptText": "Una noticia llegó por dos canales que parecen independientes; las personas descubren que ambos repiten una misma fuente original.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-010",
+      "name": "La caja etiquetada como frágil",
+      "subgenre": "transversal",
+      "promptText": "Un paquete llegó intacto pese a que el contenido debía viajar protegido; revisan si la etiqueta ocultaba una instrucción o una disputa.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-011",
+      "name": "La fotografía fuera de secuencia",
+      "subgenre": "transversal",
+      "promptText": "Una foto se archivó junto a recuerdos de otro año; detalles del fondo ayudan a ubicarla y revelan quién no aparece.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-012",
+      "name": "El testimonio sin adjetivos",
+      "subgenre": "transversal",
+      "promptText": "Para evitar acusaciones, cada interlocutor describe un incidente solo con acciones observables y luego compara cómo cambió la interpretación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-013",
+      "name": "La llave de la habitación cerrada",
+      "subgenre": "transversal",
+      "promptText": "Una llave aparece en un cajón compartido y nadie admite haberla guardado; acuerdan primero qué puerta abre y quién debe estar presente.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-014",
+      "name": "El presupuesto de una sola página",
+      "subgenre": "transversal",
+      "promptText": "Dos resúmenes del mismo gasto asignan prioridades opuestas; localizan la decisión editorial que hizo desaparecer una partida.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-015",
+      "name": "La lista con una línea arrancada",
+      "subgenre": "transversal",
+      "promptText": "Una lista antigua conserva el hueco de un nombre retirado; reconstruyen el contexto sin asumir que la omisión fue un rechazo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-016",
+      "name": "El mensaje enviado al grupo equivocado",
+      "subgenre": "transversal",
+      "promptText": "Una nota privada llegó a un canal público; deciden qué corregir en público y qué conversación debe seguir en privado.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-017",
+      "name": "El sello de una autoridad vencida",
+      "subgenre": "transversal",
+      "promptText": "Un documento conserva un sello auténtico que ya no tenía vigencia; negocian qué parte del compromiso sigue siendo justa.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-018",
+      "name": "La muestra que nadie quiere conservar",
+      "subgenre": "transversal",
+      "promptText": "Una pieza de evidencia ocupa espacio y provoca angustia; acuerdan cómo preservarla temporalmente sin convertirla en trofeo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-019",
+      "name": "El calendario con dos inauguraciones",
+      "subgenre": "transversal",
+      "promptText": "Dos registros sitúan el mismo acontecimiento en días distintos; buscan qué definición de inicio usó cada persona.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-020",
+      "name": "La nota escrita para otra persona",
+      "subgenre": "transversal",
+      "promptText": "Un borrador aparece entre papeles ajenos; antes de leerlo, deciden qué derecho tiene cada quien a conocer su contenido.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-021",
+      "name": "La promesa con fecha móvil",
+      "subgenre": "transversal",
+      "promptText": "Una promesa parece incumplida porque cada parte entendió una fecha distinta; establecen qué señal habría evitado la discrepancia.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:evidence"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-022",
+      "name": "El precio que nadie anunció",
+      "subgenre": "transversal",
+      "promptText": "Una colaboración acumuló tareas invisibles que alguien pagó con su tiempo; hacen explícito el costo y renegocian el reparto.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-023",
+      "name": "Dos llaves para una sola puerta",
+      "subgenre": "transversal",
+      "promptText": "Cada interlocutor controla una llave necesaria para abrir un recurso común; diseñan un procedimiento que no dependa de confianza ciega.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-024",
+      "name": "El turno que siempre se alarga",
+      "subgenre": "transversal",
+      "promptText": "Un turno acordado termina extendiéndose cuando surge trabajo urgente; crean una regla para decidir cuándo una excepción merece otra.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-025",
+      "name": "La última mesa libre",
+      "subgenre": "transversal",
+      "promptText": "Dos grupos necesitan el mismo espacio por motivos distintos; buscan una rotación que considere ruido, accesibilidad y preparación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-026",
+      "name": "La disculpa puesta como condición",
+      "subgenre": "transversal",
+      "promptText": "Una parte exige disculpas antes de hablar y la otra teme que se usen como admisión total; aclaran qué reparación pide cada una.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-027",
+      "name": "El préstamo sin fecha de vuelta",
+      "subgenre": "transversal",
+      "promptText": "Un objeto compartido lleva meses fuera de su sitio; pactan una devolución concreta y qué alternativa sirve si el plazo cambia.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-028",
+      "name": "La frontera del trabajo voluntario",
+      "subgenre": "transversal",
+      "promptText": "Una tarea supuestamente pequeña se volvió permanente; delimitan alcance, duración y reconocimiento antes de aceptar otra ronda.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-029",
+      "name": "La palabra que significa dos cosas",
+      "subgenre": "transversal",
+      "promptText": "Un término central tiene sentidos opuestos para los interlocutores; acuerdan una definición operativa para esta conversación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-030",
+      "name": "El silencio incluido en el acuerdo",
+      "subgenre": "transversal",
+      "promptText": "Un trato permite hablar de casi todo menos de una pérdida; exploran si el silencio protege intimidad o bloquea una decisión necesaria.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-031",
+      "name": "La mesa con un solo asiento cómodo",
+      "subgenre": "transversal",
+      "promptText": "El mobiliario obliga a una persona a ceder comodidad en cada encuentro; reorganizan la sala y revisan quién suele adaptarse.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-032",
+      "name": "El plazo dictado por una marea",
+      "subgenre": "transversal",
+      "promptText": "Una fecha externa no puede cambiarse, pero sí el alcance del trabajo; eligen qué entregar sin sacrificar seguridad ni honestidad.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-033",
+      "name": "La tarea que no figura en el contrato",
+      "subgenre": "transversal",
+      "promptText": "Un participante sostiene el proceso con labores que nadie asignó; convierten ese trabajo tácito en una responsabilidad compartida.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-034",
+      "name": "La invitación con demasiados acompañantes",
+      "subgenre": "transversal",
+      "promptText": "Una reunión íntima recibió asistentes adicionales sin consultarlo; distinguen bienvenida, consentimiento y límites de aforo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-035",
+      "name": "El derecho a cambiar de opinión",
+      "subgenre": "transversal",
+      "promptText": "Una decisión previa dejó de servirle a alguien; negocian un mecanismo para revisarla sin borrar lo que ya se prometió.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-036",
+      "name": "La recompensa que divide al equipo",
+      "subgenre": "transversal",
+      "promptText": "Un premio indivisible llegó a un grupo que contribuyó de maneras distintas; acuerdan criterios transparentes para decidir su destino.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-037",
+      "name": "La salida que nadie había presupuestado",
+      "subgenre": "transversal",
+      "promptText": "Una persona necesita retirarse antes de terminar el proyecto; reorganizan las tareas sin convertir la salida en castigo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-038",
+      "name": "El favor anotado como deuda",
+      "subgenre": "transversal",
+      "promptText": "Alguien presenta una ayuda pasada como obligación futura; separan gratitud de deuda y nombran qué intercambio sí aceptarían.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-039",
+      "name": "La excepción que ya es costumbre",
+      "subgenre": "transversal",
+      "promptText": "Una regla flexible se aplica siempre a las mismas personas; revisan el patrón y acuerdan límites iguales con ajustes explícitos.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-040",
+      "name": "El compromiso que exige una tercera voz",
+      "subgenre": "transversal",
+      "promptText": "Dos interlocutores no pueden decidir sobre quienes soportarán el resultado; identifican a quién consultar y qué poder tendrá su respuesta.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-041",
+      "name": "La pausa antes del sí",
+      "subgenre": "transversal",
+      "promptText": "Una respuesta rápida fue tomada como consentimiento; instauran una pausa para comprobar comprensión, deseo y condiciones reales.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:negotiation"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-042",
+      "name": "La pregunta que parecía reproche",
+      "subgenre": "transversal",
+      "promptText": "Una pregunta neutra se escuchó como acusación por la historia entre ambos; reformulan la necesidad sin exigir que la otra persona adivine.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-043",
+      "name": "El objeto visto desde el suelo",
+      "subgenre": "transversal",
+      "promptText": "Una discusión sobre orden cambia cuando cada quien describe la escena desde su altura, movilidad y alcance físico.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-044",
+      "name": "La misma demora, dos relojes",
+      "subgenre": "transversal",
+      "promptText": "Un retraso significa cortesía para una persona y peligro para otra; comparten las experiencias que formaron esas reglas de tiempo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-045",
+      "name": "El chiste que llegó tarde",
+      "subgenre": "transversal",
+      "promptText": "Una broma se entiende solo después de un contexto perdido; reconstruyen quién podía conocerlo y quién quedó expuesto al ridículo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-046",
+      "name": "La costumbre que nadie tradujo",
+      "subgenre": "transversal",
+      "promptText": "Un gesto cotidiano se interpreta como rechazo; cada interlocutor explica el código social que creía estar siguiendo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-047",
+      "name": "El elogio que pesó como encargo",
+      "subgenre": "transversal",
+      "promptText": "Un elogio reiterado terminó asignando una función permanente; exploran cómo reconocer una capacidad sin convertirla en obligación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-048",
+      "name": "El mapa de lo que da vergüenza",
+      "subgenre": "transversal",
+      "promptText": "Cada persona marca en privado temas sensibles y luego elige una frontera que sí puede explicar al otro.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-049",
+      "name": "El consejo desde un futuro posible",
+      "subgenre": "transversal",
+      "promptText": "Imaginan que ha pasado un año y describen qué consejo agradecerían haber recibido, sin fingir que el futuro es seguro.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-050",
+      "name": "La crítica oída como despedida",
+      "subgenre": "transversal",
+      "promptText": "Una observación sobre un trabajo activa el temor a perder la relación; separan la evaluación de la continuidad del vínculo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-051",
+      "name": "El nombre que cambia en cada contexto",
+      "subgenre": "transversal",
+      "promptText": "Una persona usa nombres distintos en casa y en público; acuerdan cómo nombrarla y qué contexto permite cada forma.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-052",
+      "name": "La espera detrás de una puerta",
+      "subgenre": "transversal",
+      "promptText": "Mientras una persona espera atención, la otra trabaja tras una puerta cerrada; comparan qué señales de progreso puede ver cada una.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-053",
+      "name": "El mismo gesto con distinto costo",
+      "subgenre": "transversal",
+      "promptText": "Compartir una fotografía parece simple para una parte y arriesgado para otra; describen qué consecuencias concretas anticipa cada quien.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-054",
+      "name": "El regalo que exige espacio",
+      "subgenre": "transversal",
+      "promptText": "Un obsequio pensado con cariño ocupa un lugar que la otra persona no tiene; buscan una respuesta que cuide afecto y realidad material.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-055",
+      "name": "La regla aprendida en otro barrio",
+      "subgenre": "transversal",
+      "promptText": "Una norma familiar se aplica en un lugar donde sus consecuencias son distintas; evalúan qué conviene conservar y qué revisar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-056",
+      "name": "La voz que suena distinta grabada",
+      "subgenre": "transversal",
+      "promptText": "Una grabación hace que alguien se perciba ajeno a sí mismo; la otra persona escucha sin corregir su experiencia y pregunta qué ayuda.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-057",
+      "name": "El silencio de quien toma notas",
+      "subgenre": "transversal",
+      "promptText": "Tomar apuntes parece frialdad a quien habla; explican qué propósito tiene cada gesto y acuerdan una señal de atención.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-058",
+      "name": "El objeto heredado sin historia",
+      "subgenre": "transversal",
+      "promptText": "Una herencia trae valor para quien la entrega y solo responsabilidad para quien la recibe; intercambian significados antes de decidir su destino.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-059",
+      "name": "La ruta accesible que no aparece",
+      "subgenre": "transversal",
+      "promptText": "Un plan supone una escalera transitable; revisan cómo la ausencia de alternativas cambia el tiempo, la energía y la participación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-060",
+      "name": "La recomendación que suena a mandato",
+      "subgenre": "transversal",
+      "promptText": "Una sugerencia se recibe como orden porque quien la formula tiene autoridad; acuerdan cómo distinguir consejo de requisito.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-061",
+      "name": "El miedo detrás de la insistencia",
+      "subgenre": "transversal",
+      "promptText": "Una persona repite la misma pregunta y otra se impacienta; identifican qué incertidumbre intenta reducir la insistencia.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:perspective"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-062",
+      "name": "El prototipo que no se puede terminar",
+      "subgenre": "transversal",
+      "promptText": "Cada participante recibe una pieza incompleta de un diseño y debe explicar qué decisiones todavía puede cambiar antes de ensamblarlo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-063",
+      "name": "Una herramienta y dos métodos",
+      "subgenre": "transversal",
+      "promptText": "Solo hay una herramienta para una tarea compartida; comparan sus métodos y crean turnos que enseñen algo a ambas partes.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-064",
+      "name": "El puente hecho de instrucciones",
+      "subgenre": "transversal",
+      "promptText": "Sin tocar los materiales, una persona guía a la otra para construir una forma; luego intercambian roles y comparan la claridad.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-065",
+      "name": "La receta sin cantidades",
+      "subgenre": "transversal",
+      "promptText": "Preparan un plato con una receta que omite medidas; acuerdan cómo probar cambios sin convertir cada diferencia en disputa.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-066",
+      "name": "El refugio para una noche",
+      "subgenre": "transversal",
+      "promptText": "Con recursos limitados, diseñan un refugio temporal para necesidades distintas y justifican qué concesiones no aceptarán.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-067",
+      "name": "El archivo que solo abre por turnos",
+      "subgenre": "transversal",
+      "promptText": "Un archivo compartido permite una edición a la vez; coordinan un orden de trabajo que preserve las decisiones de cada contribuyente.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-068",
+      "name": "La melodía con un compás ausente",
+      "subgenre": "transversal",
+      "promptText": "Una pieza musical perdió un compás; cada interlocutor propone una solución y deben conservar un motivo que ambos reconocen.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-069",
+      "name": "El relevo sin instrucciones completas",
+      "subgenre": "transversal",
+      "promptText": "Una persona debe dejar su tarea antes de acabar y preparar a quien la releva con información priorizada y preguntas abiertas.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-070",
+      "name": "La exposición con objetos prestados",
+      "subgenre": "transversal",
+      "promptText": "Montan una muestra con objetos cuyo valor no conocen; diseñan rótulos que distingan hechos, recuerdos y dudas.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-071",
+      "name": "El mapa útil para dos viajeros",
+      "subgenre": "transversal",
+      "promptText": "Crean una ruta que sirve tanto a quien busca rapidez como a quien necesita pausas frecuentes; incluyen puntos para cambiar de plan.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-072",
+      "name": "El presupuesto dividido en sobres",
+      "subgenre": "transversal",
+      "promptText": "Cada persona administra una parte de un presupuesto común; acuerdan una reserva para imprevistos antes de elegir mejoras.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-073",
+      "name": "La reparación que requiere paciencia",
+      "subgenre": "transversal",
+      "promptText": "Una pieza delicada solo puede ajustarse despacio; deciden quién observa, quién actúa y cómo señalar que algo está forzándose.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-074",
+      "name": "El manual escrito por quienes lo usan",
+      "subgenre": "transversal",
+      "promptText": "Transforman instrucciones confusas en una guía breve; prueban cada paso desde la perspectiva de alguien nuevo en la tarea.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-075",
+      "name": "La búsqueda con pistas incompletas",
+      "subgenre": "transversal",
+      "promptText": "Cada participante recibe pistas diferentes sobre un objeto perdido; las ordenan sin asumir que la más llamativa es la más útil.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-076",
+      "name": "La guardia que no debe dejar huecos",
+      "subgenre": "transversal",
+      "promptText": "Cubren una vigilancia larga sin conocer todos los horarios; planifican descansos y un método fiable para compartir novedades.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-077",
+      "name": "La traducción de una señal antigua",
+      "subgenre": "transversal",
+      "promptText": "Una inscripción admite varias lecturas; crean una traducción provisional que conserve la incertidumbre y permita actuar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-078",
+      "name": "El jardín con suelo agotado",
+      "subgenre": "transversal",
+      "promptText": "El terreno no soporta el cultivo esperado; diseñan una prueba pequeña que cuide el suelo y reparta los resultados.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-079",
+      "name": "El taller interrumpido por visitantes",
+      "subgenre": "transversal",
+      "promptText": "Una tarea manual se vuelve demostración pública; acuerdan qué explicar, qué proteger y quién puede pedir que cesen las preguntas.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-080",
+      "name": "La entrega en dos formatos",
+      "subgenre": "transversal",
+      "promptText": "Un proyecto debe llegar como texto y como objeto físico; deciden qué ideas deben permanecer idénticas y cuáles pueden traducirse.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-081",
+      "name": "La campana que marca descansos",
+      "subgenre": "transversal",
+      "promptText": "Una campana interrumpe el trabajo a intervalos; convierten la pausa obligatoria en revisión útil sin prolongar la jornada.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:collaboration"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-082",
+      "name": "La entrevista con papeles cambiados",
+      "subgenre": "transversal",
+      "promptText": "Quien suele preguntar debe responder y quien suele callar conduce la entrevista; cada uno explora qué información necesita el otro.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-083",
+      "name": "La clase impartida por quien acaba de llegar",
+      "subgenre": "transversal",
+      "promptText": "Una persona recién incorporada enseña una tarea que conoce de otro contexto; la experta habitual debe aprender sin tomar el control.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-084",
+      "name": "El juicio de una decisión menor",
+      "subgenre": "transversal",
+      "promptText": "Defienden por turnos la postura contraria a la propia sobre un asunto reversible, buscando su argumento más sólido.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-085",
+      "name": "La carta desde el punto de vista del objeto",
+      "subgenre": "transversal",
+      "promptText": "Describen un desacuerdo como si hablara el objeto que ambos reclaman, luego separan metáfora y necesidad real.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-086",
+      "name": "El anfitrión se vuelve visitante",
+      "subgenre": "transversal",
+      "promptText": "Quien organiza una reunión asiste como invitado mientras la otra persona define el recorrido; observan qué cambia en la bienvenida.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-087",
+      "name": "La mentoría de doble sentido",
+      "subgenre": "transversal",
+      "promptText": "Una persona enseña una habilidad práctica y luego aprende del otro una técnica que suele considerar irrelevante.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-088",
+      "name": "La defensa de una tradición ajena",
+      "subgenre": "transversal",
+      "promptText": "Cada quien presenta una costumbre del otro con respeto y verifica después si captó sus matices sin caricaturizarla.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-089",
+      "name": "El narrador intercambiado",
+      "subgenre": "transversal",
+      "promptText": "Relatan una decisión compartida desde la memoria del otro; la persona retratada puede corregir detalles sin invalidar sentimientos.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-090",
+      "name": "La persona nueva dirige la reunión",
+      "subgenre": "transversal",
+      "promptText": "Quien tiene menos antigüedad fija el orden del día y distribuye la palabra; el resto ofrece contexto solo cuando se solicita.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-091",
+      "name": "El evaluador que debe recibir evaluación",
+      "subgenre": "transversal",
+      "promptText": "Quien suele calificar un resultado escucha primero cómo su método afectó al equipo y formula una pregunta antes de justificarse.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-092",
+      "name": "El intérprete de una emoción ajena",
+      "subgenre": "transversal",
+      "promptText": "Una persona describe una emoción con señales observables y la otra propone varias lecturas, sin declarar ninguna como definitiva.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-093",
+      "name": "El portavoz que no puede resumir",
+      "subgenre": "transversal",
+      "promptText": "Cada participante debe presentar la petición del otro con sus propias prioridades intactas; solo después pueden responder.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-094",
+      "name": "El experto que aprende vocabulario básico",
+      "subgenre": "transversal",
+      "promptText": "Una persona experta explica su campo evitando tecnicismos y la otra decide qué analogías aclaran o deforman el tema.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-095",
+      "name": "La negociación desde la silla menor",
+      "subgenre": "transversal",
+      "promptText": "Quien tiene menos autoridad diseña las condiciones de la próxima conversación; la otra parte las acepta o explica un límite concreto.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-096",
+      "name": "El cuidador pide cuidados",
+      "subgenre": "transversal",
+      "promptText": "La persona que suele sostener a otros comunica qué apoyo necesita y deja que la otra lo ofrezca sin dirigirlo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-097",
+      "name": "La reseña escrita por el personaje secundario",
+      "subgenre": "transversal",
+      "promptText": "Conversan sobre un acontecimiento desde la voz de alguien que apenas tuvo turno y descubren qué escena quedó fuera del relato principal.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-098",
+      "name": "El principiante marca el ritmo",
+      "subgenre": "transversal",
+      "promptText": "Quien apenas conoce una tarea establece velocidad y pausas; el experto presta atención a las señales de saturación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-099",
+      "name": "La anfitriona practica decir no",
+      "subgenre": "transversal",
+      "promptText": "Una persona ensaya rechazar tres peticiones razonables con claridad; la otra escucha sin convertir cada negativa en negociación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-100",
+      "name": "La oposición como acto de cuidado",
+      "subgenre": "transversal",
+      "promptText": "Cada participante explica cuándo discreparía para proteger al otro y qué forma de desacuerdo le permitiría seguir escuchando.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-101",
+      "name": "La reseña favorable con reservas",
+      "subgenre": "transversal",
+      "promptText": "Describen primero qué funcionó en una propuesta y luego nombran una reserva verificable que no borre el mérito.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:role_exchange"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-102",
+      "name": "El dato que puede esperar",
+      "subgenre": "transversal",
+      "promptText": "Una persona posee información sensible sobre otra; deciden qué urgencia justificaría compartirla y quién debe participar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-103",
+      "name": "La conversación que necesita testigo",
+      "subgenre": "transversal",
+      "promptText": "Ambas partes acuerdan que un tercero neutral esté presente para tomar notas, interrumpir presión y confirmar el cierre.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-104",
+      "name": "La pregunta que no se responderá hoy",
+      "subgenre": "transversal",
+      "promptText": "Un tema despierta curiosidad insistente; quien pregunta acepta una frontera temporal y acuerdan qué señal permitiría retomarlo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-105",
+      "name": "El borrador que no sale del taller",
+      "subgenre": "transversal",
+      "promptText": "Un trabajo todavía vulnerable será visto por alguien más; fijan qué puede circular y qué comentarios no están invitados.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-106",
+      "name": "La contraseña después de una ruptura",
+      "subgenre": "transversal",
+      "promptText": "Una cuenta compartida sobrevivió al fin de una relación laboral o personal; separan acceso, propiedad y recuerdos antes de cambiar credenciales.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-107",
+      "name": "El relato que pertenece a otra persona",
+      "subgenre": "transversal",
+      "promptText": "Un episodio íntimo podría explicar un conflicto, pero involucra a alguien ausente; encuentran una forma de hablar del impacto sin revelar su identidad.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-108",
+      "name": "La puerta abierta con horario",
+      "subgenre": "transversal",
+      "promptText": "Una persona ofrece apoyo con disponibilidad limitada; convierten la buena intención en horarios claros que permitan descanso.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-109",
+      "name": "La imagen sin permiso para publicar",
+      "subgenre": "transversal",
+      "promptText": "Una foto muestra un momento compartido y una parte quiere difundirla; identifican quién aparece y qué usos sí autoriza cada persona.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-110",
+      "name": "El objeto que no debe prestarse",
+      "subgenre": "transversal",
+      "promptText": "Una herramienta común se reserva para un trabajo delicado; explican el criterio de cuidado y ofrecen alternativas para los demás usos.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-111",
+      "name": "La confidencia que ya pesa demasiado",
+      "subgenre": "transversal",
+      "promptText": "Quien guarda un secreto siente que excede su capacidad; acuerdan cómo pedir ayuda sin entregar a terceros detalles innecesarios.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-112",
+      "name": "El saludo que no todos desean",
+      "subgenre": "transversal",
+      "promptText": "Un ritual de bienvenida presupone contacto físico; diseñan varias formas de recibir a alguien sin exigir explicación.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-113",
+      "name": "La crítica fuera de horario",
+      "subgenre": "transversal",
+      "promptText": "Un comentario laboral llega durante el descanso; pactan un canal y una hora para tratar observaciones que no sean urgentes.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-114",
+      "name": "El registro que no debe identificar",
+      "subgenre": "transversal",
+      "promptText": "Un grupo necesita documentar un problema sin exponer a quienes lo reportan; deciden qué datos conservar y quién podrá verlos.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-115",
+      "name": "La despedida a puerta cerrada",
+      "subgenre": "transversal",
+      "promptText": "Una persona quiere irse sin un acto público; los demás negocian cómo respetar esa salida y completar la transición.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-116",
+      "name": "El permiso condicionado a retirar",
+      "subgenre": "transversal",
+      "promptText": "Se concede acceso a un proyecto con la posibilidad de revocarlo; acuerdan cómo retirar consentimiento sin perder pertenencias o autoría.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-117",
+      "name": "El espacio compartido para estar a solas",
+      "subgenre": "transversal",
+      "promptText": "Dos personas usan el mismo lugar para concentrarse; definen señales de interrupción y períodos de silencio que cualquiera puede pedir.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-118",
+      "name": "La oferta de ayuda sin deuda",
+      "subgenre": "transversal",
+      "promptText": "Alguien acepta apoyo material pero teme quedar comprometido; hacen explícito que no se espera devolución ni favor posterior.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-119",
+      "name": "El tema excluido de la celebración",
+      "subgenre": "transversal",
+      "promptText": "Una reunión social no es el lugar para resolver un conflicto; acuerdan cómo posponerlo sin fingir que desapareció.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-120",
+      "name": "La historia que se contará en primera persona",
+      "subgenre": "transversal",
+      "promptText": "Una persona propone narrar una experiencia vivida por ambas; delimitan qué puede contar cada quien desde su propia perspectiva.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-121",
+      "name": "El contacto que requiere aviso",
+      "subgenre": "transversal",
+      "promptText": "Un encuentro inesperado produce alarma; crean una regla sencilla para avisar antes de visitas y respetar una negativa.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:boundaries"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-122",
+      "name": "La carta recibida muchos años después",
+      "subgenre": "transversal",
+      "promptText": "Una carta llega cuando su remitente ya no puede aclararla; exploran cómo recibirla sin obedecerla ni descartarla de inmediato.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-123",
+      "name": "El olor asociado a una despedida",
+      "subgenre": "transversal",
+      "promptText": "Un aroma activa recuerdos distintos; cada interlocutor describe lo que evoca sin exigir que ambos compartan la misma nostalgia.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-124",
+      "name": "La promesa recordada de forma desigual",
+      "subgenre": "transversal",
+      "promptText": "Dos personas guardan versiones distintas de un compromiso antiguo; deciden qué pueden reparar hoy aunque no resuelvan el recuerdo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-125",
+      "name": "El sueño que cambió de dueño",
+      "subgenre": "transversal",
+      "promptText": "Un relato de sueño fue repetido tantas veces que cada quien cree haberlo tenido; investigan cómo se transmitió antes de reclamar autoría.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-126",
+      "name": "El nombre de un sitio perdido",
+      "subgenre": "transversal",
+      "promptText": "Un lugar ya no existe y cada persona conserva un nombre distinto para él; acuerdan cómo señalarlo en un mapa nuevo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-127",
+      "name": "La receta heredada sin ingrediente clave",
+      "subgenre": "transversal",
+      "promptText": "Una receta familiar omite un ingrediente que alguien recuerda como esencial; prueban una versión que conserve la historia y admita cambios.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-128",
+      "name": "La tradición inventada por repetición",
+      "subgenre": "transversal",
+      "promptText": "Una costumbre reciente parece antigua porque se repite cada año; rastrean qué necesidad resolvió al principio y si aún la resuelve.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-129",
+      "name": "El retrato con el marco equivocado",
+      "subgenre": "transversal",
+      "promptText": "Un retrato se exhibe junto a una familia que no corresponde; averiguan qué asociación hizo plausible el error y a quién afecta.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-130",
+      "name": "La ruta contada por etapas",
+      "subgenre": "transversal",
+      "promptText": "Un viaje antiguo se recuerda como una sola marcha; cada participante reconstruye pausas, desvíos y quién hizo posible continuar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-131",
+      "name": "La canción que ya no se canta",
+      "subgenre": "transversal",
+      "promptText": "Un grupo dejó de cantar una canción cuyo origen se olvidó; deciden si investigar, adaptar o guardar silencio sobre ella.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-132",
+      "name": "La primera versión de un apodo",
+      "subgenre": "transversal",
+      "promptText": "Un apodo que empezó como broma se volvió parte de la identidad de alguien; reconstruyen su historia y preguntan si aún se acepta.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-133",
+      "name": "El diario con páginas arrancadas",
+      "subgenre": "transversal",
+      "promptText": "Un diario incompleto pertenece a alguien que no está; determinan qué preguntas pueden responder sin convertir huecos en sospechas.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-134",
+      "name": "La cicatriz y dos historias",
+      "subgenre": "transversal",
+      "promptText": "Una cicatriz tiene una explicación pública y otra íntima; su dueña decide qué relato compartir y los demás escuchan sin comparar méritos.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-135",
+      "name": "La generación que aprendió otra regla",
+      "subgenre": "transversal",
+      "promptText": "Dos generaciones heredaron instrucciones opuestas sobre pedir ayuda; comparan qué peligro intentaba prevenir cada regla.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-136",
+      "name": "El aniversario sin ceremonia",
+      "subgenre": "transversal",
+      "promptText": "Una fecha importante se acerca y cada persona espera una forma distinta de recordarla; diseñan un gesto que no obligue a celebrar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-137",
+      "name": "El error que se convirtió en anécdota",
+      "subgenre": "transversal",
+      "promptText": "Un fallo antiguo se cuenta como historia graciosa, aunque alguien todavía carga sus consecuencias; revisan cómo narrarlo con justicia.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-138",
+      "name": "La caja de recuerdos sin etiquetas",
+      "subgenre": "transversal",
+      "promptText": "Clasifican recuerdos compartidos sin nombres ni fechas y acuerdan cuáles quieren conservar como patrimonio común.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-139",
+      "name": "El futuro recordado desde dos edades",
+      "subgenre": "transversal",
+      "promptText": "Imaginan cómo describirían hoy esta conversación dentro de diez años y qué detalle esperan no haber olvidado.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-140",
+      "name": "El mensaje de voz conservado demasiado tiempo",
+      "subgenre": "transversal",
+      "promptText": "Una persona guarda un mensaje que otra preferiría borrar; hablan de memoria, propiedad y de una despedida que no depende del archivo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-141",
+      "name": "La costumbre de cerrar la ventana",
+      "subgenre": "transversal",
+      "promptText": "Un gesto repetido antes de dormir tiene razones distintas para cada persona; explican qué sensación de seguridad conserva.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:memory"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-142",
+      "name": "El botiquín con dos listas",
+      "subgenre": "transversal",
+      "promptText": "Dos cuidadores priorizan tratamientos diferentes para la misma urgencia; comparan riesgos y señalan qué decisión requiere ayuda experta.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-143",
+      "name": "La guardia en la sala de espera",
+      "subgenre": "transversal",
+      "promptText": "Acompañar a alguien implica una espera larga; acuerdan turnos, comida y una forma de pedir descanso sin abandonar el apoyo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-144",
+      "name": "La planta que no acepta el horario",
+      "subgenre": "transversal",
+      "promptText": "Una planta compartida se marchita pese a los cuidados; investigan luz y humedad antes de culpar a quien olvidó regarla.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-145",
+      "name": "La persona que cuida también se cansa",
+      "subgenre": "transversal",
+      "promptText": "Quien coordina apoyos no ha pedido relevo; establecen una rotación realista y una pregunta directa para detectar agotamiento.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-146",
+      "name": "El paquete con comida que no sirve",
+      "subgenre": "transversal",
+      "promptText": "Un gesto de ayuda trae alimentos incompatibles con una necesidad concreta; conversan sobre preguntar preferencias antes de entregar recursos.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-147",
+      "name": "La manta que pica",
+      "subgenre": "transversal",
+      "promptText": "Una manta ofrecida con cariño resulta incómoda; prueban otra forma de dar calor que deje a quien recibe elegir.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-148",
+      "name": "El descanso negociado por turnos",
+      "subgenre": "transversal",
+      "promptText": "Dos personas deben mantener una tarea activa mientras ambas necesitan dormir; diseñan relevos seguros y una condición para detenerse.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-149",
+      "name": "El camino hasta la fuente",
+      "subgenre": "transversal",
+      "promptText": "La fuente común queda lejos para una persona con poca energía; organizan transporte del agua sin convertirlo en una obligación personal.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-150",
+      "name": "La visita que llega con soluciones",
+      "subgenre": "transversal",
+      "promptText": "Una visita empieza a arreglar cosas sin preguntar; quien recibe apoyo explica si necesita escucha, compañía o acción concreta.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-151",
+      "name": "La campana para pedir relevo",
+      "subgenre": "transversal",
+      "promptText": "Un cuidador puede tocar una campana cuando necesita apoyo, pero le avergüenza usarla; acuerdan una respuesta sin reproches.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-152",
+      "name": "El presupuesto para un día difícil",
+      "subgenre": "transversal",
+      "promptText": "Reservan una pequeña parte de recursos para un día de crisis; definen qué cuenta como emergencia y quién decide su uso.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-153",
+      "name": "La lista de señales tempranas",
+      "subgenre": "transversal",
+      "promptText": "Cada persona nota el estrés de manera distinta; comparten señales tempranas y acuerdan qué apoyo es útil en cada caso.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-154",
+      "name": "El abrigo que pasa de mano en mano",
+      "subgenre": "transversal",
+      "promptText": "Un abrigo común llega a alguien que lo necesita más; deciden cómo gestionarlo cuando vuelva a cambiar el clima.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-155",
+      "name": "La merienda para una conversación difícil",
+      "subgenre": "transversal",
+      "promptText": "Preparan una mesa para hablar de un asunto doloroso y acuerdan pausas, agua y un modo de cerrar si alguien se satura.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-156",
+      "name": "El camino seguro a casa",
+      "subgenre": "transversal",
+      "promptText": "Un trayecto nocturno preocupa a ambas partes; trazan alternativas y pactan cómo informar llegada sin crear vigilancia invasiva.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-157",
+      "name": "La medicación anotada dos veces",
+      "subgenre": "transversal",
+      "promptText": "Un registro de medicación tiene dos entradas para una misma dosis; detienen la rutina y buscan confirmación fiable antes de actuar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-158",
+      "name": "La silla junto a la ventana",
+      "subgenre": "transversal",
+      "promptText": "Una persona necesita un lugar tranquilo durante una reunión; reorganizan el espacio para que pueda participar sin quedar aislada.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-159",
+      "name": "El recado que revela una necesidad",
+      "subgenre": "transversal",
+      "promptText": "Un encargo cotidiano descubre que alguien no puede cubrir una tarea básica; preguntan qué apoyo acepta y por cuánto tiempo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-160",
+      "name": "La celebración que también incluye duelo",
+      "subgenre": "transversal",
+      "promptText": "Una reunión festiva coincide con una pérdida reciente; acuerdan cómo dejar espacio a ambos sentimientos sin imponer un tono único.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-161",
+      "name": "La rutina con un día de margen",
+      "subgenre": "transversal",
+      "promptText": "Una tarea repetida se vuelve imposible en semanas complicadas; incorporan un día de margen y acuerdan qué no se acumulará.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:care"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-162",
+      "name": "El museo de sonidos cotidianos",
+      "subgenre": "transversal",
+      "promptText": "Graban tres sonidos ordinarios y cada persona explica cuál desearía conservar para alguien que nunca vivió allí.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-163",
+      "name": "La escena representada con dos sillas",
+      "subgenre": "transversal",
+      "promptText": "Usan dos sillas para representar posiciones opuestas en un conflicto; intercambian lugares y anotan qué pregunta aparece en cada uno.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-164",
+      "name": "El objeto imposible de vender",
+      "subgenre": "transversal",
+      "promptText": "Inventan un anuncio para un objeto que no puede comprarse y luego explican qué necesidad real intentaba satisfacer el anuncio.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-165",
+      "name": "La historia contada con cinco objetos",
+      "subgenre": "transversal",
+      "promptText": "Cada persona elige cinco objetos cercanos para contar un acontecimiento compartido; el otro puede pedir una escena adicional.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-166",
+      "name": "El cartel con un espacio en blanco",
+      "subgenre": "transversal",
+      "promptText": "Diseñan un cartel para una iniciativa y reservan un espacio vacío que el público pueda completar sin revelar datos personales.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-167",
+      "name": "La canción sin palabras repetidas",
+      "subgenre": "transversal",
+      "promptText": "Crean una breve canción sobre un desacuerdo evitando repetir sustantivos; después identifican qué emoción sobrevivió a la restricción.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-168",
+      "name": "El mapa dibujado al revés",
+      "subgenre": "transversal",
+      "promptText": "Cada persona dibuja una ruta con el destino en el centro y compara qué considera periferia, obstáculo y punto de encuentro.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-169",
+      "name": "La exposición de errores útiles",
+      "subgenre": "transversal",
+      "promptText": "Preparan una pequeña muestra de intentos fallidos y escriben qué aprendió cada uno sin convertir el fracaso en espectáculo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-170",
+      "name": "El diálogo con una palabra prohibida",
+      "subgenre": "transversal",
+      "promptText": "Conversan sobre una decisión sin usar la palabra más obvia del tema; descubren qué matices suelen esconderse detrás de ella.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-171",
+      "name": "La receta para reparar una amistad",
+      "subgenre": "transversal",
+      "promptText": "Inventan una receta con pasos verificables para recuperar confianza; luego eliminan cualquier paso que exija perdón automático.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-172",
+      "name": "El objeto explicado sin su nombre",
+      "subgenre": "transversal",
+      "promptText": "Una persona describe un objeto común sin nombrarlo y la otra propone usos alternativos antes de adivinarlo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-173",
+      "name": "La postal desde un lugar compartido",
+      "subgenre": "transversal",
+      "promptText": "Escriben una postal desde un sitio que ambos conocen pero recuerdan distinto; cada quien decide qué detalle incluir para el destinatario.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-174",
+      "name": "El eslogan que admite una objeción",
+      "subgenre": "transversal",
+      "promptText": "Crean un lema para un proyecto y deben incluir una objeción razonable en la frase siguiente.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-175",
+      "name": "La escena congelada antes del acuerdo",
+      "subgenre": "transversal",
+      "promptText": "Representan el instante previo a una decisión sin mostrar el desenlace; cada interlocutor propone un movimiento posible y sus consecuencias.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-176",
+      "name": "El manual de una costumbre absurda",
+      "subgenre": "transversal",
+      "promptText": "Describen una costumbre cotidiana como si fuera desconocida y detectan qué reglas nunca habían explicado.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-177",
+      "name": "La metáfora que dejó de servir",
+      "subgenre": "transversal",
+      "promptText": "Una metáfora usada para describir la relación ya no representa lo que ocurre; inventan otra sin borrar la historia anterior.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-178",
+      "name": "La galería de futuros pequeños",
+      "subgenre": "transversal",
+      "promptText": "Cada persona dibuja un cambio modesto que haría la semana más llevadera y el otro pregunta qué obstáculo lo impediría.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-179",
+      "name": "La escena con un narrador poco fiable",
+      "subgenre": "transversal",
+      "promptText": "Inventan una escena narrada por alguien que omite un detalle por vergüenza; identifican las pistas sin convertir sospecha en certeza.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-180",
+      "name": "El diálogo escrito en márgenes",
+      "subgenre": "transversal",
+      "promptText": "Anotan preguntas y respuestas en los márgenes de un documento compartido, dejando el texto central intacto hasta acordar cambios.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-181",
+      "name": "La ceremonia para terminar una tarea",
+      "subgenre": "transversal",
+      "promptText": "Diseñan un gesto breve para marcar el fin de una labor agotadora y evitar que siga ocupando la conversación de la noche.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-182",
+      "name": "El objeto compartido que cambió de función",
+      "subgenre": "transversal",
+      "promptText": "Un objeto ya no sirve para su propósito inicial; idean usos nuevos y negocian quién decide si se conserva o se descarta.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:creative"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-183",
+      "name": "El puente con instrucciones contradictorias",
+      "subgenre": "transversal",
+      "promptText": "Cada participante recibe instrucciones incompatibles para cruzar una estructura simbólica; deben descubrir qué información comparten antes de avanzar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-184",
+      "name": "La confesión en capas",
+      "subgenre": "transversal",
+      "promptText": "Una persona revela primero un hecho sencillo y luego decide si comparte el contexto; la otra no puede exigir la siguiente capa.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-185",
+      "name": "El favor que se puede rechazar",
+      "subgenre": "transversal",
+      "promptText": "Una ayuda importante se ofrece con una salida explícita; quien la recibe prueba qué necesita para aceptar o rechazar sin culpa.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-186",
+      "name": "La regla de detener el juego",
+      "subgenre": "transversal",
+      "promptText": "En una actividad competitiva, acuerdan una palabra que suspende la acción y ensayan responder a ella con calma.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-187",
+      "name": "La predicción que podría fallar",
+      "subgenre": "transversal",
+      "promptText": "Cada interlocutor anticipa qué hará el otro en una situación concreta, explica su evidencia y permite que le corrijan.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-188",
+      "name": "El acuerdo con una prueba pequeña",
+      "subgenre": "transversal",
+      "promptText": "Antes de comprometerse a un cambio grande, diseñan una prueba de una semana con criterios para continuar, ajustar o parar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-189",
+      "name": "La petición que no trae explicación",
+      "subgenre": "transversal",
+      "promptText": "Una persona pide privacidad sin contar la causa; la otra debe decidir si puede respetar el límite y expresar sus propias necesidades.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-190",
+      "name": "La reparación sin absolución",
+      "subgenre": "transversal",
+      "promptText": "Quien causó daño propone una reparación concreta y acepta que la otra persona puede recibirla sin conceder perdón.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-191",
+      "name": "La entrega bajo supervisión compartida",
+      "subgenre": "transversal",
+      "promptText": "Una responsabilidad pasa de una persona a otra con un período breve de acompañamiento; deciden cuándo la supervisión termina.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-192",
+      "name": "La promesa con un indicador visible",
+      "subgenre": "transversal",
+      "promptText": "Transforman una intención amplia en una conducta observable y acuerdan cómo comprobar avances sin convertir el seguimiento en control.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-193",
+      "name": "El desacuerdo con turno de salida",
+      "subgenre": "transversal",
+      "promptText": "Cada parte argumenta durante un tiempo limitado y cualquiera puede pedir una pausa; vuelven solo si ambos aceptan continuar.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-194",
+      "name": "La señal para corregir una suposición",
+      "subgenre": "transversal",
+      "promptText": "Eligen una frase breve para indicar que alguien está atribuyendo motivos sin evidencia; la conversación reinicia con una pregunta abierta.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-195",
+      "name": "El objeto devuelto sin reproche",
+      "subgenre": "transversal",
+      "promptText": "Un objeto prestado vuelve dañado; describen el daño, preguntan qué ocurrió y deciden juntos si hace falta repararlo.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-196",
+      "name": "La tarea que requiere autorización renovada",
+      "subgenre": "transversal",
+      "promptText": "Una persona participa en una actividad por consentimiento inicial; establecen momentos para volver a preguntar si desea seguir.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-197",
+      "name": "La verdad que llega por partes",
+      "subgenre": "transversal",
+      "promptText": "Una noticia difícil no puede explicarse de una sola vez; quien la recibe elige cuánto detalle escuchar y cuándo hacer una pausa.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-198",
+      "name": "La segunda oportunidad con condiciones propias",
+      "subgenre": "transversal",
+      "promptText": "Alguien pide otra oportunidad; la persona afectada define por sí misma qué conducta demostraría un cambio suficiente.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-199",
+      "name": "El registro de decisiones revisables",
+      "subgenre": "transversal",
+      "promptText": "Anotan decisiones comunes y marcan cuáles pueden revisarse, qué información podría cambiar la respuesta y quién debe ser consultado.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    },
+    {
+      "id": "dyn-batch36-200",
+      "name": "La conversación que termina a tiempo",
+      "subgenre": "transversal",
+      "promptText": "Al sonar una alarma, ambos resumen qué quedó resuelto y qué no; el cierre evita prometer que todo se arreglará hoy.",
+      "crossoverPromptText": null,
+      "tags": [
+        "dynamic:trust"
+      ],
+      "requiredTags": [],
+      "excludedTags": [],
+      "supportsSingleWorld": true,
+      "supportsCrossover": false
+    }
+  ]
+}

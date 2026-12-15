@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [],
+      "locations": [],
+      "motives": []
+    },
+    {
+      "id": "cyberpunk",
+      "characters": [],
+      "locations": [],
+      "motives": []
+    },
+    {
+      "id": "contemporary",
+      "characters": [],
+      "locations": [],
+      "motives": []
+    },
+    {
+      "id": "internet-culture",
+      "characters": [],
+      "locations": [],
+      "motives": []
+    },
+    {
+      "id": "royalty-1700s",
+      "characters": [],
+      "locations": [],
+      "motives": []
+    }
+  ],
+  "dynamics": []
+}

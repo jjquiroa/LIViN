@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "internet-culture",
+      "characters": [
+        {
+          "id": "internet-culture-char-326",
+          "name": "velcro_de_neon",
+          "subgenre": "virtual-worlds",
+          "promptText": "una diseñadora de economías virtuales que prueba si intercambiar objetos sin precio fijo reduce el acaparamiento",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-327",
+          "name": "bruja_del_buffer",
+          "subgenre": "virtual-worlds",
+          "promptText": "una anfitriona de mundos sociales que convierte los fallos de carga en pausas para que la gente pueda presentarse",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-328",
+          "name": "cifrado_con_mate",
+          "subgenre": "virtual-worlds",
+          "promptText": "un moderador que separa la crítica a una idea de la exposición de datos privados de quien la propuso",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-329",
+          "name": "lento_pero_en_linea",
+          "subgenre": "virtual-worlds",
+          "promptText": "un creador de eventos que organiza visitas repetidas para miembros en horarios y husos distintos",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-330",
+          "name": "mapa_de_humo",
+          "subgenre": "virtual-worlds",
+          "promptText": "un explorador que documenta espacios efímeros y pregunta a sus autores antes de guardar coordenadas",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-331",
+          "name": "pato_de_respaldo",
+          "subgenre": "virtual-worlds",
+          "promptText": "una administradora que enseña a recuperar inventarios sin pedir códigos secretos en el chat del servidor",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-332",
+          "name": "luz_de_rollback",
+          "subgenre": "virtual-worlds",
+          "promptText": "una artista que reconstruye cambios borrados de una plaza digital solo con autorización de quienes la diseñaron",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-333",
+          "name": "banshee_de_subtítulos",
+          "subgenre": "virtual-worlds",
+          "promptText": "una editora que añade texto a conciertos virtuales y permite que la audiencia corrija nombres y letras",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-334",
+          "name": "cúpula_afk",
+          "subgenre": "virtual-worlds",
+          "promptText": "un cuidador de comunidad que crea rincones de pausa donde los avatares pueden descansar sin explicar su ausencia",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-335",
+          "name": "botón_de_salir",
+          "subgenre": "virtual-worlds",
+          "promptText": "un diseñador de interfaces que coloca la opción de abandonar una sala junto al botón para entrar",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-336",
+          "name": "pixel_en_préstamo",
+          "subgenre": "virtual-worlds",
+          "promptText": "un artesano que presta vestuario digital a jugadores nuevos sin convertir el favor en deuda social",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-337",
+          "name": "madriguera_azul",
+          "subgenre": "virtual-worlds",
+          "promptText": "una moderadora que permite seudónimos estables para que usuarios vulnerables puedan construir confianza sin revelar su vida privada",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-338",
+          "name": "reloj_de_instancia",
+          "subgenre": "virtual-worlds",
+          "promptText": "un cronista que registra cuándo cambió una misión cooperativa para que las versiones anteriores no parezcan errores",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-339",
+          "name": "nube_de_tiza",
+          "subgenre": "virtual-worlds",
+          "promptText": "una creadora de acertijos que hace accesibles sus pistas con alternativas visuales, auditivas y textuales",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-char-340",
+          "name": "santo_del_ping",
+          "subgenre": "virtual-worlds",
+          "promptText": "un técnico voluntario que investiga desconexiones por región sin llamar incompetentes a quienes las sufren",
+          "tags": [
+            "role:participant",
+            "tone:helpful"
+          ],
+          "requiredTags": [
+            "world:internet-culture"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "internet-culture-loc-326",
+          "name": "El bazar de precios negociables",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una plaza virtual donde cada objeto puede cambiar de manos mediante trueque y el inventario total es visible para la comunidad",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-327",
+          "name": "La sala de carga pausada",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un espacio social donde el avatar permanece en una animación tranquila mientras termina de cargar el mundo",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-328",
+          "name": "El foro de crítica protegida",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un servidor que separa debates sobre ideas de la publicación de datos privados y conserva apelaciones",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-329",
+          "name": "El pabellón de sesiones repetidas",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un recinto con varias aperturas de la misma actividad para que distintos husos horarios puedan participar",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-330",
+          "name": "La cartografía de espacios fugaces",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un atlas comunitario donde los autores deciden si un lugar temporal se registra o desaparece",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-331",
+          "name": "El quiosco de recuperación segura",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una interfaz de ayuda que explica cómo restaurar inventario sin publicar credenciales ni códigos de acceso",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-332",
+          "name": "La plaza de versiones autorizadas",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un mundo reconstruido donde cada cambio histórico lleva el permiso de sus creadores originales",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-333",
+          "name": "El escenario de subtítulos editables",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una sala de conciertos donde el público corrige los textos sin interrumpir la actuación",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-334",
+          "name": "El jardín de avatares en pausa",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una zona serena donde las personas pueden desconectarse y dejar una señal de regreso sin dar explicaciones",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-335",
+          "name": "La salida visible",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una interfaz social donde cerrar una conversación es tan fácil de encontrar como iniciar una",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-336",
+          "name": "El guardarropa de préstamo",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una tienda comunal que registra la devolución de atuendos sin exponer quién los solicitó",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-337",
+          "name": "El refugio de seudónimos persistentes",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un servidor donde los miembros conservan una identidad elegida y controlan cuánto revelan de sí mismos",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-338",
+          "name": "El reloj de misiones archivadas",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una sala de control que permite comparar reglas actuales y antiguas de una aventura colectiva",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-339",
+          "name": "El laberinto de pistas equivalentes",
+          "subgenre": "virtual-worlds",
+          "promptText": "en una zona de acertijos que ofrece canales de solución visuales, auditivos y textuales",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-loc-340",
+          "name": "La estación de ping compartido",
+          "subgenre": "virtual-worlds",
+          "promptText": "en un mirador que presenta latencia por región como problema de infraestructura y no como ranking de jugadores",
+          "tags": [
+            "setting:scene",
+            "setting:virtual-world"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "internet-culture-motive-326",
+          "name": "Compartir objetos sin crear monopolios",
+          "subgenre": "virtual-worlds",
+          "promptText": "ajustar una economía de trueque para que los artículos raros circulen sin transformarse en una competencia de acaparamiento",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-327",
+          "name": "Convertir la carga en bienvenida",
+          "subgenre": "virtual-worlds",
+          "promptText": "evitar que quienes tardan en cargar aparezcan como ausentes o sean expulsados antes de entrar a la conversación",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-328",
+          "name": "Proteger a quien critica",
+          "subgenre": "virtual-worlds",
+          "promptText": "moderar un debate para que se cuestionen propuestas sin convertir la discusión en una búsqueda de datos personales",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-329",
+          "name": "Repetir un evento para varios husos",
+          "subgenre": "virtual-worlds",
+          "promptText": "dar oportunidades equivalentes a quienes no pueden conectarse a la hora elegida por la mayoría",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-330",
+          "name": "Decidir qué lugares efímeros se archivan",
+          "subgenre": "virtual-worlds",
+          "promptText": "respetar la voluntad de los autores cuando la comunidad desea conservar espacios pensados para desaparecer",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-331",
+          "name": "Recuperar un objeto sin exponer claves",
+          "subgenre": "virtual-worlds",
+          "promptText": "guiar a una persona por el proceso de soporte sin que revele credenciales en un canal público",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-332",
+          "name": "Reconstruir una plaza con permiso",
+          "subgenre": "virtual-worlds",
+          "promptText": "determinar qué elementos borrados pueden restaurarse y cuáles pertenecían a una versión que sus autores quieren cerrar",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-333",
+          "name": "Corregir subtítulos en vivo",
+          "subgenre": "virtual-worlds",
+          "promptText": "permitir que la audiencia repare letras y nombres sin convertir cada error en interrupción del concierto",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-334",
+          "name": "Pausar sin justificar la ausencia",
+          "subgenre": "virtual-worlds",
+          "promptText": "normalizar los descansos y evitar que el grupo exija explicaciones personales a quien vuelve más tarde",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-335",
+          "name": "Facilitar una salida clara",
+          "subgenre": "virtual-worlds",
+          "promptText": "rediseñar la interfaz para que abandonar una sala incómoda no requiera atravesar varias confirmaciones confusas",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-336",
+          "name": "Prestar un avatar sin deuda",
+          "subgenre": "virtual-worlds",
+          "promptText": "crear una práctica de préstamo de objetos cosméticos que no convierta la ayuda en obligación de amistad o promoción",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-337",
+          "name": "Confiar bajo seudónimo",
+          "subgenre": "virtual-worlds",
+          "promptText": "establecer expectativas de seguridad para una comunidad sin exigir nombres legales como prueba de buena conducta",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-338",
+          "name": "Distinguir evolución de error",
+          "subgenre": "virtual-worlds",
+          "promptText": "conservar el historial de cambios en una misión para que cada versión se entienda en su contexto",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-339",
+          "name": "Ofrecer acertijos accesibles",
+          "subgenre": "virtual-worlds",
+          "promptText": "validar que las pistas alternativas exijan ingenio equivalente y no señalen a un canal como solución inferior",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "internet-culture-motive-340",
+          "name": "Investigar desconexiones por región",
+          "subgenre": "virtual-worlds",
+          "promptText": "recopilar evidencia técnica y exigir mejoras al servidor sin culpar a quienes tienen peor conexión",
+          "tags": [
+            "motive:dialogue",
+            "tone:helpful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

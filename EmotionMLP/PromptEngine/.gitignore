@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+output/
+*.tmp
+__pycache__/
+*.py[cod]

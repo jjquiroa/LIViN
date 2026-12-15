@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-461",
+          "name": "Prudencia de la Cruz",
+          "subgenre": "print-culture",
+          "promptText": "una editora de hojas satíricas que conserva las versiones rechazadas para demostrar qué cambió por presión política",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-462",
+          "name": "Emanuel Voss",
+          "subgenre": "print-culture",
+          "promptText": "un librero que organiza suscripciones colectivas para que aldeas compartan tratados científicos caros",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-463",
+          "name": "Julieta de Armas",
+          "subgenre": "print-culture",
+          "promptText": "una traductora que consulta a los lectores sobre palabras que una versión impresa volvió ofensivas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-464",
+          "name": "Bruno Ashanti",
+          "subgenre": "print-culture",
+          "promptText": "un cajista que prueba matrices de letras nuevas en varios tamaños antes de reemplazar el alfabeto del taller",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-465",
+          "name": "Mireille Soto",
+          "subgenre": "print-culture",
+          "promptText": "una cronista que publica listas de precios de papel para mostrar por qué una gaceta subió de costo",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-466",
+          "name": "Amina Benavides",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una herbolaria que compara la cantidad de rocío que retienen distintas hojas antes de cosecharlas",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-467",
+          "name": "Lorenzo Adeyemi",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un ingeniero que prueba ruedas de molino de madera y hierro en corrientes de velocidad cambiante",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-468",
+          "name": "Isadora Kent",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una naturalista que observa cómo las hormigas trasladan semillas lejos de los jardines reales",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-469",
+          "name": "Tomás de Salcedo",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un médico que mide el tiempo de recuperación de pacientes después de caminar con distintas cargas",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-470",
+          "name": "Cécile Mwangi",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una meteoróloga que compara presión del aire con el comportamiento de aves antes de una tormenta",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-471",
+          "name": "Lady Beatriz Sarmiento",
+          "subgenre": "european-courts",
+          "promptText": "una dama de cámara que organiza audiencias con turnos iguales para peticionarios sin rango",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-472",
+          "name": "Olivier de Brune",
+          "subgenre": "european-courts",
+          "promptText": "un secretario que registra promesas hechas en bailes y pregunta quién tiene autoridad para exigirlas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-473",
+          "name": "Ama Nyarko",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una negociadora que exige que un tratado de puerto se traduzca y se revise con representantes de comunidades costeras",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-474",
+          "name": "Frieda de Rojas",
+          "subgenre": "high-society",
+          "promptText": "una anfitriona que invita a sirvientes y artistas a elegir el tema de una tertulia que usualmente los excluye",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-475",
+          "name": "Rashid de Vienne",
+          "subgenre": "high-society",
+          "promptText": "un músico de corte que propone pagar a copistas por cada interpretación que sus partituras hacen posible",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-461",
+          "name": "El archivo de sátiras rechazadas",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta donde borradores descartados conservan marcas de las presiones que los cambiaron",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-462",
+          "name": "La mesa de suscripciones aldeanas",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde varias localidades pagan en conjunto por tratados científicos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-463",
+          "name": "El margen de palabras disputadas",
+          "subgenre": "print-culture",
+          "promptText": "en una casa editorial donde traductores registran términos que lectores consideran ofensivos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-464",
+          "name": "El taller de matrices multiformato",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta donde tipos nuevos se prueban en varios tamaños antes de fundir una serie completa",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-465",
+          "name": "El puesto de precios de papel",
+          "subgenre": "print-culture",
+          "promptText": "en un mercado donde gacetas muestran cómo cambios en el costo del papel afectan su precio final",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-466",
+          "name": "El patio de rocío por hoja",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un jardín donde botánicos pesan agua retenida en distintas plantas antes de recolectarlas",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-467",
+          "name": "La rueda de molino variable",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un canal donde se comparan mecanismos de hierro y madera con corrientes de distintas velocidades",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-468",
+          "name": "El semillero de hormigas viajeras",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una finca donde naturalistas registran qué semillas transportan las hormigas y hasta dónde llegan",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-469",
+          "name": "La sala de recuperación por cargas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una clínica donde médicos comparan recuperación después de caminar con pesos diferentes",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-470",
+          "name": "El mirador de presión y aves",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una torre donde se comparan cambios barométricos con conductas observables antes de tormentas",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-471",
+          "name": "La sala de peticiones sin precedencia",
+          "subgenre": "european-courts",
+          "promptText": "en un palacio donde visitantes hablan por turno sin que el rango altere su tiempo de audiencia",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-472",
+          "name": "El archivo de promesas de baile",
+          "subgenre": "european-courts",
+          "promptText": "en una corte que registra acuerdos sociales y revisa qué compromisos pueden exigirse legalmente",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-473",
+          "name": "La mesa de traducción portuaria",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en un muelle donde tratados se revisan con representantes de comunidades costeras antes de sellarlos",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-474",
+          "name": "El salón de temas elegidos por todos",
+          "subgenre": "high-society",
+          "promptText": "en una residencia donde sirvientes y artistas pueden definir una tertulia en que antes solo atendían",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-475",
+          "name": "El atril de copistas remunerados",
+          "subgenre": "high-society",
+          "promptText": "en una sala musical donde cada ejecución lleva registro del trabajo de quienes copiaron la partitura",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-461",
+          "name": "Conservar los borradores que la presión cambió",
+          "subgenre": "print-culture",
+          "promptText": "mostrar cómo una sátira se transformó antes de imprimirla sin exponer a sus autores a represalias",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-462",
+          "name": "Compartir tratados costosos entre aldeas",
+          "subgenre": "print-culture",
+          "promptText": "organizar una suscripción colectiva que permita consultar ciencia sin exigir una biblioteca propia",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-463",
+          "name": "Revisar palabras ofensivas en traducción",
+          "subgenre": "print-culture",
+          "promptText": "consultar a lectores y explicar por qué un término impreso debe corregirse",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-464",
+          "name": "Probar tipos antes de fundirlos todos",
+          "subgenre": "print-culture",
+          "promptText": "comparar legibilidad y costo de matrices en tamaños distintos antes de reemplazar la imprenta",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-465",
+          "name": "Publicar el costo real del papel",
+          "subgenre": "print-culture",
+          "promptText": "explicar a suscriptores por qué una gaceta subió de precio y qué opciones tiene la imprenta",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-466",
+          "name": "Medir rocío antes de recolectar hojas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar agua retenida y efectos de cosecha para evitar que un remedio dependa de una observación casual",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-467",
+          "name": "Adaptar molinos a corrientes variables",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "decidir qué rueda funciona en distintos caudales antes de recomendar una obra a varias aldeas",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-468",
+          "name": "Entender cómo se dispersan semillas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "observar hormigas y jardines para proteger especies trasladadas sin que nadie lo planeara",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-469",
+          "name": "Comparar recuperación con cargas distintas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "revisar un consejo médico y explicar límites antes de aplicarlo a pacientes de distintas edades",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-470",
+          "name": "Contrastar presión y señales de tormenta",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "probar si el comportamiento de aves coincide con cambios barométricos antes de emitir una alerta",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-471",
+          "name": "Dar turno a peticionarios sin rango",
+          "subgenre": "european-courts",
+          "promptText": "organizar audiencias donde el origen social no determine cuánto tiempo tiene cada persona",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-472",
+          "name": "Decidir quién puede reclamar una promesa",
+          "subgenre": "european-courts",
+          "promptText": "separar compromisos sociales de obligaciones legales y registrar quién los presenció",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-473",
+          "name": "Revisar un tratado con comunidades costeras",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "traducir términos de puerto y asegurar que quienes dependen de la costa puedan responder",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-474",
+          "name": "Elegir la tertulia con quienes suelen servirla",
+          "subgenre": "high-society",
+          "promptText": "abrir el tema de conversación a artistas y trabajadores sin convertir su participación en espectáculo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-475",
+          "name": "Pagar a copistas por cada interpretación",
+          "subgenre": "high-society",
+          "promptText": "reconocer el trabajo que permite que una partitura circule más allá de la corte",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

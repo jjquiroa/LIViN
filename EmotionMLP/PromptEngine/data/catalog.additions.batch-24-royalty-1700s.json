@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-326",
+          "name": "Hugh Fenwick, cajista",
+          "subgenre": "print-culture",
+          "promptText": "un oficial de imprenta que identifica una letra intercambiada por un espía y decide si detener una tirada completa",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-327",
+          "name": "Teresa Moncada",
+          "subgenre": "print-culture",
+          "promptText": "una traductora que prepara una edición bilingüe de cartas comerciales y señala las frases cuyo sentido cambia según quién paga el viaje",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-328",
+          "name": "Pierre Lavoisier",
+          "subgenre": "print-culture",
+          "promptText": "un fabricante de papel que mide qué fibras soportan mejor la humedad sin aceptar que la academia oculte los nombres de sus obreros",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-329",
+          "name": "Sor Juana del Río",
+          "subgenre": "print-culture",
+          "promptText": "una copista que distribuye hojas de observaciones botánicas y negocia cómo proteger a quienes las recolectaron",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-330",
+          "name": "Madame Elise Vautrin",
+          "subgenre": "print-culture",
+          "promptText": "una editora de almanaques que publica correcciones en páginas añadidas para no destruir ejemplares ya vendidos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-331",
+          "name": "Rafael de Faria",
+          "subgenre": "print-culture",
+          "promptText": "un librero itinerante que transporta impresos prohibidos junto a catálogos legales y registra quién le confió cada paquete",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-332",
+          "name": "Nuru Bakari",
+          "subgenre": "print-culture",
+          "promptText": "una grabadora que representa corrientes oceánicas a partir de relatos de pilotos africanos y exige mantener su autoría en la placa",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-333",
+          "name": "Friedrich Albrecht",
+          "subgenre": "print-culture",
+          "promptText": "un relojero que compara péndulos en habitaciones frías y cálidas y teme que el patrono reclame un resultado prematuro",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-334",
+          "name": "Zahra bint Khalil",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una médica que anota reacciones a un tratamiento nuevo y explica a las familias qué observaciones aún no son conclusiones",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-335",
+          "name": "Mariano de Córdova",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un ingeniero hidráulico que contrasta los planos de una fuente cortesana con mediciones de quienes limpian sus canales",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-336",
+          "name": "Helen Markham",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una óptica que pule lentes para navegantes y documenta cómo una imperfección permite distinguir dos estrellas cercanas",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-337",
+          "name": "Iskandar Rahim",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un botánico que cultiva semillas llegadas por comercio y etiqueta también el clima y las manos que las hicieron germinar",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-338",
+          "name": "Antoine Girard",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un impresor que utiliza márgenes anchos para que los lectores discutan una obra sin escribir sobre el texto principal",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-339",
+          "name": "Isabel de la Cueva",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una corresponsal que recopila observaciones de comadronas y pide autorización antes de incluir nombres en su tratado",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-340",
+          "name": "Viktor Sokolov",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un geómetra que revisa las medidas de un puente propuesto y se resiste a redondear cifras para complacer a la corte",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-326",
+          "name": "El taller de tipos confundidos",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta donde una letra móvil alterada puede cambiar el sentido de una proclama antes de que salga la primera hoja",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-327",
+          "name": "La mesa de cartas bilingües",
+          "subgenre": "print-culture",
+          "promptText": "en una casa de comercio donde se cotejan traducciones y se anotan intereses de quien financió cada travesía",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-328",
+          "name": "La pila de papel resistente",
+          "subgenre": "print-culture",
+          "promptText": "en un molino donde fabricantes comparan fibras bajo humedad y registran la labor que suele quedar fuera del informe",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-329",
+          "name": "El gabinete de hojas botánicas",
+          "subgenre": "print-culture",
+          "promptText": "en un salón donde se distribuyen dibujos de plantas con notas sobre quién las encontró y bajo qué condiciones",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-330",
+          "name": "El almanaque de páginas añadidas",
+          "subgenre": "print-culture",
+          "promptText": "en una librería que conserva las ediciones vendidas y agrega correcciones sin destruirlas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-331",
+          "name": "La posada de catálogos dobles",
+          "subgenre": "print-culture",
+          "promptText": "en una ruta de libreros donde títulos autorizados y prohibidos viajan en paquetes separados con remitentes conocidos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-332",
+          "name": "La sala de grabados de corrientes",
+          "subgenre": "print-culture",
+          "promptText": "en un taller portuario donde pilotos describen rutas mientras una artista prepara la placa de navegación",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-333",
+          "name": "La galería de péndulos expuestos",
+          "subgenre": "print-culture",
+          "promptText": "en una academia donde los relojes se prueban en cuartos de distintas temperaturas y los visitantes revisan los resultados",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-334",
+          "name": "El pabellón de observación médica",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un jardín protegido donde médicos conversan con familias sobre efectos y límites de un tratamiento reciente",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-335",
+          "name": "La fuente de medidas ocultas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un patio cortesano con canales subterráneos cuya limpieza revela errores en los planos oficiales",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-336",
+          "name": "El taller de lentes imperfectas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una óptica donde defectos minúsculos permiten separar astros que las lentes perfectas no distinguen",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-337",
+          "name": "El invernadero de semillas viajeras",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una residencia donde plantas de varios puertos se cultivan con etiquetas que registran clima y procedencia",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-338",
+          "name": "La imprenta de márgenes anchos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un taller que deja espacio deliberado para que lectores anoten objeciones y correcciones",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-339",
+          "name": "El cuaderno de saberes autorizados",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un despacho donde comadronas deciden qué prácticas pueden registrarse y qué nombres deben permanecer privados",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-340",
+          "name": "La mesa de escalas del puente",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una obra donde geómetras y albañiles comparan planos con medidas reales antes de aprobar los cimientos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-326",
+          "name": "Detener la tirada por una letra",
+          "subgenre": "print-culture",
+          "promptText": "averiguar si una errata cambia una proclama de forma peligrosa y decidir cómo informar a quienes esperan el impreso",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-327",
+          "name": "Aclarar quién paga la traducción",
+          "subgenre": "print-culture",
+          "promptText": "hacer visibles los intereses comerciales que influyen en una carta bilingüe sin descalificar automáticamente a sus traductores",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-328",
+          "name": "Reconocer a quienes fabrican el papel",
+          "subgenre": "print-culture",
+          "promptText": "incluir a los trabajadores en un hallazgo sobre fibras y humedad sin que el patrono se apropie de sus mediciones",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-329",
+          "name": "Proteger a recolectores botánicos",
+          "subgenre": "print-culture",
+          "promptText": "publicar observaciones útiles sin revelar rutas o identidades que pongan en riesgo a quienes encuentran las plantas",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-330",
+          "name": "Corregir almanaques sin perder ejemplares",
+          "subgenre": "print-culture",
+          "promptText": "añadir datos revisados a una edición ya distribuida y explicar por qué cambió el cálculo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-331",
+          "name": "Mantener trazabilidad de impresos clandestinos",
+          "subgenre": "print-culture",
+          "promptText": "decidir qué registros ayudan a preservar una red de lectura y cuáles podrían incriminar a sus participantes",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-332",
+          "name": "Atribuir mapas a pilotos y grabadores",
+          "subgenre": "print-culture",
+          "promptText": "conservar los conocimientos de navegación en la placa y en el catálogo, incluso si el patrocinador exige una sola firma",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-333",
+          "name": "No declarar prematuro un resultado",
+          "subgenre": "print-culture",
+          "promptText": "esperar mediciones en condiciones distintas antes de presentar una comparación de relojes como ley universal",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-334",
+          "name": "Explicar incertidumbre médica",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "permitir que las familias distingan una observación prometedora de una garantía y decidan con información suficiente",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-335",
+          "name": "Comparar el plano con el trabajo invisible",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "mostrar cómo las labores de limpieza alteran el cálculo de una fuente y corregir el diseño antes de construir otra",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-336",
+          "name": "Publicar una imperfección óptica",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "determinar si un defecto de lente es una falla que debe ocultarse o una propiedad que mejora la observación",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-337",
+          "name": "Registrar semillas con contexto",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "acompañar cada cultivo con datos de procedencia y condiciones para no presentar como universal un éxito local",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-338",
+          "name": "Dejar espacio a la respuesta",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "mantener márgenes para debate en un libro de circulación cortesana que suele leerse como autoridad incuestionable",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-339",
+          "name": "Consentimiento para publicar saberes",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "preguntar a las comadronas qué prácticas pueden compartirse y cómo proteger a quienes las enseñaron",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-340",
+          "name": "Resistir medidas complacientes",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "corregir el cálculo de un puente aunque las cifras exactas retrasen la aprobación y contradigan el deseo del patrono",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

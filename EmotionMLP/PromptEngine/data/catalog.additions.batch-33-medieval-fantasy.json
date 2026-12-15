@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [
+        {
+          "id": "medieval-fantasy-char-461",
+          "name": "Elia Corazón de Álamo",
+          "subgenre": "high-fantasy",
+          "promptText": "una guardiana de castores gigantes que busca una forma de reubicar sus diques sin dejar un valle sin agua",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-462",
+          "name": "Teobaldo de los Astros",
+          "subgenre": "high-fantasy",
+          "promptText": "un astrónomo que descubre que una constelación cambia de forma según quién narra su origen",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-463",
+          "name": "Fátima Brisamar",
+          "subgenre": "high-fantasy",
+          "promptText": "una comerciante de sal que organiza una ruta para aldeas aisladas por mareas mágicas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-464",
+          "name": "Teresio Humoquieto",
+          "subgenre": "dark-fantasy",
+          "promptText": "un campanero que oye una segunda voz dentro de cada campanada y teme que alguien esté atrapado en la torre",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-465",
+          "name": "Aixa Salmuera",
+          "subgenre": "dark-fantasy",
+          "promptText": "una médica que encuentra que las heridas de una batalla aparecen en los animales del bosque",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-466",
+          "name": "Soren Velo de Luto",
+          "subgenre": "dark-fantasy",
+          "promptText": "un coleccionista de máscaras que recibe una que cambia de rostro cada vez que alguien la mira",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-467",
+          "name": "Rebeca de la Sartén",
+          "subgenre": "taverns-guilds",
+          "promptText": "una cocinera de posada que transforma sobras de varias mesas en una comida común sin revelar quién no pudo pagar",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-468",
+          "name": "Nicolás Cuerda",
+          "subgenre": "taverns-guilds",
+          "promptText": "un reparador de carros que coordina trabajos entre gremios sin permitir que un solo maestro acapare encargos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-469",
+          "name": "Fina de la Miga",
+          "subgenre": "taverns-guilds",
+          "promptText": "una panadera que ofrece un horno compartido a viajeros que traen ingredientes de sus pueblos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-470",
+          "name": "Raimundo de Azahar",
+          "subgenre": "feudal-politics",
+          "promptText": "un administrador que plantea que viudas hereden cargos rurales junto con las tierras de sus familias",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-471",
+          "name": "Hawa de Monteclaro",
+          "subgenre": "feudal-politics",
+          "promptText": "una emisaria que lleva peticiones de varias aldeas sobre un camino militar que cruza sus campos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-472",
+          "name": "Peregrina del Vado",
+          "subgenre": "feudal-politics",
+          "promptText": "una jueza que cuestiona una tasa de puente impuesta solo a comerciantes que cruzan en días de mercado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-473",
+          "name": "Lázaro Rompevientos",
+          "subgenre": "arcane-academies",
+          "promptText": "un estudiante que prueba si hechizos de protección resisten cuando se ejecutan con materiales sustitutos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-474",
+          "name": "Sofía de la Brújula",
+          "subgenre": "arcane-academies",
+          "promptText": "una profesora que enseña a verificar mapas arcanos con referencias no mágicas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-475",
+          "name": "Mauro de la Voz Partida",
+          "subgenre": "arcane-academies",
+          "promptText": "un aprendiz que estudia encantamientos cantados y busca una notación para ensayarlos en silencio",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "medieval-fantasy-loc-461",
+          "name": "La cuenca de diques gigantes",
+          "subgenre": "high-fantasy",
+          "promptText": "en un valle donde castores enormes construyen presas que protegen un pueblo y anegan otro",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-462",
+          "name": "El observatorio de constelaciones narradas",
+          "subgenre": "high-fantasy",
+          "promptText": "en una torre donde estrellas cambian de posición según la historia que cuenta cada visitante",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-463",
+          "name": "La ruta de sal entre mareas",
+          "subgenre": "high-fantasy",
+          "promptText": "en un camino comercial que emerge solo durante una marea encantada y conecta aldeas aisladas",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-464",
+          "name": "El campanario de voces dobles",
+          "subgenre": "dark-fantasy",
+          "promptText": "en una torre donde cada campanada lleva una voz distinta que nadie puede localizar",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-465",
+          "name": "El bosque de heridas reflejadas",
+          "subgenre": "dark-fantasy",
+          "promptText": "en un lugar donde animales presentan lesiones sufridas por soldados que nunca pisaron el bosque",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-466",
+          "name": "La sala de máscaras cambiantes",
+          "subgenre": "dark-fantasy",
+          "promptText": "en un museo donde una máscara adopta el rostro de quien la mira y altera el recuerdo de los visitantes",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-467",
+          "name": "La cocina de mesas anónimas",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una posada donde sobras se reúnen en una olla común y nadie necesita revelar qué plato pagó",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-468",
+          "name": "El patio de carros compartidos",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una parada de gremios donde reparadores se reparten encargos sin depender de un solo maestro",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-469",
+          "name": "El horno de ingredientes viajeros",
+          "subgenre": "taverns-guilds",
+          "promptText": "en una panadería donde cada visitante puede aportar productos locales a una masa común",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-470",
+          "name": "La casa de cargos heredados",
+          "subgenre": "feudal-politics",
+          "promptText": "en una finca donde mujeres rurales reclaman heredar responsabilidades públicas junto con sus tierras",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-471",
+          "name": "El camino militar por campos comunales",
+          "subgenre": "feudal-politics",
+          "promptText": "en una comarca donde varias aldeas solicitan mover una ruta que divide sus cultivos",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-472",
+          "name": "El puente de tasa selectiva",
+          "subgenre": "feudal-politics",
+          "promptText": "en un vado donde comerciantes pagan tarifas distintas según crucen en día de mercado",
+          "tags": [
+            "setting:scene",
+            "bridge:temporal",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-473",
+          "name": "El laboratorio de protecciones sustitutas",
+          "subgenre": "arcane-academies",
+          "promptText": "en una academia donde escudos mágicos se prueban con materiales alternativos antes de una expedición",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-474",
+          "name": "El aula de mapas verificables",
+          "subgenre": "arcane-academies",
+          "promptText": "en una escuela donde referencias ordinarias sirven para comprobar cartas arcanas",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-475",
+          "name": "La sala de encantamientos silenciosos",
+          "subgenre": "arcane-academies",
+          "promptText": "en un conservatorio donde hechizos cantados pueden ensayarse con notación y gesto, sin producir sonido",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "medieval-fantasy-motive-461",
+          "name": "Reubicar diques sin secar un valle",
+          "subgenre": "high-fantasy",
+          "promptText": "negociar con castores y aldeas un cauce que mantenga agua para todos durante la estación seca",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-462",
+          "name": "Comparar relatos del cielo",
+          "subgenre": "high-fantasy",
+          "promptText": "averiguar qué cambia en la constelación y por qué las comunidades describen una forma distinta",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-463",
+          "name": "Transportar sal por una ruta intermitente",
+          "subgenre": "high-fantasy",
+          "promptText": "organizar caravanas para que aldeas remotas obtengan suministros sin competir por la breve marea",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-464",
+          "name": "Encontrar quién habla en la campana",
+          "subgenre": "dark-fantasy",
+          "promptText": "investigar la segunda voz sin destruir una torre que podría contener a alguien vivo",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-465",
+          "name": "Descubrir por qué el bosque sangra heridas",
+          "subgenre": "dark-fantasy",
+          "promptText": "separar una maldición de una conexión mágica antes de ocultar lesiones de soldados",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-466",
+          "name": "Devolver una máscara sin apropiarse de un rostro",
+          "subgenre": "dark-fantasy",
+          "promptText": "proteger a visitantes de recuerdos alterados y determinar quién tiene derecho a conservar el objeto",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-467",
+          "name": "Servir una olla común sin exponer pobreza",
+          "subgenre": "taverns-guilds",
+          "promptText": "reunir alimentos sobrantes y evitar que una cena compartida clasifique a huéspedes por lo que pagaron",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-468",
+          "name": "Repartir encargos entre reparadores",
+          "subgenre": "taverns-guilds",
+          "promptText": "garantizar que aprendices y talleres pequeños reciban trabajo en una ruta dominada por un gremio",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-469",
+          "name": "Compartir el horno y la receta",
+          "subgenre": "taverns-guilds",
+          "promptText": "acordar qué ingredientes pertenecen a cada viajero y cómo reconocer aportes en un pan común",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-470",
+          "name": "Permitir heredar cargos junto con tierras",
+          "subgenre": "feudal-politics",
+          "promptText": "revisar una costumbre rural que excluye a las viudas de la administración de sus propias comunidades",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-471",
+          "name": "Redirigir un camino militar",
+          "subgenre": "feudal-politics",
+          "promptText": "negociar seguridad y consentimiento cuando la ruta atraviesa campos cultivados por varias aldeas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-472",
+          "name": "Eliminar una tasa de mercado desigual",
+          "subgenre": "feudal-politics",
+          "promptText": "mostrar cómo el cobro del puente perjudica a pequeños comerciantes en los días de mayor actividad",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-473",
+          "name": "Probar escudos con materiales comunes",
+          "subgenre": "arcane-academies",
+          "promptText": "asegurar que una protección funcione fuera del laboratorio sin depender de ingredientes de lujo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-474",
+          "name": "Verificar mapas arcanos con referencias estables",
+          "subgenre": "arcane-academies",
+          "promptText": "enseñar a detectar errores de una carta usando hitos que no cambian por magia",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-475",
+          "name": "Ensayar un hechizo sin voz",
+          "subgenre": "arcane-academies",
+          "promptText": "crear notación y gestos equivalentes para estudiantes que no pueden cantar el encantamiento",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

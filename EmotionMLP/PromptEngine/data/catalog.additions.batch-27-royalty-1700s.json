@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-371",
+          "name": "Félix Duroc",
+          "subgenre": "print-culture",
+          "promptText": "un librero que mantiene dos catálogos para que los lectores distingan reediciones corregidas de simples copias",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-372",
+          "name": "Nélida Pacheco",
+          "subgenre": "print-culture",
+          "promptText": "una impresora que compara el costo de producir hojas pequeñas con el precio que pagan lectores en aldeas remotas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-373",
+          "name": "Said de la Cruz",
+          "subgenre": "print-culture",
+          "promptText": "un corrector que pide preservar palabras de una lengua local en un catecismo traducido",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-374",
+          "name": "Emilie Vos",
+          "subgenre": "print-culture",
+          "promptText": "una lectora de gacetas que envía correcciones por correo y solicita que se impriman junto a la próxima noticia",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-375",
+          "name": "Armand Lefèvre",
+          "subgenre": "print-culture",
+          "promptText": "un fabricante de tinta que investiga por qué ciertas tintas borran nombres de mujeres de los registros públicos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-376",
+          "name": "Marta Solares",
+          "subgenre": "print-culture",
+          "promptText": "una encuadernadora que organiza clubes de lectura para quienes comparten un solo ejemplar entre varias familias",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-377",
+          "name": "Lorenzo Bassi",
+          "subgenre": "print-culture",
+          "promptText": "un grabador que incluye escala y orientación en estampas de mapas para evitar que se interpreten al revés",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-378",
+          "name": "Hannah Ofori",
+          "subgenre": "print-culture",
+          "promptText": "una editora que negocia una tirada de bajo costo sin reducir el pago de quienes compusieron las páginas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-379",
+          "name": "Samuel Pereira",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un hidrógrafo que compara la profundidad de un puerto antes y después de dragarlo, con registros de pescadores",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-380",
+          "name": "Linh de la Cruz",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una médica que estudia el efecto de una dieta en la fiebre y distingue observación de recomendación",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-381",
+          "name": "Artem Volkov",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un constructor de instrumentos que registra el margen de error de cada brújula antes de venderla a los marinos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-382",
+          "name": "Isabel Nascimento",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una cultivadora que investiga cómo la sombra de árboles viejos afecta las plantas medicinales bajo ellos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-383",
+          "name": "Claude Mbeki",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un astrónomo que calibra relojes de observación con campanas de pueblos que no usan la hora cortesana",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-384",
+          "name": "Rufina Alonso",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una matemática que hace públicos los pasos de una tabla de impuestos para que otros puedan encontrar sus errores",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-385",
+          "name": "George Mensah",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un cirujano que busca reducir el dolor de una operación sin prometer que el método funciona en todos los cuerpos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-371",
+          "name": "El catálogo de reediciones señaladas",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde cada edición indica qué páginas cambiaron y cuáles son copias sin corregir",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-372",
+          "name": "La imprenta de hojas para aldeas",
+          "subgenre": "print-culture",
+          "promptText": "en un taller que compara costos, distancia y pago justo antes de distribuir noticias fuera de la capital",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-373",
+          "name": "La mesa de palabras conservadas",
+          "subgenre": "print-culture",
+          "promptText": "en una sala de traducción donde expresiones locales permanecen junto a su explicación en la lengua oficial",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-374",
+          "name": "El correo de fe de erratas",
+          "subgenre": "print-culture",
+          "promptText": "en una oficina que recibe correcciones de lectores y decide cómo imprimirlas con la siguiente edición",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-375",
+          "name": "El secadero de tintas desiguales",
+          "subgenre": "print-culture",
+          "promptText": "en un taller donde tintas se prueban sobre documentos para investigar por qué algunos nombres se desvanecen",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-376",
+          "name": "El círculo de libros compartidos",
+          "subgenre": "print-culture",
+          "promptText": "en una casa donde familias rotan un mismo ejemplar y añaden notas sin modificar el texto original",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-377",
+          "name": "La estampa con orientación completa",
+          "subgenre": "print-culture",
+          "promptText": "en un gabinete de grabado que añade escala y norte a mapas ilustrados antes de enviarlos a otros puertos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-378",
+          "name": "La prensa de precio y pago justo",
+          "subgenre": "print-culture",
+          "promptText": "en un obrador donde se calcula una tirada barata sin reducir el salario de cajistas y encuadernadores",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-379",
+          "name": "El puerto de sondas comparadas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un embarcadero donde hidrógrafos y pescadores revisan profundidades antes y después del dragado",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-380",
+          "name": "La sala de observaciones febriles",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una clínica donde se distinguen resultados de dieta de recomendaciones médicas todavía no probadas",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-381",
+          "name": "La cámara de rumbos contrastados",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en la cubierta de una fragata donde pilotos comparan el rumbo de una brújula con faros costeros antes de zarpar y registran cuánto difieren",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-382",
+          "name": "El jardín de sombra medicinal",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un invernadero que compara plantas según la luz filtrada por árboles de distintas edades",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-383",
+          "name": "La torre de campanas horarias",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un observatorio donde varios relojes se sincronizan con campanas de pueblos que miden el tiempo distinto",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-384",
+          "name": "La pizarra de impuestos reproducibles",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una oficina pública que expone cada paso de una tabla fiscal para que cualquiera pueda revisarla",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-385",
+          "name": "El teatro de prácticas quirúrgicas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una sala donde médicos comparan métodos de alivio con testimonios de pacientes y límites explícitos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-371",
+          "name": "Distinguir corrección de reedición aparente",
+          "subgenre": "print-culture",
+          "promptText": "permitir que lectores sepan qué cambió y no paguen el precio de una nueva edición idéntica",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-372",
+          "name": "Bajar el precio sin trasladar el costo al taller",
+          "subgenre": "print-culture",
+          "promptText": "encontrar materiales y rutas que acerquen noticias a aldeas sin reducir pagos de trabajadores",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-373",
+          "name": "Preservar palabras locales en traducción",
+          "subgenre": "print-culture",
+          "promptText": "decidir cómo explicar un término sin borrarlo ni fingir que existe una equivalencia perfecta",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-374",
+          "name": "Imprimir correcciones enviadas por lectores",
+          "subgenre": "print-culture",
+          "promptText": "dar seguimiento a errores detectados por el público y evitar que las rectificaciones queden invisibles",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-375",
+          "name": "Investigar tinta que borra nombres",
+          "subgenre": "print-culture",
+          "promptText": "proteger registros de personas cuyo trabajo desaparece cuando los documentos se decoloran",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-376",
+          "name": "Compartir un solo libro entre familias",
+          "subgenre": "print-culture",
+          "promptText": "organizar turnos y anotaciones para que lectores distintos accedan sin perder la integridad del ejemplar",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-377",
+          "name": "Orientar mapas antes de su circulación",
+          "subgenre": "print-culture",
+          "promptText": "añadir escala y dirección a estampas que podrían guiar mal a navegantes y viajeros",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-378",
+          "name": "Pagar justamente una tirada económica",
+          "subgenre": "print-culture",
+          "promptText": "negociar una edición asequible sin que el ahorro dependa de trabajo mal remunerado",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-379",
+          "name": "Comparar el puerto con quienes lo pescan",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "usar mediciones instrumentales y memoria local para determinar qué cambió con el dragado",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-380",
+          "name": "No convertir una observación en receta",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "explicar límites de una dieta estudiada antes de recomendarla a pacientes con situaciones distintas",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-381",
+          "name": "Vender brújulas con su margen de error",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "hacer que navegantes comprendan la precisión real del instrumento y decidan si les sirve",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-382",
+          "name": "Relacionar sombra y remedios",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "probar si árboles antiguos cambian las propiedades de plantas medicinales sin atribuir causalidad antes de medir",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-383",
+          "name": "Acordar una hora entre pueblos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "sincronizar observaciones astronómicas con campanas locales sin imponer el reloj de la corte como único válido",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-384",
+          "name": "Abrir los cálculos de una tabla fiscal",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "publicar pasos y supuestos para que contribuyentes puedan encontrar errores o sesgos en los impuestos",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-385",
+          "name": "Evaluar alivio sin prometer universalidad",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar prácticas médicas y testimonios de pacientes explicando qué cuerpos o condiciones no se han estudiado",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

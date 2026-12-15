@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-401",
+          "name": "Lucía Abadía",
+          "subgenre": "corporate",
+          "promptText": "una auditora de salarios que descubre que una empresa clasifica pausas de lactancia como faltas de productividad",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-402",
+          "name": "Kevin Prats",
+          "subgenre": "corporate",
+          "promptText": "un encargado de atención que propone publicar los tiempos de espera reales junto a las promesas de servicio",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-403",
+          "name": "Miriam Solís",
+          "subgenre": "corporate",
+          "promptText": "una diseñadora de productos que pide retirar una etiqueta “ecológica” respaldada solo por un proveedor",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-404",
+          "name": "Jorge Alvar",
+          "subgenre": "everyday-life",
+          "promptText": "un cuidador de huertos que comparte herramientas y busca cómo mantenerlas accesibles a usuarios nuevos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-405",
+          "name": "Xóchitl Mena",
+          "subgenre": "everyday-life",
+          "promptText": "una estudiante que organiza un banco de ropa formal para entrevistas sin exigir devolución ni explicar quién la necesita",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-406",
+          "name": "Sam Ochoa",
+          "subgenre": "everyday-life",
+          "promptText": "un vecino que convierte una sala de espera larga en un intercambio de clases breves entre usuarios",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-407",
+          "name": "Adriana Ferrer",
+          "subgenre": "urban-drama",
+          "promptText": "una inquilina que graba el ruido de una obra y compara horarios legales con los del contratista",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-408",
+          "name": "Nicolás Requena",
+          "subgenre": "urban-drama",
+          "promptText": "un comerciante que propone una ruta temporal de carga para que las obras no bloqueen el acceso a una residencia",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-409",
+          "name": "Fatou Leiva",
+          "subgenre": "urban-drama",
+          "promptText": "una vecina que coordina un mural para recordar un cine cerrado sin presentar el pasado como perfecto",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-410",
+          "name": "Teresa Naranjo",
+          "subgenre": "academic-science",
+          "promptText": "una estudiante que encuentra que el formulario de investigación excluye a personas que no leen en pantalla",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-411",
+          "name": "Carlos Enríquez",
+          "subgenre": "academic-science",
+          "promptText": "un técnico de campo que pide revisar los datos crudos después de detectar un sensor fuera de calibración",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-412",
+          "name": "Mei Salazar",
+          "subgenre": "academic-science",
+          "promptText": "una profesora que enseña a sus alumnos a documentar hipótesis que fueron descartadas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-413",
+          "name": "Ingrid Barrios",
+          "subgenre": "civic-media",
+          "promptText": "una archivista que coteja la fecha de videos de una protesta antes de que se usen como evidencia",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-414",
+          "name": "Luis Balam",
+          "subgenre": "civic-media",
+          "promptText": "un conductor de podcast que invita a funcionarios a contestar preguntas enviadas por oyentes sin editar sus silencios",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-415",
+          "name": "Cecilia Durán",
+          "subgenre": "civic-media",
+          "promptText": "una editora de noticias que pone los cambios de titular en un registro visible para los lectores",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-401",
+          "name": "La nómina de pausas invisibles",
+          "subgenre": "corporate",
+          "promptText": "en una oficina donde pausas de cuidado aparecen como faltas de productividad y alteran evaluaciones salariales",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-402",
+          "name": "El tablero de esperas prometidas",
+          "subgenre": "corporate",
+          "promptText": "en un centro de atención donde cifras de espera real se comparan con las publicadas en anuncios de servicio",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-403",
+          "name": "El laboratorio de etiquetas ecológicas",
+          "subgenre": "corporate",
+          "promptText": "en una tienda donde se verifican afirmaciones ambientales con pruebas de toda la cadena de suministro",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-404",
+          "name": "El cobertizo de herramientas abiertas",
+          "subgenre": "everyday-life",
+          "promptText": "en un huerto compartido que presta equipo y ofrece a nuevos usuarios una orientación breve",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-405",
+          "name": "El perchero de entrevistas solidarias",
+          "subgenre": "everyday-life",
+          "promptText": "en una biblioteca donde ropa formal se dona y se presta sin exigir información sobre el empleo buscado",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-406",
+          "name": "La sala de espera de clases relámpago",
+          "subgenre": "everyday-life",
+          "promptText": "en una clínica donde pacientes comparten habilidades mientras esperan, sin que la actividad sea obligatoria",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-407",
+          "name": "La ventana de horarios de obra",
+          "subgenre": "urban-drama",
+          "promptText": "en un edificio donde residentes comparan grabaciones de ruido con el calendario autorizado de construcción",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-408",
+          "name": "El acceso alternativo de la residencia",
+          "subgenre": "urban-drama",
+          "promptText": "en una calle comercial donde obras bloquean la entrada habitual y vecinos negocian una ruta temporal de carga",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-409",
+          "name": "La pared del cine desaparecido",
+          "subgenre": "urban-drama",
+          "promptText": "en una plaza donde antiguos espectadores preparan un mural sobre un cine que cerró y recuerdos contradictorios",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-410",
+          "name": "El formulario de lectura diversa",
+          "subgenre": "academic-science",
+          "promptText": "en un laboratorio que prueba si su encuesta funciona para participantes que usan papel, audio o pantalla",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-411",
+          "name": "El banco de sensores sin calibrar",
+          "subgenre": "academic-science",
+          "promptText": "en una estación de campo donde datos crudos se conservan hasta revisar cada instrumento",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-412",
+          "name": "El archivo de hipótesis descartadas",
+          "subgenre": "academic-science",
+          "promptText": "en un aula que guarda preguntas que no produjeron el resultado esperado y explica por qué se dejaron",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-413",
+          "name": "La bóveda de videos fechados",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción donde metadatos y contexto de grabaciones públicas se verifican antes de citarlas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-414",
+          "name": "El estudio de preguntas sin montaje",
+          "subgenre": "civic-media",
+          "promptText": "en un podcast donde funcionarios escuchan consultas completas y las respuestas se publican sin cortes engañosos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-415",
+          "name": "El historial público de titulares",
+          "subgenre": "civic-media",
+          "promptText": "en una página de noticias donde lectores pueden ver cómo y cuándo cambió cada encabezado",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-401",
+          "name": "Contar el cuidado en la evaluación laboral",
+          "subgenre": "corporate",
+          "promptText": "corregir un sistema que interpreta pausas de lactancia como baja productividad y revisar a quién afectó",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-402",
+          "name": "Publicar esperas reales junto a la promesa",
+          "subgenre": "corporate",
+          "promptText": "permitir que usuarios decidan si un servicio es confiable antes de entregar datos o pagar",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-403",
+          "name": "Retirar una etiqueta ecológica sin pruebas",
+          "subgenre": "corporate",
+          "promptText": "pedir evidencia de toda la cadena y evitar que una afirmación vaga sustituya información útil",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-404",
+          "name": "Prestar herramientas sin crear barreras",
+          "subgenre": "everyday-life",
+          "promptText": "definir mantenimiento y orientación para que el huerto comunal sea accesible a personas nuevas",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-405",
+          "name": "Compartir ropa sin exigir explicaciones",
+          "subgenre": "everyday-life",
+          "promptText": "mantener un banco de prendas para entrevistas que preserve la dignidad de quienes lo utilizan",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-406",
+          "name": "Hacer voluntario el intercambio de habilidades",
+          "subgenre": "everyday-life",
+          "promptText": "ofrecer compañía en una espera larga sin convertir pacientes en participantes forzosos",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-407",
+          "name": "Comparar ruido real con el horario permitido",
+          "subgenre": "urban-drama",
+          "promptText": "documentar una obra y acordar una solución cuando el contratista incumple los límites de descanso",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-408",
+          "name": "Mantener acceso a una residencia durante la obra",
+          "subgenre": "urban-drama",
+          "promptText": "coordinar entregas sin bloquear la entrada de quienes viven en la calle afectada",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-409",
+          "name": "Pintar un cine recordado sin idealizarlo",
+          "subgenre": "urban-drama",
+          "promptText": "recoger memorias diferentes y decidir qué historias se representan en un mural común",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-410",
+          "name": "Hacer una encuesta legible en varios formatos",
+          "subgenre": "academic-science",
+          "promptText": "rediseñar preguntas para que la interfaz no excluya a quienes no usan pantallas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-411",
+          "name": "Revisar sensores antes de publicar",
+          "subgenre": "academic-science",
+          "promptText": "decidir qué datos aún sirven y repetir mediciones afectadas por un aparato mal calibrado",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-412",
+          "name": "Conservar hipótesis que no funcionaron",
+          "subgenre": "academic-science",
+          "promptText": "dar contexto a preguntas descartadas para que otros investigadores no repitan el mismo camino sin explicación",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-413",
+          "name": "Fechar un video antes de citarlo",
+          "subgenre": "civic-media",
+          "promptText": "comprobar cuándo y dónde ocurrió una grabación antes de usarla en una historia pública",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-414",
+          "name": "Dejar preguntas y silencios completos",
+          "subgenre": "civic-media",
+          "promptText": "evitar que la edición de una entrevista oculte evasiones de funcionarios y sus respuestas íntegras",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-415",
+          "name": "Registrar cambios de titular",
+          "subgenre": "civic-media",
+          "promptText": "explicar a lectores por qué una noticia cambió de enfoque y qué hechos motivaron la corrección",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

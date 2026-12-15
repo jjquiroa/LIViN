@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/procedural-prompt-engine/catalog.schema.json",
+  "title": "Procedural Prompt Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "worlds", "dynamics"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "worlds": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/world" }
+    },
+    "dynamics": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/dynamic" }
+    }
+  },
+  "$defs": {
+    "constraintFields": {
+      "type": "object",
+      "required": ["id", "name", "subgenre", "promptText", "tags", "requiredTags", "excludedTags"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "subgenre": { "type": "string", "minLength": 1 },
+        "promptText": { "type": "string", "minLength": 1 },
+        "tags": { "$ref": "#/$defs/tagArray" },
+        "requiredTags": { "$ref": "#/$defs/tagArray" },
+        "excludedTags": { "$ref": "#/$defs/tagArray" }
+      }
+    },
+    "tagArray": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9:_-]*$" }
+    },
+    "character": {
+      "allOf": [{ "$ref": "#/$defs/constraintFields" }],
+      "unevaluatedProperties": false
+    },
+    "location": {
+      "allOf": [{ "$ref": "#/$defs/constraintFields" }],
+      "unevaluatedProperties": false
+    },
+    "motive": {
+      "allOf": [{ "$ref": "#/$defs/constraintFields" }],
+      "unevaluatedProperties": false
+    },
+    "dynamic": {
+      "allOf": [{ "$ref": "#/$defs/constraintFields" }],
+      "type": "object",
+      "required": ["supportsSingleWorld", "supportsCrossover"],
+      "properties": {
+        "supportsSingleWorld": { "type": "boolean" },
+        "supportsCrossover": { "type": "boolean" },
+        "crossoverPromptText": { "type": ["string", "null"] }
+      },
+      "unevaluatedProperties": false
+    },
+    "world": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "languageGuide", "subgenres", "tags", "characters", "locations", "motives"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "languageGuide": { "type": "string", "minLength": 1 },
+        "subgenres": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+        "tags": { "$ref": "#/$defs/tagArray" },
+        "characters": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/character" } },
+        "locations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/location" } },
+        "motives": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/motive" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-431",
+          "name": "Rosa Maria Ferreira",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una farmacéutica que investiga si recipientes de vidrio alteran el color de tinturas medicinales con el paso de los días",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-432",
+          "name": "Lucien Asante",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un ingeniero que mide vibraciones de puentes de madera antes de permitir el paso de carruajes pesados",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-433",
+          "name": "Nadezhda de la Cruz",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una astrónoma que compara observaciones lunares hechas desde tejados de distintas alturas",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-434",
+          "name": "Musa de Valois",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un naturalista que estudia cómo las polillas nocturnas polinizan jardines cerrados al público",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-435",
+          "name": "Clara Hinojosa",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una maestra de cuentas que prueba si comerciantes comprenden una nueva tabla de conversión de monedas",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-436",
+          "name": "Étienne Okafor",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un cirujano que examina cómo cambia la cicatrización según humedad y tipo de vendaje",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-437",
+          "name": "Fatima de la Torre",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una hidróloga que compara filtros de arena con carbón para limpiar agua de lluvia",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-438",
+          "name": "Antonia Millet",
+          "subgenre": "print-culture",
+          "promptText": "una impresora que publica listas de libros retirados de circulación y los motivos oficiales de su censura",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-439",
+          "name": "Rafael Kwan",
+          "subgenre": "print-culture",
+          "promptText": "un editor que imprime debates sobre una ley junto a las fechas de cada sesión parlamentaria",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-440",
+          "name": "Isabel de Moya",
+          "subgenre": "print-culture",
+          "promptText": "una encuadernadora que crea carpetas de hojas sueltas para que lectores organicen periódicos por tema",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-441",
+          "name": "Jean Morel",
+          "subgenre": "print-culture",
+          "promptText": "un grabador que incorpora una marca discreta en ilustraciones para identificar copias sin permiso",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-442",
+          "name": "Salomé N’Diaye",
+          "subgenre": "print-culture",
+          "promptText": "una librera que permite que los lectores sugieran el orden de una colección de relatos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-443",
+          "name": "Gaspar Luque",
+          "subgenre": "print-culture",
+          "promptText": "un traductor que indica qué fragmentos de una novela fueron abreviados por razones de costo",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-444",
+          "name": "Eunice Barros",
+          "subgenre": "print-culture",
+          "promptText": "una correctora que conserva listas de nombres propios regionales para evitar normalizarlos en la prensa",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-445",
+          "name": "Rosa Elena Mbeki",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una física que compara la expansión de metales en climas secos y húmedos antes de recomendar aleaciones para instrumentos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-431",
+          "name": "El gabinete de tinturas en vidrio",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una botica donde se comparan recipientes para medir cómo la luz altera el color de remedios preparados",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-432",
+          "name": "El puente de vibración medida",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una pasarela de madera donde ingenieros observan oscilaciones antes de autorizar carruajes pesados",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-433",
+          "name": "La terraza de lunas a distintas alturas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una ciudad donde astrónomos comparan la observación lunar desde tejados altos y patios bajos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-434",
+          "name": "El jardín de polillas nocturnas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un invernadero cerrado durante el día donde naturalistas observan qué flores dependen de insectos nocturnos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-435",
+          "name": "La mesa de conversión mercantil",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una escuela de comercio donde aprendices prueban si comprenden equivalencias entre monedas regionales",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-436",
+          "name": "La clínica de vendajes y humedad",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una sala donde cirujanos comparan cicatrización con materiales y niveles de humedad distintos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-437",
+          "name": "El filtro de lluvia por capas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un patio de botica donde se cotejan arena y carbón para limpiar agua recogida de tejados",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-438",
+          "name": "La lista de libros retirados",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde ediciones censuradas se registran junto a los motivos oficiales de su retirada",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-439",
+          "name": "El diario de sesiones legislativas",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta que organiza debates legales por fecha para que lectores puedan seguir cambios de postura",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-440",
+          "name": "La carpeta de periódicos temáticos",
+          "subgenre": "print-culture",
+          "promptText": "en un taller que permite ordenar hojas sueltas según los temas elegidos por cada lector",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-441",
+          "name": "La marca de ilustraciones no autorizadas",
+          "subgenre": "print-culture",
+          "promptText": "en un estudio de grabado donde una señal discreta distingue copias licenciadas de reproducciones clandestinas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-442",
+          "name": "El estante de relatos reordenables",
+          "subgenre": "print-culture",
+          "promptText": "en una biblioteca donde lectores prueban diferentes secuencias de cuentos antes de una reedición",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-443",
+          "name": "El margen de novelas abreviadas",
+          "subgenre": "print-culture",
+          "promptText": "en una mesa editorial donde se señala qué pasajes se cortaron para reducir costos de impresión",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-444",
+          "name": "El registro de nombres regionales",
+          "subgenre": "print-culture",
+          "promptText": "en una oficina de corrección que conserva grafías locales para evitar que gacetas las uniformen",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-445",
+          "name": "El registro de erratas por suscripción",
+          "subgenre": "print-culture",
+          "promptText": "en una gaceta donde suscriptores anotan correcciones y el editor publica cuáles fueron aceptadas en cada tirada",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-431",
+          "name": "Proteger tinturas de la luz",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar recipientes y condiciones de almacenamiento antes de recomendar remedios que cambian de color",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-432",
+          "name": "Medir un puente antes de aumentar el tránsito",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "detectar vibraciones de madera y decidir qué cargas puede soportar sin riesgo para viajeros",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-433",
+          "name": "Comparar observaciones lunares por altura",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "determinar si diferencias en los registros se deben a instrumentos, posición o condiciones atmosféricas",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-434",
+          "name": "Reconocer polinizadores nocturnos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "proteger polillas y flores que desaparecen de los registros hechos durante el día",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-435",
+          "name": "Enseñar conversiones monetarias sin trampas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comprobar que comerciantes entiendan una tabla nueva antes de aplicarla a deudas existentes",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-436",
+          "name": "Comparar vendajes con condiciones explícitas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "evaluar cicatrización sin atribuir a un material cambios causados por humedad o cuidados distintos",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-437",
+          "name": "Filtrar lluvia sin eliminar minerales útiles",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "probar arena y carbón y explicar qué contaminantes puede retirar cada capa",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-438",
+          "name": "Registrar razones para retirar libros",
+          "subgenre": "print-culture",
+          "promptText": "documentar censura oficial sin difundir como cierta la acusación que acompañó cada prohibición",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-439",
+          "name": "Seguir un debate legal por fechas",
+          "subgenre": "print-culture",
+          "promptText": "ordenar sesiones y cambios de postura para que lectores puedan revisar cómo se aprobó una ley",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-440",
+          "name": "Organizar periódicos según el lector",
+          "subgenre": "print-culture",
+          "promptText": "permitir que personas agrupen hojas sueltas sin que la imprenta imponga una sola lectura temática",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-441",
+          "name": "Distinguir copias autorizadas",
+          "subgenre": "print-culture",
+          "promptText": "añadir una marca visible pero discreta para reconocer ilustraciones reproducidas sin permiso",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-442",
+          "name": "Probar secuencias antes de reeditar relatos",
+          "subgenre": "print-culture",
+          "promptText": "decidir un orden que respete las conexiones de los cuentos y la experiencia de lectores distintos",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-443",
+          "name": "Declarar abreviaciones por costo",
+          "subgenre": "print-culture",
+          "promptText": "mostrar qué pasajes faltan para que un comprador sepa qué edición está adquiriendo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-444",
+          "name": "Preservar nombres regionales en la gaceta",
+          "subgenre": "print-culture",
+          "promptText": "evitar que una política de corrección borre grafías locales o las convierta en errores",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-445",
+          "name": "Probar aleaciones en más de un clima",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "medir cómo cambian metales para instrumentos y evitar que una recomendación basada en un solo taller se generalice",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "cyberpunk",
+      "characters": [
+        {
+          "id": "cyberpunk-char-446",
+          "name": "Yara Quintero",
+          "subgenre": "megacorporations",
+          "promptText": "una contadora que rastrea una tarifa de reciclaje que se cobra a inquilinos aunque la empresa no recoge sus residuos",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-447",
+          "name": "Marek Sato",
+          "subgenre": "megacorporations",
+          "promptText": "un operador de logística que descubre que las cuotas de entrega favorecen rutas por barrios con vigilancia privada",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-448",
+          "name": "Fátima Reyes",
+          "subgenre": "megacorporations",
+          "promptText": "una representante de personal que negocia un protocolo para reparar prótesis durante turnos industriales",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-449",
+          "name": "Vera “Túnel” Duarte",
+          "subgenre": "underground-hackers",
+          "promptText": "una cartógrafa clandestina que registra rutas de evacuación bajo una obra automatizada",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-450",
+          "name": "Abel Kato",
+          "subgenre": "underground-hackers",
+          "promptText": "un técnico de drones que ayuda a residentes a comprobar si sus ventanas son filmadas desde el aire",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-451",
+          "name": "Zahra Meléndez",
+          "subgenre": "underground-hackers",
+          "promptText": "una investigadora que desarrolla una forma de probar filtraciones de datos usando perfiles ficticios",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-452",
+          "name": "Izan Wolff",
+          "subgenre": "transhumanism",
+          "promptText": "un paciente con implante de dolor que ajusta alertas para diferenciar lesión de sobrecarga sensorial",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-453",
+          "name": "Nadia Prakash",
+          "subgenre": "transhumanism",
+          "promptText": "una diseñadora de prótesis que crea repuestos imprimibles cuando una empresa retira un modelo",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-454",
+          "name": "Eliot Chacón",
+          "subgenre": "transhumanism",
+          "promptText": "un ciclista con asistencia motriz que investiga cómo el algoritmo de su pierna calcula fatiga",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-455",
+          "name": "Mina de la Rosa",
+          "subgenre": "black-market",
+          "promptText": "una vendedora de filtros de aire que entrega carbón de reemplazo con análisis de origen",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-456",
+          "name": "Said “Cinta” Montalvo",
+          "subgenre": "black-market",
+          "promptText": "un reparador de radios ilegales que ofrece un canal de emergencia a clínicas sin licencia",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-457",
+          "name": "Juno Amari",
+          "subgenre": "black-market",
+          "promptText": "una compradora de baterías que enseña a identificar celdas reempaquetadas como nuevas",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-458",
+          "name": "Mara de la Cruz",
+          "subgenre": "climate-ecologies",
+          "promptText": "una guardiana de parques verticales que rastrea qué plantas sobreviven al polvo metálico de los trenes",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-459",
+          "name": "Tayo Benítez",
+          "subgenre": "climate-ecologies",
+          "promptText": "un pescador urbano que cultiva algas para filtrar detergentes de un río canalizado",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-460",
+          "name": "Nina Hoshino",
+          "subgenre": "climate-ecologies",
+          "promptText": "una diseñadora de refugios para polinizadores que usa huecos de muros abandonados",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "cyberpunk-loc-446",
+          "name": "El recibo de reciclaje sin camión",
+          "subgenre": "megacorporations",
+          "promptText": "en un complejo residencial donde cargos por residuos aparecen aunque el servicio corporativo nunca pasó",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-447",
+          "name": "El panel de entregas vigiladas",
+          "subgenre": "megacorporations",
+          "promptText": "en un centro logístico que asigna mejores cuotas a mensajeros que cruzan barrios con vigilancia privada",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-448",
+          "name": "El taller industrial de prótesis",
+          "subgenre": "megacorporations",
+          "promptText": "en una fábrica donde personal intenta reparar dispositivos médicos en horarios de producción",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-449",
+          "name": "El mapa bajo la obra automatizada",
+          "subgenre": "underground-hackers",
+          "promptText": "en un túnel de servicio donde rutas peatonales seguras cambian cada vez que una máquina excava",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-450",
+          "name": "El balcón de pruebas de drones",
+          "subgenre": "underground-hackers",
+          "promptText": "en un edificio donde residentes identifican qué ventanas aparecen en las cámaras aéreas",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-451",
+          "name": "El laboratorio de perfiles ficticios",
+          "subgenre": "underground-hackers",
+          "promptText": "en un nodo seguro donde filtraciones se prueban con datos sintéticos que no pertenecen a personas reales",
+          "tags": [
+            "setting:scene",
+            "bridge:signal",
+            "bridge:dream",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-452",
+          "name": "La consulta de alertas de dolor",
+          "subgenre": "transhumanism",
+          "promptText": "en un centro clínico donde pacientes distinguen señales de lesión de sobrecargas de sus implantes",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-453",
+          "name": "La impresora de repuestos protésicos",
+          "subgenre": "transhumanism",
+          "promptText": "en una cooperativa que fabrica piezas para modelos retirados del mercado",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-454",
+          "name": "La pista de fatiga asistida",
+          "subgenre": "transhumanism",
+          "promptText": "en un velódromo donde atletas revisan cómo una prótesis motriz calcula esfuerzo y cansancio",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-455",
+          "name": "El puesto de carbón certificado",
+          "subgenre": "black-market",
+          "promptText": "en un mercado nocturno donde filtros de aire se venden con pruebas de origen de sus repuestos",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-456",
+          "name": "La radio de clínicas sin licencia",
+          "subgenre": "black-market",
+          "promptText": "en una tienda de electrónica que transmite alertas médicas por canales no autorizados",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-457",
+          "name": "El banco de baterías reempaquetadas",
+          "subgenre": "black-market",
+          "promptText": "en un taller donde compradores detectan celdas usadas vendidas como nuevas",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-458",
+          "name": "La torre de plantas contra polvo",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una estación elevada donde jardines verticales se prueban ante partículas metálicas de trenes",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-459",
+          "name": "El río de algas filtrantes",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un canal contaminado por detergentes donde pescadores cultivan algas que limpian el agua",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-460",
+          "name": "El muro de refugios polinizadores",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un edificio vacío donde cavidades y plantas nativas dan hogar a insectos urbanos",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "cyberpunk-motive-446",
+          "name": "Cobrar solo por reciclaje realizado",
+          "subgenre": "megacorporations",
+          "promptText": "exigir recibos verificables cuando una compañía factura recolección que no prestó",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-447",
+          "name": "Auditar cuotas de entrega por vigilancia",
+          "subgenre": "megacorporations",
+          "promptText": "demostrar si mensajeros reciben más trabajo por atravesar zonas privadas con cámaras",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-448",
+          "name": "Reparar prótesis durante turnos",
+          "subgenre": "megacorporations",
+          "promptText": "negociar acceso a herramientas y tiempo de mantenimiento sin penalizar productividad ni salud",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-449",
+          "name": "Mantener rutas seguras bajo la obra",
+          "subgenre": "underground-hackers",
+          "promptText": "actualizar mapas peatonales sin revelar a la empresa quién los utiliza",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-450",
+          "name": "Comprobar qué filman los drones",
+          "subgenre": "underground-hackers",
+          "promptText": "documentar vigilancia aérea con pruebas que no expongan a los vecinos que la reportaron",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-451",
+          "name": "Probar una filtración con datos sintéticos",
+          "subgenre": "underground-hackers",
+          "promptText": "reproducir un fallo para demostrar su impacto sin usar historiales de personas reales",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-452",
+          "name": "Distinguir dolor de sobrecarga",
+          "subgenre": "transhumanism",
+          "promptText": "calibrar alertas de un implante y dejar que el paciente decida qué señales son útiles",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-453",
+          "name": "Fabricar repuestos tras retirar un modelo",
+          "subgenre": "transhumanism",
+          "promptText": "mantener prótesis seguras con piezas imprimibles y validar compatibilidad entre talleres",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-454",
+          "name": "Revisar cómo se calcula la fatiga",
+          "subgenre": "transhumanism",
+          "promptText": "explicar el algoritmo de asistencia motriz antes de que limite la actividad del usuario",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-455",
+          "name": "Comprobar carbón de filtro antes de vender",
+          "subgenre": "black-market",
+          "promptText": "proteger a compradores de sustitutos contaminados y publicar origen de materiales",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-456",
+          "name": "Conectar clínicas por radio alternativa",
+          "subgenre": "black-market",
+          "promptText": "coordinar emergencias médicas sin exponer pacientes a sanciones por no tener licencia",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-457",
+          "name": "Detectar baterías reempaquetadas",
+          "subgenre": "black-market",
+          "promptText": "evitar que una celda usada se venda como nueva y provoque fallas o incendios",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-458",
+          "name": "Cultivar jardines contra polvo metálico",
+          "subgenre": "climate-ecologies",
+          "promptText": "seleccionar especies que limpien el aire sin atraer contaminantes hacia viviendas",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-459",
+          "name": "Filtrar detergentes sin cerrar el río",
+          "subgenre": "climate-ecologies",
+          "promptText": "medir la eficacia de las algas y mantener acceso a pescadores durante la recuperación",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-460",
+          "name": "Dar refugio a polinizadores en edificios vacíos",
+          "subgenre": "climate-ecologies",
+          "promptText": "adaptar muros abandonados y coordinar mantenimiento con la comunidad local",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

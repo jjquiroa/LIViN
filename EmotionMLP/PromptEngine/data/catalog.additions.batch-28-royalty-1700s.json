@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-386",
+          "name": "Rafaelina Torres",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una boticaria que compara el peso real de sus medidas con las unidades impresas en un recetario de la capital",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-387",
+          "name": "Nicolas de Vries",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un óptico que prueba cristales en jornadas nubladas para no atribuir al instrumento cambios del cielo",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-388",
+          "name": "Habiba al-Masri",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una observadora de aves que envía dibujos a una academia y solicita que los nombres usados por pastores figuren junto a los latinos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-389",
+          "name": "George Abena",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un constructor de esclusas que recoge datos de inundaciones de pescadores y agrimensores antes de cambiar el canal",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-390",
+          "name": "Lídia Coelho",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una matemática que revisa cuentas de un hospital para determinar si las proporciones de camas responden a la demanda real",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-391",
+          "name": "Pavel Horák",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un relojero que registra cuánto se atrasan sus mecanismos durante viajes largos antes de venderlos como cronómetros",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-392",
+          "name": "Sofía de Armas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una partera que compara distintos métodos para reducir fiebre posparto y pide preservar el consentimiento de sus pacientes",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-393",
+          "name": "Dr. Hannah Ofori",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una naturalista que compara la resistencia de fibras vegetales a la humedad y publica qué materiales conservan mejor las muestras",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-394",
+          "name": "Manuel Soria",
+          "subgenre": "print-culture",
+          "promptText": "un cajista que detecta que el tipo de una edición se desgasta y pide reemplazarlo antes de que una palabra cambie",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-395",
+          "name": "Cecile Mbaye",
+          "subgenre": "print-culture",
+          "promptText": "una editora que incluye referencias a lectores que prestaron cartas para una biografía sin exponer datos íntimos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-396",
+          "name": "Alonso Miret",
+          "subgenre": "print-culture",
+          "promptText": "un vendedor de pliegos que avisa cuándo un grabado fue copiado de otro taller",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-397",
+          "name": "Margot He",
+          "subgenre": "print-culture",
+          "promptText": "una traductora que produce dos versiones de un poema y explica qué matices no caben en una sola",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-398",
+          "name": "Piero Castillo",
+          "subgenre": "print-culture",
+          "promptText": "un encuadernador que diseña cubiertas resistentes para libros que pasan por muchas manos en escuelas rurales",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-399",
+          "name": "Nadège Laurent",
+          "subgenre": "print-culture",
+          "promptText": "una lectora que pide que las erratas menores se corrijan sin destruir las primeras impresiones de valor histórico",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-400",
+          "name": "Musa Okoro",
+          "subgenre": "print-culture",
+          "promptText": "un impresor que forma a aprendices en el uso seguro de prensas y les paga por las hojas de prueba",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-386",
+          "name": "La botica de medidas cotejadas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un dispensario donde pesos de recetas se comparan con unidades impresas y prácticas de cada región",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-387",
+          "name": "El mirador de días nublados",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un observatorio óptico donde se separan cambios del cielo de defectos en los cristales",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-388",
+          "name": "El cuaderno de nombres de aves",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una academia que conserva nombres latinos junto a los términos usados por pastores y cazadores",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-389",
+          "name": "El taller de frecuencias de vidrio",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en el taller de una catedral donde campanas fracturadas se afinan con tubos de vidrio y se comparan tonos con oído y péndulos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-390",
+          "name": "El hospital de proporciones revisadas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una sala donde se comparan camas disponibles y demanda real antes de expandir o cerrar pabellones",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-391",
+          "name": "La mesa de relojes viajados",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un taller donde mecanismos se prueban durante travesías para registrar errores por clima y movimiento",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-392",
+          "name": "La sala de cuidados consentidos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una clínica donde pacientes y parteras revisan métodos para reducir fiebre sin imponer un tratamiento",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-393",
+          "name": "La cámara de fibras preservadas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un gabinete donde naturalistas exponen fibras vegetales a humedad medida y registran cuáles protegen mejor semillas y documentos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-394",
+          "name": "La caja de tipos desgastados",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta donde letras gastadas se revisan antes de producir errores en palabras delicadas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-395",
+          "name": "El archivo de cartas prestadas",
+          "subgenre": "print-culture",
+          "promptText": "en una editorial que devuelve correspondencia original después de citarla y solicita permiso para cada reproducción",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-396",
+          "name": "El mostrador de grabados atribuidos",
+          "subgenre": "print-culture",
+          "promptText": "en un mercado de estampas donde se indica qué taller produjo cada imagen y qué copias existen",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-397",
+          "name": "La mesa de poemas paralelos",
+          "subgenre": "print-culture",
+          "promptText": "en una biblioteca que conserva dos traducciones y anota qué matiz cambia entre ellas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-398",
+          "name": "El taller de cubiertas escolares",
+          "subgenre": "print-culture",
+          "promptText": "en una encuadernación que prueba materiales resistentes para libros de uso compartido en aldeas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-399",
+          "name": "La vitrina de erratas históricas",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde primeras impresiones se conservan aunque ediciones posteriores hayan corregido errores",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-400",
+          "name": "La prensa de hojas remuneradas",
+          "subgenre": "print-culture",
+          "promptText": "en un taller donde aprendices reciben pago por pruebas y participan en protocolos de seguridad",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-386",
+          "name": "Cotejar medidas de botica entre regiones",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "evitar que una unidad impresa cause una dosis distinta de la usada por quienes preparan los remedios",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-387",
+          "name": "Probar cristales en un cielo nublado",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "determinar qué variaciones proceden de la lente y cuáles de las condiciones de observación",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-388",
+          "name": "Conservar nombres de aves junto a los latinos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "publicar conocimientos de campo sin presentar la nomenclatura académica como única legítima",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-389",
+          "name": "Combinar memorias y mediciones de inundación",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "revisar una esclusa con datos de quienes viven junto al canal y registros de agrimensura",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-390",
+          "name": "Asignar camas según demanda comprobable",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "usar cifras del hospital sin ignorar pacientes que no lograron llegar o ser admitidos",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-391",
+          "name": "Vender relojes con retraso conocido",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "publicar errores observados en travesías y decidir qué precisión puede prometerse honestamente",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-392",
+          "name": "Comparar cuidados sin anular consentimiento",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "evaluar métodos de fiebre posparto sin tratar a las pacientes como pruebas involuntarias",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-393",
+          "name": "Elegir fibras que resistan la humedad",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar materiales vegetales en condiciones reproducibles antes de recomendar envolturas para semillas, cartas o muestras delicadas",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-394",
+          "name": "Reemplazar tipos antes de alterar una palabra",
+          "subgenre": "print-culture",
+          "promptText": "detectar desgaste en prensa y decidir si detener una tirada o incluir una corrección posterior",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-395",
+          "name": "Devolver cartas después de citarlas",
+          "subgenre": "print-culture",
+          "promptText": "publicar una biografía con fuentes verificables y sin apropiarse de correspondencia íntima",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-396",
+          "name": "Atribuir grabados copiados",
+          "subgenre": "print-culture",
+          "promptText": "identificar origen y taller de una estampa antes de vender reproducciones como originales",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-397",
+          "name": "Mantener dos traducciones de un poema",
+          "subgenre": "print-culture",
+          "promptText": "mostrar al lector qué matices cambian en vez de fingir una versión definitiva",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-398",
+          "name": "Hacer duraderos libros de aula",
+          "subgenre": "print-culture",
+          "promptText": "elegir cubiertas que resistan el uso colectivo sin encarecer el acceso de escuelas rurales",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-399",
+          "name": "Conservar una primera edición errónea",
+          "subgenre": "print-culture",
+          "promptText": "decidir qué errores se corrigen en nuevas tiradas y cuáles son parte de la historia del libro",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-400",
+          "name": "Pagar hojas de prueba a aprendices",
+          "subgenre": "print-culture",
+          "promptText": "garantizar formación segura y remunerada en vez de hacer que los estudiantes subsidien la imprenta",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

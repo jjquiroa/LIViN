@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "contemporary",
+      "characters": [
+        {
+          "id": "contemporary-char-311",
+          "name": "Amalia Cifuentes",
+          "subgenre": "civic-media",
+          "promptText": "una verificadora de audios vecinales que se niega a publicar una alerta hasta localizar a la persona cuya voz fue clonada",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-312",
+          "name": "Renzo Vidal",
+          "subgenre": "civic-media",
+          "promptText": "un reportero de barrio que cubre desalojos desde la perspectiva de quienes traducen documentos a sus vecinos",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-313",
+          "name": "Hiba Mansour",
+          "subgenre": "civic-media",
+          "promptText": "una archivista municipal que convierte actas incomprensibles en resúmenes revisables por asociaciones locales",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-314",
+          "name": "Gael Pineda",
+          "subgenre": "civic-media",
+          "promptText": "un moderador de asambleas que diseña turnos para que las personas con horarios rotativos también puedan decidir",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-315",
+          "name": "Lourdes Sato",
+          "subgenre": "civic-media",
+          "promptText": "una fotógrafa de transporte público que documenta rampas bloqueadas y pide permiso antes de retratar a quien espera",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-316",
+          "name": "Damián Esquivel",
+          "subgenre": "civic-media",
+          "promptText": "un creador de mapas de rumores que rastrea cómo una cifra falsa sobre el agua termina alterando una votación vecinal",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-317",
+          "name": "Salma Bekele",
+          "subgenre": "civic-media",
+          "promptText": "una intérprete de radio comunitaria que explica formularios de emergencia mientras cuida a su padre desde el estudio",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-318",
+          "name": "Fátima Abarca",
+          "subgenre": "civic-media",
+          "promptText": "un técnico de subtítulos en vivo que descubre que el municipio omite deliberadamente las preguntas incómodas",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-319",
+          "name": "Marta Llull",
+          "subgenre": "civic-media",
+          "promptText": "una abogada de acceso a la información que enseña a los estudiantes a pedir datos sin publicar domicilios sensibles",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-320",
+          "name": "Omar Figueroa",
+          "subgenre": "civic-media",
+          "promptText": "un operador de cartelera pública que debe retirar un anuncio patrocinado que se hace pasar por aviso sanitario",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-321",
+          "name": "Inés Luján",
+          "subgenre": "civic-media",
+          "promptText": "una mediadora entre un colectivo de ciclistas y comerciantes que registra los acuerdos en lenguaje claro y con fecha de revisión",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-322",
+          "name": "Pavel Ríos",
+          "subgenre": "civic-media",
+          "promptText": "un editor de boletines escolares que protege el derecho de adolescentes a corregir una cita antes de circularla",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-323",
+          "name": "Nerea Torres",
+          "subgenre": "civic-media",
+          "promptText": "una bibliotecaria que presta grabadoras para que los vecinos documenten cortes de servicios sin depender de redes sociales",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-324",
+          "name": "Basilio Chen",
+          "subgenre": "civic-media",
+          "promptText": "un diseñador de urnas de consulta que prueba si el orden de las opciones cambia quién se siente escuchado",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-char-325",
+          "name": "Amina Duarte",
+          "subgenre": "civic-media",
+          "promptText": "una conductora de radio nocturna que recibe llamadas anónimas y trabaja para convertir quejas dispersas en preguntas verificables",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:contemporary"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "contemporary-loc-311",
+          "name": "La cabina de correcciones públicas",
+          "subgenre": "civic-media",
+          "promptText": "en una emisora local donde cualquier persona puede pedir una rectificación en directo y aportar documentos a la audiencia",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-312",
+          "name": "El vestíbulo de actas abiertas",
+          "subgenre": "civic-media",
+          "promptText": "en un ayuntamiento con mesas de lectura, traducciones vecinales y una pantalla que muestra qué solicitudes siguen pendientes",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-313",
+          "name": "La plaza con micrófonos por turnos",
+          "subgenre": "civic-media",
+          "promptText": "en un parque donde el sonido se distribuye por sectores para que la primera fila no monopolice la asamblea",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-314",
+          "name": "El quiosco de alertas contrastadas",
+          "subgenre": "civic-media",
+          "promptText": "en una esquina donde se comparan mensajes de emergencia con fuentes verificables antes de reenviarlos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-315",
+          "name": "El andén de fotografías consentidas",
+          "subgenre": "civic-media",
+          "promptText": "en una estación donde una exposición muestra barreras de accesibilidad sin identificar a quienes las padecen",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-316",
+          "name": "El aula de subtítulos recuperados",
+          "subgenre": "civic-media",
+          "promptText": "en un centro cívico donde voluntarios revisan transcripciones automáticas de reuniones públicas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-317",
+          "name": "La biblioteca de grabadoras prestadas",
+          "subgenre": "civic-media",
+          "promptText": "en una sala de préstamo equipada para que cada grupo conserve y administre sus propios registros sonoros",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-318",
+          "name": "El mercado de mapas disputados",
+          "subgenre": "civic-media",
+          "promptText": "en una feria barrial donde comerciantes, ciclistas y peatones anotan juntos qué rutas son seguras y para quién",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-319",
+          "name": "El tablón de anuncios con vencimiento",
+          "subgenre": "civic-media",
+          "promptText": "en un corredor escolar donde cada aviso lleva fecha de revisión y responsable de mantenerlo actualizado",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-320",
+          "name": "La sala de consulta sin cámaras",
+          "subgenre": "civic-media",
+          "promptText": "en una clínica comunitaria donde se discuten políticas de datos sin grabación ni transmisión a patrocinadores",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-321",
+          "name": "El estudio de radio con dos puertas",
+          "subgenre": "civic-media",
+          "promptText": "en un local que permite entrar tanto a invitados como a oyentes que desean corregir una versión publicada",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-322",
+          "name": "La mesa de formularios traducidos",
+          "subgenre": "civic-media",
+          "promptText": "en un centro de servicios donde cada trámite aparece en varios idiomas y con ejemplos de respuestas válidas",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-323",
+          "name": "El patio de datos vecinales",
+          "subgenre": "civic-media",
+          "promptText": "en una escuela donde se revisan cifras de servicios públicos junto a quienes las recopilaron",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-324",
+          "name": "La urna de preguntas cambiantes",
+          "subgenre": "civic-media",
+          "promptText": "en una plaza donde la consulta pública permite reformular una opción que nadie entiende igual",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-loc-325",
+          "name": "El archivo de disculpas verificables",
+          "subgenre": "civic-media",
+          "promptText": "en una redacción pequeña que conserva rectificaciones y sus pruebas para que no se pierdan en el flujo diario",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "contemporary-motive-311",
+          "name": "Verificar una voz clonada",
+          "subgenre": "civic-media",
+          "promptText": "detener la circulación de una alerta atribuida a una vecina hasta comprobar su origen sin exponer sus datos personales",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-312",
+          "name": "Hacer legibles las actas",
+          "subgenre": "civic-media",
+          "promptText": "conseguir que el ayuntamiento publique un resumen comprensible y conserve el documento oficial para contrastarlo",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-313",
+          "name": "Equilibrar una asamblea",
+          "subgenre": "civic-media",
+          "promptText": "rediseñar la participación para que horarios laborales, discapacidad y cuidado no silencien a parte del barrio",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-314",
+          "name": "Rectificar el aviso patrocinado",
+          "subgenre": "civic-media",
+          "promptText": "probar que una publicidad imita una alerta sanitaria y corregirla antes de que provoque decisiones médicas erróneas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-315",
+          "name": "Citar con derecho a respuesta",
+          "subgenre": "civic-media",
+          "promptText": "acordar cómo corregir una cita adolescente sin dar a la escuela poder para censurar el boletín",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-316",
+          "name": "Ubicar un rumor sobre el agua",
+          "subgenre": "civic-media",
+          "promptText": "seguir la ruta de una cifra falsa hasta su fuente y publicar lo que todavía no se sabe",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-317",
+          "name": "Documentar una rampa bloqueada",
+          "subgenre": "civic-media",
+          "promptText": "mostrar una barrera de acceso con evidencia suficiente y sin convertir a quien la reportó en el rostro del problema",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-318",
+          "name": "Abrir datos sin publicar domicilios",
+          "subgenre": "civic-media",
+          "promptText": "solicitar registros de cortes de servicios y eliminar detalles que permitan identificar hogares vulnerables",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-319",
+          "name": "Traducir una consulta municipal",
+          "subgenre": "civic-media",
+          "promptText": "detectar qué frases excluyen a hablantes de otros idiomas y proponer versiones equivalentes para cada decisión",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-320",
+          "name": "Conservar una corrección visible",
+          "subgenre": "civic-media",
+          "promptText": "evitar que una redacción esconda su rectificación mientras diseña un archivo fácil de consultar",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-321",
+          "name": "Revisar el orden de la urna",
+          "subgenre": "civic-media",
+          "promptText": "averiguar si la secuencia de respuestas condiciona el resultado y ofrecer una consulta más neutral",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-322",
+          "name": "Devolver el micrófono al barrio",
+          "subgenre": "civic-media",
+          "promptText": "negociar acceso al aire para quienes documentan problemas aunque sus testimonios no encajen con el patrocinio",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-323",
+          "name": "Compartir mapas con cautela",
+          "subgenre": "civic-media",
+          "promptText": "publicar rutas seguras sin facilitar que una plataforma comercial rastree a sus usuarios",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-324",
+          "name": "Convertir quejas en preguntas",
+          "subgenre": "civic-media",
+          "promptText": "agrupar llamadas anónimas en problemas verificables sin borrar diferencias entre quienes las plantearon",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "contemporary-motive-325",
+          "name": "Fijar fecha a una promesa",
+          "subgenre": "civic-media",
+          "promptText": "lograr que un acuerdo de transporte tenga responsable, plazo y una revisión pública antes de la próxima asamblea",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

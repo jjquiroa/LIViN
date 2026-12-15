@@ -1,0 +1,15 @@
+embedding: UltraBERT
+
+sentence-transformers/embedding-training-data & nomic-ai/nomic-embed-unsupervised-data 
+
+reranker:Alibaba-NLP/gte-reranker-modernbert-base o cross-encoder/ettin-reranker-150m-v1 
+
+dataset para entrenamiento de fine-tuning
+cross-encoder/ettin-reranker-v1-data
+sentence-transformers/embedding-training-data (solo reddit y stackxchange)
+Aleph-Alpha/Synthetic-Persona-Chat
+google/Synthetic-Persona-Chat
+Open-Orca/SlimOrca (solo roleplay)
+teknium/OpenHermes-2.5 (solo roleplay)
+allenai/prosocial-dialog
+daily_dialog

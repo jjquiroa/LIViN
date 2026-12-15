@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "cyberpunk",
+      "characters": [
+        {
+          "id": "cyberpunk-char-326",
+          "name": "Neri Solano",
+          "subgenre": "climate-ecologies",
+          "promptText": "una inspectora de refugios que descubre que el índice de calor oficial ignora los apartamentos sin sensores conectados",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-327",
+          "name": "Pavel “Junco” Ibarra",
+          "subgenre": "climate-ecologies",
+          "promptText": "un cultivador de algas en azoteas que intercambia cosechas por baterías y se niega a registrar a sus vecinos como clientes",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-328",
+          "name": "Minae Cho",
+          "subgenre": "climate-ecologies",
+          "promptText": "una ingeniera de pavimento frío que prueba una mezcla hecha con vidrio recuperado y escucha a quienes viven junto a la obra",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-329",
+          "name": "Rashid Nwosu",
+          "subgenre": "climate-ecologies",
+          "promptText": "un mensajero en bicicleta que organiza rutas de agua potable cuando los mapas corporativos dejan de actualizarse",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-330",
+          "name": "Lía Montserrat",
+          "subgenre": "climate-ecologies",
+          "promptText": "una cuidadora de murciélagos urbanos cuyo refugio será demolido para instalar turbinas que no cuentan las corrientes nocturnas",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-331",
+          "name": "Jorge “Boya” Menchú",
+          "subgenre": "climate-ecologies",
+          "promptText": "un buzo que mantiene jardines de manglar en los cimientos de una torre y busca permiso para abrirlos al barrio",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-332",
+          "name": "Sena Kovács",
+          "subgenre": "climate-ecologies",
+          "promptText": "una técnica de niebla artificial que detecta partículas tóxicas en los aerosoles publicitarios de una zona escolar",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-333",
+          "name": "Arun Das",
+          "subgenre": "climate-ecologies",
+          "promptText": "un reparador de persianas solares que instala controles manuales para personas a quienes la aplicación dejó sin sombra",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-334",
+          "name": "Zuri Mbaye",
+          "subgenre": "climate-ecologies",
+          "promptText": "una recolectora de lluvia que compara los depósitos vecinales y sospecha que una fábrica está desviando una nube local",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-335",
+          "name": "Tomasz Reeve",
+          "subgenre": "climate-ecologies",
+          "promptText": "un veterinario de drones polinizadores que diseña un protocolo de descanso para máquinas que cruzan demasiados distritos",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-336",
+          "name": "Alma Paredes",
+          "subgenre": "climate-ecologies",
+          "promptText": "una cocinera que convierte una invasión de insectos comestibles en una cocina comunitaria sin ocultar la procedencia",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-337",
+          "name": "Kaito Bae",
+          "subgenre": "climate-ecologies",
+          "promptText": "un analista de suelos que traduce los datos de contaminación a decisiones de cultivo comprensibles para los huertos escolares",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-338",
+          "name": "Meryem Haddad",
+          "subgenre": "climate-ecologies",
+          "promptText": "una operadora de ascensores de evacuación que exige que los simulacros incluyan a residentes con movilidad variable",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-339",
+          "name": "Félix Ocampo",
+          "subgenre": "climate-ecologies",
+          "promptText": "un guardia de compuertas que registra quién decide qué calles se inundan para salvar los centros financieros",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-char-340",
+          "name": "Nala Chukwu",
+          "subgenre": "climate-ecologies",
+          "promptText": "una mediadora de migración climática que busca que las personas desplazadas puedan rechazar alojamientos con vigilancia invasiva",
+          "tags": [
+            "role:participant",
+            "tone:practical"
+          ],
+          "requiredTags": [
+            "world:cyberpunk"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "cyberpunk-loc-326",
+          "name": "El refugio sin sensores",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un bloque residencial cuyos pasillos carecen de medidores y quedan fuera de los pronósticos de calor de la ciudad",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-327",
+          "name": "La azotea de algas intercambiadas",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una terraza de cultivo donde las cosechas se cambian por energía sin crear cuentas nominales",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-328",
+          "name": "La avenida de pavimento recuperado",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una obra que mezcla vidrio reciclado con cerámica fresca y mantiene un corredor abierto para los vecinos",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-329",
+          "name": "La estación de agua sin mapa",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un cruce de bicicletas donde mensajeros reparten agua cuando desaparecen las rutas de servicio",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-330",
+          "name": "El hangar de murciélagos",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una estructura que protege colonias nocturnas y recibe una propuesta de demolición para instalar turbinas",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-331",
+          "name": "El manglar bajo la torre",
+          "subgenre": "climate-ecologies",
+          "promptText": "en los cimientos inundados de un rascacielos donde raíces nuevas estabilizan el suelo y filtran escorrentía",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-332",
+          "name": "El corredor de niebla escolar",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una calle cubierta por aerosoles de enfriamiento cuya composición cambia con cada campaña publicitaria",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-333",
+          "name": "La galería de persianas manuales",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un edificio donde los residentes conservan mandos físicos para controlar la sombra durante cortes de red",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-334",
+          "name": "El patio de depósitos pluviales",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un conjunto de cisternas transparentes que registra el nivel de lluvia sin asociarlo a cada hogar",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-335",
+          "name": "El taller de drones polinizadores",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una nave donde se reparan alas mecánicas y se planifican pausas antes de volver a dispersar polen",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-336",
+          "name": "La cocina de insectos migratorios",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un comedor donde se prepara una especie invasora con trazabilidad y conversación sobre el ecosistema alterado",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-337",
+          "name": "El huerto que lee el suelo",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una parcela escolar cuyos mapas de contaminantes se explican mediante colores y pruebas de cultivo",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-338",
+          "name": "La torre de simulacro accesible",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un edificio alto donde los ascensores prueban evacuaciones para residentes con distintas capacidades",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-339",
+          "name": "La compuerta de inundación selectiva",
+          "subgenre": "climate-ecologies",
+          "promptText": "en una sala de control que muestra qué barrios se anegan para proteger infraestructura de alto valor",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-loc-340",
+          "name": "El albergue de consentimiento de datos",
+          "subgenre": "climate-ecologies",
+          "promptText": "en un centro de recepción donde los desplazados pueden usar servicios sin entregar su historial de movimientos",
+          "tags": [
+            "setting:scene",
+            "setting:refuge"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "cyberpunk-motive-326",
+          "name": "Contar el calor que no se mide",
+          "subgenre": "climate-ecologies",
+          "promptText": "demostrar que los registros de sensores conectados dejan fuera a viviendas enteras y exigir refugios según experiencias verificables",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-327",
+          "name": "Intercambiar cosechas sin vigilancia",
+          "subgenre": "climate-ecologies",
+          "promptText": "mantener una red de alimentos y baterías sin convertir la ayuda vecinal en una base de datos comercial",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-328",
+          "name": "Probar un pavimento con participación",
+          "subgenre": "climate-ecologies",
+          "promptText": "evaluar si la nueva superficie reduce el calor sin bloquear el acceso ni trasladar el problema a otra calle",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-329",
+          "name": "Reabrir rutas de agua",
+          "subgenre": "climate-ecologies",
+          "promptText": "coordinar puntos de reparto confiables cuando los mapas privados dejan de reflejar los cierres y las necesidades del barrio",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-330",
+          "name": "Salvar un refugio de murciélagos",
+          "subgenre": "climate-ecologies",
+          "promptText": "comparar la energía prometida por las turbinas con el costo ecológico de destruir un corredor nocturno",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-331",
+          "name": "Negociar el acceso al manglar",
+          "subgenre": "climate-ecologies",
+          "promptText": "decidir si los vecinos pueden cuidar un ecosistema que la inmobiliaria considera parte de su propiedad subterránea",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-332",
+          "name": "Revisar aerosoles de enfriamiento",
+          "subgenre": "climate-ecologies",
+          "promptText": "identificar partículas dañinas en una tecnología vendida como alivio y pedir una alternativa segura para las escuelas",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-333",
+          "name": "Devolver control de sombra",
+          "subgenre": "climate-ecologies",
+          "promptText": "asegurar que persianas y techos funcionen manualmente cuando una aplicación o una factura suspenden el servicio",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-334",
+          "name": "Investigar una lluvia desviada",
+          "subgenre": "climate-ecologies",
+          "promptText": "comparar niveles de cisterna y emisiones industriales sin acusar a una fábrica antes de validar el patrón",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-335",
+          "name": "Diseñar descanso para polinizadores",
+          "subgenre": "climate-ecologies",
+          "promptText": "limitar el trabajo de drones y coordinarlo con ciclos de insectos reales que no siguen los turnos de producción",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-336",
+          "name": "Cocinar una especie invasora con honestidad",
+          "subgenre": "climate-ecologies",
+          "promptText": "alimentar a la comunidad sin vender como solución ecológica una receta que solo reduce un síntoma",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-337",
+          "name": "Explicar la contaminación del huerto",
+          "subgenre": "climate-ecologies",
+          "promptText": "hacer que las familias puedan elegir qué plantar con datos inteligibles y resultados de laboratorio disponibles",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-338",
+          "name": "Evacuar con movilidad diversa",
+          "subgenre": "climate-ecologies",
+          "promptText": "revisar un simulacro que supone que todas las personas bajan escaleras y oyen la misma alarma",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-339",
+          "name": "Hacer visible quién decide las inundaciones",
+          "subgenre": "climate-ecologies",
+          "promptText": "publicar criterios de compuerta que protegen activos financieros a costa de calles residenciales",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "cyberpunk-motive-340",
+          "name": "Proteger a quienes migran del rastreo",
+          "subgenre": "climate-ecologies",
+          "promptText": "garantizar alojamiento y servicios sin exigir datos que puedan utilizarse para vigilar a personas desplazadas",
+          "tags": [
+            "motive:dialogue",
+            "tone:practical"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

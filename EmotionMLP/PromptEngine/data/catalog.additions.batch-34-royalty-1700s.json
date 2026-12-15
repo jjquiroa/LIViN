@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-476",
+          "name": "Clara de Villeneuve",
+          "subgenre": "european-courts",
+          "promptText": "una dama de cámara que compara la lista de invitados con quién pudo realmente asistir a una audiencia",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-477",
+          "name": "Maksim de Lerma",
+          "subgenre": "european-courts",
+          "promptText": "un tesorero que explica a los músicos de corte qué parte de sus pagos depende de patrocinio y cuál de servicio",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-478",
+          "name": "Mariama Bensaïd",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una traductora que pide que las comunidades portuarias tengan una copia de cada acuerdo firmado",
+          "tags": [
+            "role:participant"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-479",
+          "name": "Odette Mensah",
+          "subgenre": "high-society",
+          "promptText": "una anfitriona que abre su jardín a artesanos para que muestren herramientas sin convertirlos en decoración de la tertulia",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-480",
+          "name": "Luis de la Hoz",
+          "subgenre": "high-society",
+          "promptText": "un cocinero de palacio que pregunta a los proveedores cómo cambian las cosechas antes de diseñar el menú",
+          "tags": [
+            "role:participant",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-481",
+          "name": "Duarte de Arce",
+          "subgenre": "print-culture",
+          "promptText": "un editor que coloca en la portada la fecha de impresión para que copias antiguas no se vendan como nuevas",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-482",
+          "name": "Sima Okoro",
+          "subgenre": "print-culture",
+          "promptText": "una impresora que conserva pruebas con tinta de diferentes lotes para investigar variaciones de color",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-483",
+          "name": "Rosa Bellini",
+          "subgenre": "print-culture",
+          "promptText": "una librera que permite a los clientes dejar comentarios anónimos en libros de viaje",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-484",
+          "name": "Félix de Chastel",
+          "subgenre": "european-courts",
+          "promptText": "un grabador de corte que coteja retratos de herederos antes del acto de sucesión y pide a cada casa confirmar quién aparece",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-485",
+          "name": "Mariam de Sousa",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una traductora portuaria que exige que las comunidades costeras revisen las cláusulas de un acuerdo antes de enviarlo a la corte",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-486",
+          "name": "Hugo Abebe",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un botánico que mide cuánto tarda en abrirse una flor según la sombra y la temperatura",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-487",
+          "name": "Margot Cifuentes",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una ingeniera que prueba qué tan rápido se desgastan las ruedas de un carruaje en distintas calles",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-488",
+          "name": "Ibrahim Legrand",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un médico que estudia si la hora de una dosis cambia el efecto de un tónico",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-489",
+          "name": "Tamara N’goma",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "una observadora de pozos que lleva registros de agua dulce a una negociación de puerto para incluir las estaciones secas en el tratado",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-490",
+          "name": "Gideon Mensah",
+          "subgenre": "high-society",
+          "promptText": "un anfitrión que reúne a navegantes y nobles en un salón para decidir quién financiará instrumentos de medición compartidos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-476",
+          "name": "La galería de invitados ausentes",
+          "subgenre": "european-courts",
+          "promptText": "en un palacio donde se comparan listas de audiencia con quienes lograron viajar desde sus provincias",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-477",
+          "name": "La sala de pagos musicales",
+          "subgenre": "european-courts",
+          "promptText": "en una oficina de corte donde músicos revisan qué parte de su salario depende de servicio o patrocinio",
+          "tags": [
+            "setting:scene",
+            "bridge:portal",
+            "bridge:temporal",
+            "setting:threshold"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-478",
+          "name": "El archivo de acuerdos duplicados",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en un puerto donde cada comunidad conserva una copia traducida del tratado que firmó",
+          "tags": [
+            "setting:scene",
+            "bridge:simulation",
+            "bridge:transit"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-479",
+          "name": "El jardín de herramientas expuestas",
+          "subgenre": "high-society",
+          "promptText": "en una residencia donde artesanos muestran sus instrumentos y los asistentes pueden conversar sobre su trabajo",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-480",
+          "name": "La cocina de cosechas cambiantes",
+          "subgenre": "high-society",
+          "promptText": "en una casa noble donde proveedores explican variaciones de temporada antes de cerrar el menú",
+          "tags": [
+            "setting:scene",
+            "bridge:accident",
+            "bridge:archive"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-481",
+          "name": "La imprenta de fechas visibles",
+          "subgenre": "print-culture",
+          "promptText": "en un taller que marca cada tirada para evitar que ejemplares antiguos se vendan como novedades",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-482",
+          "name": "La mesa de pruebas de tinta",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde hojas de varios lotes se comparan para identificar variaciones de color",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-483",
+          "name": "El estante de comentarios anónimos",
+          "subgenre": "print-culture",
+          "promptText": "en una colección de viajes donde lectores dejan observaciones sin firmar junto a los relatos",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-484",
+          "name": "La galería de retratos de sucesión",
+          "subgenre": "european-courts",
+          "promptText": "en un palacio donde casas rivales cotejan retratos de herederos antes de fijar el orden de una ceremonia de sucesión",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-485",
+          "name": "La sala de mareas negociadas",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en un puerto donde comunidades costeras revisan cómo mareas y temporadas afectan los términos de un acuerdo marítimo",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-486",
+          "name": "El invernadero de aperturas florales",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un jardín experimental donde se mide cuándo abren plantas bajo sombras y temperaturas distintas",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-487",
+          "name": "La calle de ruedas gastadas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un taller urbano donde carruajes recorren superficies diferentes para comparar desgaste",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-488",
+          "name": "La consulta de tónicos por horario",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una clínica donde pacientes registran cuándo reciben una dosis y cuánto tarda en surtir efecto",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-489",
+          "name": "El consejo de pozos de frontera",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "en una mesa de puerto donde representantes pactan acceso a pozos compartidos durante estaciones de distinta lluvia",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-490",
+          "name": "El gabinete de instrumentos de salón",
+          "subgenre": "high-society",
+          "promptText": "en una residencia donde nobles y navegantes discuten quién patrocinará instrumentos que luego podrán usar varios puertos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-476",
+          "name": "Contar quién pudo asistir a la audiencia",
+          "subgenre": "european-courts",
+          "promptText": "revisar listas que incluyen invitados ausentes y abrir turnos a representantes de provincias lejanas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-477",
+          "name": "Explicar pagos de músicos de corte",
+          "subgenre": "european-courts",
+          "promptText": "hacer visibles diferencias entre salario, patrocinio y trabajo esperado para evitar obligaciones ocultas",
+          "tags": [
+            "motive:dialogue",
+            "tone:measured"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-478",
+          "name": "Entregar copias traducidas del acuerdo",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "garantizar que comunidades portuarias puedan consultar términos firmados y solicitar correcciones",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-479",
+          "name": "Invitar artesanos como participantes",
+          "subgenre": "high-society",
+          "promptText": "abrir una tertulia para conversar sobre herramientas y trabajo en lugar de exhibir a sus creadores",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-480",
+          "name": "Diseñar menús con cosechas reales",
+          "subgenre": "high-society",
+          "promptText": "adaptar la mesa de palacio a cambios de temporada y pagar a proveedores por variaciones imprevistas",
+          "tags": [
+            "motive:dialogue"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-481",
+          "name": "Fechar cada impresión en portada",
+          "subgenre": "print-culture",
+          "promptText": "ayudar a compradores a distinguir una tirada nueva de una copia antigua reencuadernada",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-482",
+          "name": "Investigar diferencias entre lotes de tinta",
+          "subgenre": "print-culture",
+          "promptText": "repetir pruebas para averiguar si el color cambió por mezcla, papel o almacenamiento",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-483",
+          "name": "Compartir observaciones de viaje anónimas",
+          "subgenre": "print-culture",
+          "promptText": "recoger correcciones de lectores sin exigir que revelen su identidad o su ruta",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-484",
+          "name": "Resolver precedencia entre casas rivales",
+          "subgenre": "european-courts",
+          "promptText": "verificar retratos y registros de parentesco antes de decidir quién debe ocupar el primer lugar en una sucesión",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-485",
+          "name": "Dejar que comunidades revisen cláusulas portuarias",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "traducir un acuerdo marítimo y recoger objeciones de quienes dependen de sus mareas y rutas",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-486",
+          "name": "Medir aperturas bajo sombra y calor",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "comparar ritmos de floración para decidir cuándo recolectar sin atribuir cambios a una sola condición",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-487",
+          "name": "Comparar desgaste en calles distintas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "evaluar carruajes y caminos antes de ordenar reparaciones costosas en la ciudad",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-488",
+          "name": "Registrar efecto de un tónico por hora",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "investigar horarios de dosis sin asumir que todos los pacientes responden igual",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-489",
+          "name": "Pactar acceso a pozos durante la estación seca",
+          "subgenre": "colonial-diplomacy",
+          "promptText": "incluir registros de agua de distintas temporadas antes de repartir derechos de uso entre comunidades portuarias",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-490",
+          "name": "Financiar instrumentos de uso compartido",
+          "subgenre": "high-society",
+          "promptText": "convencer a patrocinadores de apoyar herramientas de navegación sin convertir a sus fabricantes en entretenimiento de salón",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

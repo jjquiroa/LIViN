@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "medieval-fantasy",
+      "characters": [
+        {
+          "id": "medieval-fantasy-char-326",
+          "name": "Adela Brumaclara",
+          "subgenre": "arcane-academies",
+          "promptText": "una maestra de encantamientos verbales que diseña una lección para alumnos que aprendieron el mismo conjuro en dialectos incompatibles",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-327",
+          "name": "Ruy de las Cuentas",
+          "subgenre": "arcane-academies",
+          "promptText": "un tesorero de la facultad que descubre que las becas se calculan con monedas encantadas que envejecen de manera desigual",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-328",
+          "name": "Mina Orbel",
+          "subgenre": "arcane-academies",
+          "promptText": "una aprendiz de alquimia que registra los olores de cada ensayo para hallar un patrón que sus profesores no consideran evidencia",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-329",
+          "name": "Edric Salvatierra",
+          "subgenre": "arcane-academies",
+          "promptText": "un cuidador de aves mensajeras que enseña a los estudiantes a pedir cooperación a criaturas en vez de imponerles órdenes",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-330",
+          "name": "Nadja Umbralazul",
+          "subgenre": "arcane-academies",
+          "promptText": "una profesora de ilusiones que organiza una clase donde nadie puede ver su propio reflejo y cada alumno interpreta el silencio de otra persona",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-331",
+          "name": "Tomé del Cobre",
+          "subgenre": "arcane-academies",
+          "promptText": "un herrero de instrumentos mágicos que presta herramientas a quienes no pueden costear un kit y exige que devuelvan también las instrucciones",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-332",
+          "name": "Aixa Niebla",
+          "subgenre": "arcane-academies",
+          "promptText": "una estudiante que toma notas en relieve porque su pluma hace desaparecer las palabras al amanecer",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-333",
+          "name": "Fray Lope Marjal",
+          "subgenre": "arcane-academies",
+          "promptText": "un archivista encargado de clasificar errores de hechizos para que los próximos cursos no los repitan como si fueran descubrimientos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-334",
+          "name": "Rina Ventalba",
+          "subgenre": "arcane-academies",
+          "promptText": "una tutora que estudia cómo la altitud altera la duración de los conjuros y pide cambiar el examen de una alumna enferma",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-335",
+          "name": "Gervasio Montal",
+          "subgenre": "arcane-academies",
+          "promptText": "un profesor de ilusiones menores que usa sombras para representar argumentos y teme que la facultad confunda accesibilidad con espectáculo",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-336",
+          "name": "Odelia Sarn",
+          "subgenre": "arcane-academies",
+          "promptText": "una aprendiz de magia rítmica que puede memorizar patrones ajenos pero necesita inventar uno propio para graduarse",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-337",
+          "name": "Mauro de la Lumbre",
+          "subgenre": "arcane-academies",
+          "promptText": "un intendente que apaga las lámparas encantadas una por una y ha descubierto que una de ellas conserva conversaciones confidenciales",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-338",
+          "name": "Ema Sieteagujas",
+          "subgenre": "arcane-academies",
+          "promptText": "una estudiante de runas que borda símbolos de protección en las túnicas de quienes trabajan con ingredientes corrosivos",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-339",
+          "name": "Berto Alhelí",
+          "subgenre": "arcane-academies",
+          "promptText": "un examinador que permite corregir una respuesta después de consultar fuentes y defiende la revisión como parte del aprendizaje",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-char-340",
+          "name": "Yara Mimbreoscuro",
+          "subgenre": "arcane-academies",
+          "promptText": "una investigadora de familiars vegetales que quiere reconocer las plantas como colaboradoras en los textos de su laboratorio",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:medieval-fantasy"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "medieval-fantasy-loc-326",
+          "name": "El aula de pronunciaciones divergentes",
+          "subgenre": "arcane-academies",
+          "promptText": "en una cámara donde cada dialecto activa una versión distinta del mismo hechizo y el grupo debe hallar una instrucción común",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-327",
+          "name": "El depósito de becas encantadas",
+          "subgenre": "arcane-academies",
+          "promptText": "en una oficina cuyas monedas envejecen según la luz recibida y alteran sin aviso el cálculo de las ayudas",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-328",
+          "name": "El laboratorio de aromas escritos",
+          "subgenre": "arcane-academies",
+          "promptText": "en un taller donde los ensayos se registran con fragancias que permanecen cuando la tinta desaparece",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-329",
+          "name": "El aviario de pactos revocables",
+          "subgenre": "arcane-academies",
+          "promptText": "en un patio de vuelo donde las aves pueden rechazar una misión y proponer otra ruta",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-330",
+          "name": "La sala de espejos cubiertos",
+          "subgenre": "arcane-academies",
+          "promptText": "en un aula sin reflejos que obliga a interpretar gestos sin apoyarse en la propia imagen",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-331",
+          "name": "La fragua de instrumentos prestados",
+          "subgenre": "arcane-academies",
+          "promptText": "en un taller con herramientas mágicas de uso común y manuales anotados por sus anteriores aprendices",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-332",
+          "name": "El archivo de errores heredados",
+          "subgenre": "arcane-academies",
+          "promptText": "en una biblioteca que conserva experimentos fallidos junto a las condiciones exactas que los produjeron",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-333",
+          "name": "La terraza de conjuros breves",
+          "subgenre": "arcane-academies",
+          "promptText": "en una plataforma donde el viento de altura acorta los hechizos y altera las evaluaciones de campo",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-334",
+          "name": "El salón de sombras argumentales",
+          "subgenre": "arcane-academies",
+          "promptText": "en un teatro de enseñanza donde figuras oscuras representan razonamientos y pueden ser cuestionadas por el público",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-335",
+          "name": "El aula de ritmos inconclusos",
+          "subgenre": "arcane-academies",
+          "promptText": "en una sala acústica donde cada estudiante termina una secuencia mágica iniciada por otro curso",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-336",
+          "name": "El corredor de lámparas confidenciales",
+          "subgenre": "arcane-academies",
+          "promptText": "en un pasillo iluminado por faroles que repiten fragmentos de conversaciones de generaciones anteriores",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-337",
+          "name": "El invernadero de bordados protectores",
+          "subgenre": "arcane-academies",
+          "promptText": "en una galería donde se prueba la resistencia de símbolos textiles ante salpicaduras alquímicas",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-338",
+          "name": "La mesa de exámenes revisables",
+          "subgenre": "arcane-academies",
+          "promptText": "en una sala circular donde cada respuesta puede anotarse de nuevo después de consultar fuentes verificadas",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-339",
+          "name": "La parcela de familiars vegetales",
+          "subgenre": "arcane-academies",
+          "promptText": "en un jardín experimental donde las plantas se acercan, se retiran o cambian de lugar según las tareas propuestas",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-loc-340",
+          "name": "La escalera de manuales incompletos",
+          "subgenre": "arcane-academies",
+          "promptText": "en un tramo de torre cuyos peldaños muestran instrucciones parciales que deben cotejarse con distintas ediciones",
+          "tags": [
+            "setting:scene",
+            "setting:school"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "medieval-fantasy-motive-326",
+          "name": "Compatibilizar dialectos mágicos",
+          "subgenre": "arcane-academies",
+          "promptText": "crear una instrucción que respete las variantes regionales sin que el conjuro se vuelva inaccesible para quienes aprendieron otra pronunciación",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-327",
+          "name": "Recalcular una beca que envejece",
+          "subgenre": "arcane-academies",
+          "promptText": "detener una fórmula de ayuda que cambia con la luz y acordar cómo compensar a estudiantes afectados por el error",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-328",
+          "name": "Reconocer el olor como dato",
+          "subgenre": "arcane-academies",
+          "promptText": "convencer al laboratorio de conservar registros sensoriales que revelan una variación invisible en las mezclas",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-329",
+          "name": "Negociar con las aves mensajeras",
+          "subgenre": "arcane-academies",
+          "promptText": "replantear una entrega urgente cuando los animales rechazan la ruta peligrosa impuesta por la facultad",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-330",
+          "name": "Interpretar sin reflejos",
+          "subgenre": "arcane-academies",
+          "promptText": "resolver un desacuerdo de clase sin atribuir intenciones a partir de la apariencia que cada cual espera ver",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-331",
+          "name": "Prestar herramientas con instrucciones",
+          "subgenre": "arcane-academies",
+          "promptText": "evitar que el acceso a equipo dependa de riqueza y asegurar que cada instrumento vuelva con conocimiento útil para el siguiente usuario",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-332",
+          "name": "Preservar los fallos del curso",
+          "subgenre": "arcane-academies",
+          "promptText": "decidir qué experimentos fallidos deben archivarse y quién puede consultar detalles sensibles de sus autores",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-333",
+          "name": "Adaptar un examen a la altura",
+          "subgenre": "arcane-academies",
+          "promptText": "evaluar el dominio de una alumna sin castigar el efecto físico de una terraza demasiado elevada",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-334",
+          "name": "No convertir la accesibilidad en espectáculo",
+          "subgenre": "arcane-academies",
+          "promptText": "revisar una lección de sombras para que sus recursos ayuden a debatir en vez de exhibir a quienes los necesitan",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-335",
+          "name": "Autoría de un ritmo mágico",
+          "subgenre": "arcane-academies",
+          "promptText": "determinar si una secuencia creada colectivamente puede satisfacer una graduación que exige una firma individual",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-336",
+          "name": "Apagar una lámpara indiscreta",
+          "subgenre": "arcane-academies",
+          "promptText": "proteger conversaciones privadas sin borrar las memorias que el farol ya guardó de personas que no dieron permiso",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-337",
+          "name": "Proteger manos de laboratorio",
+          "subgenre": "arcane-academies",
+          "promptText": "repartir túnicas bordadas y guantes según exposición real en lugar de rango académico",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-338",
+          "name": "Permitir corregir una respuesta",
+          "subgenre": "arcane-academies",
+          "promptText": "convencer al consejo de que consultar fuentes y revisar una conclusión demuestra aprendizaje y no fraude",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-339",
+          "name": "Dar crédito a las plantas colaboradoras",
+          "subgenre": "arcane-academies",
+          "promptText": "actualizar un informe para reconocer que los familiars vegetales modificaron voluntariamente las condiciones del ensayo",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "medieval-fantasy-motive-340",
+          "name": "Reconstruir un manual fragmentado",
+          "subgenre": "arcane-academies",
+          "promptText": "cotejar versiones contradictorias antes de que un aprendiz siga una instrucción incompleta",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}

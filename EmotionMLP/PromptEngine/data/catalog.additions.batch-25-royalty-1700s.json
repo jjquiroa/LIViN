@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "royalty-1700s",
+      "characters": [
+        {
+          "id": "royalty-1700s-char-341",
+          "name": "Dr. Élodie Marceau",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una química que repite un ensayo con instrumentos de tres talleres y publica también las discrepancias entre ellos",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-342",
+          "name": "Santiago de la Torre",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un agrimensor que coteja medidas de una acequia con los registros de quienes la limpian cada semana",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-343",
+          "name": "Fatima al-Rashid",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una médica que compara relatos de pacientes con notas clínicas y se niega a llamar cura a una mejoría breve",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-344",
+          "name": "Matthias Kroll",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un naturalista que devuelve muestras de un valle sagrado después de describirlas sin apropiarse de sus nombres locales",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-345",
+          "name": "Anne-Louise Perrin",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una mecánica que demuestra que una bomba falla por la aleación elegida y exige nombrar a quienes fabricaron cada pieza",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-346",
+          "name": "Yusuf Darwish",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un astrónomo que sincroniza observaciones de varios puertos y marca las noches nubladas en vez de descartarlas",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-347",
+          "name": "María del Pilar Castañeda",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "una maestra de anatomía que permite estudiar modelos sin obligar a sus alumnos a presenciar una disección pública",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-348",
+          "name": "Kojo Mensima",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "un piloto que corrige una tabla de corrientes y explica qué parte de su cálculo proviene de memoria oral",
+          "tags": [
+            "role:participant",
+            "tone:careful"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-349",
+          "name": "Jeanne Boulanger",
+          "subgenre": "print-culture",
+          "promptText": "una correctora que conserva galeradas de varias ediciones para mostrar cómo una frase cambió bajo presión del censor",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-350",
+          "name": "Baltasar Neri",
+          "subgenre": "print-culture",
+          "promptText": "un vendedor de pliegos que anuncia en voz alta qué partes de una noticia son rumor y cuáles vienen de una carta",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-351",
+          "name": "Amina de Sousa",
+          "subgenre": "print-culture",
+          "promptText": "una traductora que imprime términos sin equivalente en el margen para no imponer una falsa precisión",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-352",
+          "name": "Étienne Caron",
+          "subgenre": "print-culture",
+          "promptText": "un encuadernador que reutiliza cubiertas descartadas y mantiene los títulos originales legibles bajo la nueva edición",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-353",
+          "name": "Lucía Valcárcel",
+          "subgenre": "print-culture",
+          "promptText": "una editora que negocia una fe de erratas con autores y lectores antes de enviar otra tirada",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-354",
+          "name": "Oskar Lind",
+          "subgenre": "print-culture",
+          "promptText": "un grabador que exige poder revisar el pie de imagen antes de que una estampa viaje a otras cortes",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-char-355",
+          "name": "Rashida Nasser",
+          "subgenre": "print-culture",
+          "promptText": "una librera que organiza lecturas donde los compradores pueden cuestionar un tratado sin que el autor esté presente",
+          "tags": [
+            "role:participant",
+            "tone:principled"
+          ],
+          "requiredTags": [
+            "world:royalty-1700s"
+          ],
+          "excludedTags": []
+        }
+      ],
+      "locations": [
+        {
+          "id": "royalty-1700s-loc-341",
+          "name": "El laboratorio de resultados discrepantes",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una sala donde tres juegos de instrumentos producen medidas distintas y cada taller conserva su procedimiento",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-342",
+          "name": "La acequia de medidas semanales",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un canal donde agrimensores cotejan planos con registros de limpieza y variación estacional",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-343",
+          "name": "El pabellón de seguimiento clínico",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una clínica donde médicos anotan duración y límites de cada mejoría sin prometer curas",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-344",
+          "name": "El herbario de procedencia reconocida",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una galería donde muestras botánicas se describen junto a los nombres locales de quienes las conocen",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-345",
+          "name": "La fábrica de bombas abiertas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un taller donde se desmontan mecanismos y se identifica la aleación de cada pieza y su fabricante",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-346",
+          "name": "El observatorio de noches incompletas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una torre que conserva registros de cielos nublados para no presentar como continuo un conjunto parcial de datos",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-347",
+          "name": "El aula de anatomía con modelos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en una sala de enseñanza donde modelos articulados permiten estudiar sin convertir una disección en espectáculo",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-348",
+          "name": "El muelle de corrientes narradas",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "en un embarcadero donde pilotos comparan tablas con memoria oral y anotan la procedencia de cada cálculo",
+          "tags": [
+            "setting:scene",
+            "setting:clinic"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-349",
+          "name": "El archivo de galeradas censuradas",
+          "subgenre": "print-culture",
+          "promptText": "en una imprenta que guarda pruebas sucesivas para documentar cómo cambió un texto antes de su publicación",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-350",
+          "name": "El puesto de noticias distinguidas",
+          "subgenre": "print-culture",
+          "promptText": "en una plaza donde vendedores separan rumores de cartas verificadas mediante marcas tipográficas comprensibles",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-351",
+          "name": "La imprenta de términos intraducibles",
+          "subgenre": "print-culture",
+          "promptText": "en un taller cuyas ediciones reservan márgenes para palabras que una sola traducción deformaría",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-352",
+          "name": "El encuadernadero de cubiertas reusadas",
+          "subgenre": "print-culture",
+          "promptText": "en un obrador que conserva títulos viejos bajo nuevas tapas y registra cada edición recuperada",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-353",
+          "name": "La mesa de fe de erratas",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde impresores, escritores y lectores revisan correcciones antes de reimprimir un tratado",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-354",
+          "name": "El gabinete de pies de imagen",
+          "subgenre": "print-culture",
+          "promptText": "en un taller de grabado donde autores de estampas pueden corregir descripciones antes de que circulen",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-loc-355",
+          "name": "La sala de lectura sin autor",
+          "subgenre": "print-culture",
+          "promptText": "en una librería donde el público discute obras en ausencia de sus autores y anota objeciones para futuras ediciones",
+          "tags": [
+            "setting:scene",
+            "setting:workshop"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ],
+      "motives": [
+        {
+          "id": "royalty-1700s-motive-341",
+          "name": "Publicar diferencias entre instrumentos",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "repetir un ensayo sin ocultar qué talleres midieron distinto y determinar qué conclusión soportan los datos",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-342",
+          "name": "Corregir el plano con quienes limpian",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "incorporar observaciones semanales de trabajadores a una medición oficial que no contempla variaciones del canal",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-343",
+          "name": "No llamar cura a una mejoría breve",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "explicar a una familia los límites de un tratamiento y decidir qué seguimiento hace falta para evaluar su efecto",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-344",
+          "name": "Devolver una muestra al valle",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "describir una planta sin apropiarse de su nombre ni sacar de su territorio una colección que sus custodios no autorizaron",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-345",
+          "name": "Nombrar a quienes fabricaron la bomba",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "vincular una falla al material y al proceso de producción sin dejar que el inventor de la corte borre el trabajo del taller",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-346",
+          "name": "Conservar las noches sin observación",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "mostrar por qué los datos faltantes importan al calcular una trayectoria celeste en vez de interpolarlos como certeza",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-347",
+          "name": "Enseñar anatomía sin espectáculo",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "revisar una clase para que el aprendizaje no dependa de asistir a una disección pública",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-348",
+          "name": "Distinguir memoria y cálculo en la tabla",
+          "subgenre": "scientific-enlightenment",
+          "promptText": "integrar experiencia de pilotos con medidas instrumentales y dejar claro qué parte puede comprobarse",
+          "tags": [
+            "motive:dialogue",
+            "tone:careful"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-349",
+          "name": "Seguir las huellas del censor",
+          "subgenre": "print-culture",
+          "promptText": "comparar galeradas para decidir qué cambios deben acompañar a la edición pública",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-350",
+          "name": "Separar rumor de carta en la plaza",
+          "subgenre": "print-culture",
+          "promptText": "establecer señales tipográficas para que los compradores sepan qué noticia tiene fuente verificable",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-351",
+          "name": "Dejar visibles las palabras sin traducción",
+          "subgenre": "print-culture",
+          "promptText": "publicar un término con sus matices en lugar de forzar una equivalencia que cambie el sentido de un tratado",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-352",
+          "name": "Rescatar un título bajo la cubierta",
+          "subgenre": "print-culture",
+          "promptText": "conservar procedencia y autoría cuando una edición reutiliza materiales de libros descartados",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-353",
+          "name": "Corregir antes de imprimir otra tirada",
+          "subgenre": "print-culture",
+          "promptText": "reunir errores detectados por lectores y acordar una fe de erratas sin culpar a una sola persona",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-354",
+          "name": "Aprobar el pie de imagen con quien grabó",
+          "subgenre": "print-culture",
+          "promptText": "evitar que una estampa circule con una descripción que contradiga la intención o el registro de su creador",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        },
+        {
+          "id": "royalty-1700s-motive-355",
+          "name": "Discutir un libro sin la autoridad presente",
+          "subgenre": "print-culture",
+          "promptText": "proteger un debate franco y recoger objeciones útiles para una edición futura",
+          "tags": [
+            "motive:dialogue",
+            "tone:principled"
+          ],
+          "requiredTags": [],
+          "excludedTags": []
+        }
+      ]
+    }
+  ],
+  "dynamics": []
+}
