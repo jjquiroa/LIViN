@@ -15,10 +15,9 @@ public enum LlmPhase
     Curation
 }
 
-/// <summary>HTTP client for the OpenAI-compatible vLLM /v1/chat/completions endpoint.</summary>
 public sealed class VllmChatClient(
     IHttpClientFactory httpClientFactory,
-    IOptions<VllmOptions> vllmOptions,
+    IOptions<VllmOptions> options,
     RuntimeProfile profile,
     ILogger<VllmChatClient> logger)
 {
@@ -31,24 +30,17 @@ public sealed class VllmChatClient(
         CancellationToken cancellationToken)
     {
         VllmPhaseOptions phaseOptions = phase == LlmPhase.Translation
-            ? vllmOptions.Value.Translation
-            : vllmOptions.Value.Curation;
-        string baseUrl = phase == LlmPhase.Translation
-            ? profile.TranslationBaseUrl
-            : profile.CurationBaseUrl;
-        if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri) ||
+            ? options.Value.Translation
+            : options.Value.Curation;
+        if (!Uri.TryCreate(phaseOptions.BaseUrl, UriKind.Absolute, out Uri? baseUri) ||
             (baseUri.Scheme != Uri.UriSchemeHttp && baseUri.Scheme != Uri.UriSchemeHttps))
-            throw new InvalidOperationException($"Invalid vLLM endpoint for {phase}: '{baseUrl}'.");
+            throw new InvalidOperationException($"Invalid vLLM BaseUrl for {phase}: '{phaseOptions.BaseUrl}'.");
 
-        var endpoint = new Uri(baseUri.ToString().TrimEnd('/') + "/chat/completions", UriKind.Absolute);
+        Uri endpoint = new(baseUri.ToString().TrimEnd('/') + "/chat/completions", UriKind.Absolute);
         var payload = new ChatCompletionRequest
         {
             Model = phaseOptions.Model,
-            Messages =
-            [
-                new ChatMessage("system", systemPrompt),
-                new ChatMessage("user", userPrompt)
-            ],
+            Messages = [new ChatMessage("system", systemPrompt), new ChatMessage("user", userPrompt)],
             Temperature = phaseOptions.Temperature,
             MaxTokens = phaseOptions.MaxTokens,
             Stream = false,
@@ -56,13 +48,13 @@ public sealed class VllmChatClient(
         };
 
         using HttpClient client = httpClientFactory.CreateClient("vllm");
-        int totalAttempts = Math.Max(1, profile.MaxRetries + 1);
+        int attempts = Math.Max(1, profile.MaxRetries + 1);
 
-        for (int attempt = 1; attempt <= totalAttempts; attempt++)
+        for (int attempt = 1; attempt <= attempts; attempt++)
         {
             cancellationToken.ThrowIfCancellationRequested();
-            using var timeoutSource = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-            timeoutSource.CancelAfter(TimeSpan.FromSeconds(profile.RequestTimeoutSeconds));
+            using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeout.CancelAfter(TimeSpan.FromSeconds(profile.RequestTimeoutSeconds));
 
             using var request = new HttpRequestMessage(HttpMethod.Post, endpoint)
             {
@@ -74,55 +66,43 @@ public sealed class VllmChatClient(
             try
             {
                 using HttpResponseMessage response = await client.SendAsync(
-                    request, HttpCompletionOption.ResponseHeadersRead, timeoutSource.Token);
-
-                if (IsTransient(response.StatusCode) && attempt < totalAttempts)
+                    request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
+                if (IsTransient(response.StatusCode) && attempt < attempts)
                 {
-                    TimeSpan delay = GetRetryDelay(response, attempt);
-                    logger.LogWarning("vLLM {Phase} returned HTTP {StatusCode}; retry {Attempt}/{Total} in {DelaySeconds:F1}s.",
-                        phase, (int)response.StatusCode, attempt, totalAttempts, delay.TotalSeconds);
+                    TimeSpan delay = RetryDelay(response, attempt);
+                    logger.LogWarning("vLLM {Phase} returned HTTP {Status}; retry {Attempt}/{Total} after {Delay:F1}s.",
+                        phase, (int)response.StatusCode, attempt, attempts, delay.TotalSeconds);
                     await Task.Delay(delay, cancellationToken);
                     continue;
                 }
 
-                string responseBody = await response.Content.ReadAsStringAsync(timeoutSource.Token);
+                string body = await response.Content.ReadAsStringAsync(timeout.Token);
                 if (!response.IsSuccessStatusCode)
                 {
-                    string excerpt = responseBody.Length > 1800 ? responseBody[..1800] : responseBody;
+                    string excerpt = body.Length > 1800 ? body[..1800] : body;
                     throw new HttpRequestException(
                         $"vLLM {phase} failed with HTTP {(int)response.StatusCode} ({response.ReasonPhrase}). Body: {excerpt}",
-                        null,
-                        response.StatusCode);
+                        null, response.StatusCode);
                 }
 
-                ChatCompletionResponse? result;
-                try
-                {
-                    result = JsonSerializer.Deserialize<ChatCompletionResponse>(responseBody, JsonOptions);
-                }
-                catch (JsonException exception)
-                {
-                    throw new InvalidDataException("vLLM returned a malformed Chat Completions response.", exception);
-                }
-
+                ChatCompletionResponse? result = JsonSerializer.Deserialize<ChatCompletionResponse>(body, JsonOptions);
                 string? content = result?.Choices?.FirstOrDefault()?.Message?.Content;
                 if (string.IsNullOrWhiteSpace(content))
-                    throw new InvalidDataException($"vLLM {phase} returned an empty message content.");
-
+                    throw new InvalidDataException($"vLLM {phase} returned an empty message.");
                 return content.Trim();
             }
-            catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested && attempt < totalAttempts)
+            catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested && attempt < attempts)
             {
                 TimeSpan delay = Backoff(attempt);
-                logger.LogWarning("vLLM {Phase} timed out; retry {Attempt}/{Total} in {DelaySeconds:F1}s.",
-                    phase, attempt, totalAttempts, delay.TotalSeconds);
+                logger.LogWarning("vLLM {Phase} request timed out; retry {Attempt}/{Total} after {Delay:F1}s.",
+                    phase, attempt, attempts, delay.TotalSeconds);
                 await Task.Delay(delay, cancellationToken);
             }
-            catch (HttpRequestException exception) when (IsTransient(exception.StatusCode) && attempt < totalAttempts)
+            catch (HttpRequestException exception) when (IsTransient(exception.StatusCode) && attempt < attempts)
             {
                 TimeSpan delay = Backoff(attempt);
-                logger.LogWarning(exception, "Transient vLLM {Phase} network error; retry {Attempt}/{Total} in {DelaySeconds:F1}s.",
-                    phase, attempt, totalAttempts, delay.TotalSeconds);
+                logger.LogWarning(exception, "Transient vLLM {Phase} error; retry {Attempt}/{Total} after {Delay:F1}s.",
+                    phase, attempt, attempts, delay.TotalSeconds);
                 await Task.Delay(delay, cancellationToken);
             }
         }
@@ -130,29 +110,22 @@ public sealed class VllmChatClient(
         throw new InvalidOperationException($"vLLM {phase} exhausted its retry budget.");
     }
 
-    private static bool IsTransient(HttpStatusCode? statusCode) =>
-        !statusCode.HasValue ||
-        statusCode.Value == HttpStatusCode.RequestTimeout ||
-        (int)statusCode.Value >= 500 ||
-        statusCode.Value == (HttpStatusCode)429;
+    private static bool IsTransient(HttpStatusCode? status) =>
+        !status.HasValue || status == HttpStatusCode.RequestTimeout || status == (HttpStatusCode)429 || (int)status.Value >= 500;
 
-    private static TimeSpan GetRetryDelay(HttpResponseMessage response, int attempt)
+    private static TimeSpan RetryDelay(HttpResponseMessage response, int attempt)
     {
         if (response.Headers.RetryAfter?.Delta is TimeSpan delta)
-            return ClampDelay(delta);
+            return Clamp(delta);
         if (response.Headers.RetryAfter?.Date is DateTimeOffset date)
-            return ClampDelay(date - DateTimeOffset.UtcNow);
+            return Clamp(date - DateTimeOffset.UtcNow);
         return Backoff(attempt);
     }
 
-    private static TimeSpan Backoff(int attempt)
-    {
-        double seconds = Math.Min(60, Math.Pow(2, Math.Min(attempt, 6)) + Random.Shared.NextDouble());
-        return TimeSpan.FromSeconds(seconds);
-    }
+    private static TimeSpan Backoff(int attempt) =>
+        TimeSpan.FromSeconds(Math.Min(60, Math.Pow(2, Math.Min(attempt, 6)) + Random.Shared.NextDouble()));
 
-    private static TimeSpan ClampDelay(TimeSpan delay) =>
-        TimeSpan.FromSeconds(Math.Clamp(delay.TotalSeconds, 1, 120));
+    private static TimeSpan Clamp(TimeSpan delay) => TimeSpan.FromSeconds(Math.Clamp(delay.TotalSeconds, 1, 120));
 
     private sealed record ChatCompletionRequest
     {
@@ -161,25 +134,23 @@ public sealed class VllmChatClient(
         [JsonPropertyName("temperature")] public double Temperature { get; init; }
         [JsonPropertyName("max_tokens")] public int MaxTokens { get; init; }
         [JsonPropertyName("stream")] public bool Stream { get; init; }
-        [JsonPropertyName("response_format")] [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public ResponseFormat? ResponseFormat { get; init; }
+        [JsonPropertyName("response_format")]
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+        public ResponseFormat? ResponseFormat { get; init; }
     }
 
     private sealed record ChatMessage(
         [property: JsonPropertyName("role")] string Role,
         [property: JsonPropertyName("content")] string Content);
-
     private sealed record ResponseFormat([property: JsonPropertyName("type")] string Type);
-
     private sealed record ChatCompletionResponse
     {
         [JsonPropertyName("choices")] public List<ChatChoice>? Choices { get; init; }
     }
-
     private sealed record ChatChoice
     {
         [JsonPropertyName("message")] public ChatMessageResponse? Message { get; init; }
     }
-
     private sealed record ChatMessageResponse
     {
         [JsonPropertyName("content")] public string? Content { get; init; }

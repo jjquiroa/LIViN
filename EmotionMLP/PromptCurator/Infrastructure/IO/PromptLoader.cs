@@ -1,18 +1,18 @@
-using Microsoft.Extensions.Options;
 using Microsoft.Extensions.Logging;
+using Microsoft.Extensions.Options;
 using PromptCurator.Configuration;
 
 namespace PromptCurator.Infrastructure.IO;
 
 public sealed class PromptLoader(IOptions<PromptsOptions> options, ILogger<PromptLoader> logger)
 {
-    public async Task<string> LoadTranslationAsync(CancellationToken cancellationToken) =>
-        await LoadAsync(options.Value.TranslationPath, cancellationToken);
+    public Task<string> LoadTranslationAsync(CancellationToken cancellationToken) =>
+        LoadAsync(options.Value.TranslationPath, cancellationToken);
 
     public async Task<string> LoadCurationAsync(CancellationToken cancellationToken)
     {
         string prompt = await LoadAsync(options.Value.CurationPath, cancellationToken);
-        var p = options.Value.Parameters;
+        CurationParameters p = options.Value.Parameters;
         return prompt
             .Replace("{WORLD_LOGIC}", p.WorldLogic, StringComparison.Ordinal)
             .Replace("{BRIDGE_FAMILY}", p.BridgeFamily, StringComparison.Ordinal)
@@ -31,8 +31,6 @@ public sealed class PromptLoader(IOptions<PromptsOptions> options, ILogger<Promp
             throw new FileNotFoundException($"Prompt file not found: '{configuredPath}'.", path);
 
         string content = await File.ReadAllTextAsync(path, cancellationToken);
-        // The source files supplied with the prototype begin with a model-selection metadata line.
-        // Model selection belongs to Vllm options, so it is not sent as part of the system prompt.
         string firstLine = content.Split('\n', 2)[0].Trim();
         if (firstLine.StartsWith("Model:", StringComparison.OrdinalIgnoreCase))
         {
@@ -40,7 +38,7 @@ public sealed class PromptLoader(IOptions<PromptsOptions> options, ILogger<Promp
             content = firstNewLine >= 0 ? content[(firstNewLine + 1)..] : string.Empty;
         }
 
-        logger.LogInformation("Loaded prompt {PromptPath} ({CharacterCount:N0} chars)", path, content.Length);
+        logger.LogInformation("Loaded prompt {PromptFile}; characters={Characters:N0}.", Path.GetFileName(path), content.Length);
         return content.Trim();
     }
 
@@ -49,10 +47,10 @@ public sealed class PromptLoader(IOptions<PromptsOptions> options, ILogger<Promp
         if (Path.IsPathRooted(path))
             return path;
 
-        string current = Path.GetFullPath(path, Directory.GetCurrentDirectory());
-        if (File.Exists(current))
-            return current;
+        string applicationPath = Path.GetFullPath(path, AppContext.BaseDirectory);
+        if (File.Exists(applicationPath))
+            return applicationPath;
 
-        return Path.GetFullPath(path, AppContext.BaseDirectory);
+        return Path.GetFullPath(path, Directory.GetCurrentDirectory());
     }
 }

@@ -1,192 +1,307 @@
 # PromptCurator (.NET 10)
 
-Worker/CLI para descargar, traducir y curar JSONL grande con dos servidores vLLM OpenAI-compatible. Está pensado para ejecución por fases y reanudación después de interrupciones.
+Worker CLI multiplataforma para traducir y curar un JSONL grande utilizando dos endpoints vLLM compatibles con OpenAI. Hugging Face es el almacenamiento persistente y la fuente de verdad de los checkpoints. El equipo que ejecuta el worker solo conserva artefactos temporales durante el comando actual.
 
-## 1. Arquitectura
+## Qué cambió
+
+- Ya no existe el comando independiente `download`.
+- Ya no existe el comando independiente `upload`.
+- `translate` lee el JSONL original directamente desde Hugging Face mediante streaming HTTP. No guarda una copia completa local.
+- `curate` lee los shards traducidos directamente desde Hugging Face. Tampoco guarda una copia local persistente del intermedio.
+- Cada checkpoint es un fragmento JSONL y su manifiesto publicados en **un único commit** de Hugging Face.
+- SQLite, rutas de Kaggle, secretos de Kaggle y estado local persistente fueron eliminados.
+- El token se obtiene de `HF_TOKEN`; `--token` es el fallback.
+- Los fragmentos locales de salida, archivos temporales y cachés auxiliares viven en un workspace aleatorio del directorio temporal del sistema. Se eliminan al terminar. Si el proceso termina abruptamente, una ejecución posterior elimina los workspaces abandonados cuando puede adquirir su lease exclusivo.
+- `--hardware` configura concurrencia; la validación también comprueba que el runtime Python actual exponga CUDA o XLA cuando el perfil lo exige, y que el endpoint vLLM anuncie el modelo esperado.
+
+## Arquitectura
 
 ```text
 PromptCurator/
-├── Program.cs                         # CLI System.CommandLine + Generic Host
+├── Program.cs
+├── appsettings.json
 ├── PromptCurator.csproj
-├── appsettings.json                  # dataset, prompts, endpoints y perfiles
+├── requirements.txt
 ├── Prompts/
-│   ├── translation_prompt_data.txt   # prompt original suministrado
-│   └── curation_prompt_data.txt      # prompt original suministrado
-├── Configuration/                    # Options + perfiles de hardware
-├── Domain/                           # RawPrompt, TranslatedPrompt, CuratedPrompt
+│   ├── translation_prompt_data.txt
+│   └── curation_prompt_data.txt
+├── Configuration/
+├── Domain/
 ├── Application/
-│   ├── PipelineService.cs            # orquestación de fases
-│   ├── PromptTranslationService.cs
-│   ├── PromptCurationService.cs      # valida bridge/reconstructed
-│   └── UploadCoordinator.cs          # commits periódicos y shards ordenados
+│   ├── PipelineService.cs
+│   ├── RunIdentity.cs
+│   └── CheckpointCoordinator.cs
 └── Infrastructure/
-    ├── Checkpoints/CheckpointStore.cs # SQLite WAL + escritor por lotes
-    ├── HuggingFace/                  # streaming download, secretos y hf upload
-    ├── IO/                           # JSONL streaming, paths y prompt loader
-    └── LLM/VllmChatClient.cs         # /v1/chat/completions + retries
+    ├── Hardware/
+    ├── HuggingFace/
+    │   ├── HuggingFaceHubClient.cs
+    │   ├── RemoteCheckpointStore.cs
+    │   ├── HuggingFaceTokenProvider.cs
+    │   └── hf_worker.py
+    ├── IO/
+    │   ├── JsonlStreamReader.cs
+    │   ├── TemporaryWorkspace.cs
+    │   └── PromptLoader.cs
+    └── LLM/
 ```
 
-### Checkpoint y consistencia
+### Repositorio remoto
 
-- SQLite (`stage_results`) es la fuente de verdad. La clave de cada fila es `(run_id, stage, source_line)`; se usa la línea física del JSONL, no `id`, porque el dataset puede tener IDs duplicados o vacíos.
-- El resultado JSON y su marca de finalización se escriben en la misma transacción SQLite. Una fila no se considera completa antes del `COMMIT`.
-- Un canal acotado y un único escritor SQLite agrupan múltiples resultados en una transacción, evitando que todas las llamadas concurrentes compitan por el lock de escritura. SQLite usa WAL + `synchronous=FULL` para priorizar la durabilidad de los commits.
-- Los JSONL `translated` y `curated` son exportaciones derivadas. Al terminar cada fase se reconstruyen desde SQLite en un archivo temporal y se reemplazan atómicamente. Por eso no existe la ventana típica de `append + checkpoint` que duplica filas si el proceso muere después del append y antes del marcador.
-- Las fases `translate` y `curate` cargan los índices completados y saltan las filas persistidas.
+Con la configuración predeterminada, los archivos persistentes quedan organizados así:
 
-### Subida periódica
+```text
+EmotionMLPCorpus/
+├── data/
+│   └── prompt_raw.jsonl
+├── data_translated/
+│   └── <translation-run-id>/
+│       ├── part-000001.jsonl
+│       ├── part-000002.jsonl
+│       └── ...
+├── data_cleaned/
+│   └── <curation-run-id>/
+│       ├── part-000001.jsonl
+│       ├── part-000002.jsonl
+│       └── ...
+└── .promptcurator/v1/
+    ├── translate/<translation-run-id>/manifest.json
+    └── curate/<curation-run-id>/manifest.json
+```
 
-`curate` llama al coordinador de publicación conforme se guardan resultados. Cuando se alcanza `UploadEveryRecords` o vence `UploadIntervalMinutes`, se publica el prefijo curado contiguo. Los shards se escriben como `data_cleaned/part-00001.jsonl`, `part-00002.jsonl`, etc. Los ensayos limitados se aíslan en `data_cleaned/test-limit-500/`.
+Las rutas y los nombres de carpetas se pueden cambiar desde `Dataset` en `appsettings.json`. Los IDs son fingerprints SHA-256, no dependen de Kaggle, Colab, Lightning, concurrencia, perfil de hardware ni presupuesto de tiempo.
 
-Cada shard tiene un tamaño objetivo `UploadShardRecords` (25.000 por defecto). Se usa un commit por shard para limitar el coste de repetir una subida, evitar re-subir el archivo monolítico de varios GB y mantener los commits en una frecuencia moderada. El `hf upload` oficial utiliza el mecanismo de subida del Hub (incluidos archivos grandes LFS/Xet) y crea el commit. La aplicación marca el shard como publicado en SQLite solamente después de que el proceso `hf` termina con código 0. Si Kaggle cae entre el commit remoto y el marcador SQLite, el mismo shard determinista se vuelve a subir al reanudar; el destino es el mismo y su contenido es idéntico.
+### Identidad de las ejecuciones
 
-La publicación conserva el orden original: si una inferencia temprana está retrasada, los resultados posteriores esperan a que el hueco se complete antes de formar el siguiente shard.
+La ejecución de traducción se identifica usando el repositorio, la ruta, el blob inmutable del JSONL, el modelo, `ModelRevision` opcional, el hash del prompt, temperatura, máximo de tokens, formato de respuesta y límite de registros.
 
-## 2. Requisitos externos
+La ejecución de curación se identifica usando el ID de la traducción de entrada, modelo, `ModelRevision` opcional, hash del prompt de curación ya parametrizado, opciones de generación, cantidad máxima de reparaciones y límite. Cuando el servidor sirve pesos diferentes bajo el mismo alias de modelo, configura `ModelRevision` con un identificador inmutable para no reutilizar resultados de otra versión.
+
+Por tanto:
+
+- Cambiar de GPU a TPU no crea otra ejecución.
+- Cambiar la concurrencia no crea otra ejecución.
+- Cambiar el límite de runtime no crea otra ejecución.
+- Cambiar el JSONL de origen, modelo o prompt sí crea otra ejecución.
+- `--limit 500` y la ejecución completa tienen checkpoints separados.
+
+### Garantías del checkpoint
+
+1. Cada shard tiene un nombre determinista, un rango de líneas de origen, cantidad de registros, tamaño y SHA-256.
+2. Los resultados se publican en orden de `sourceLine`.
+3. Un shard y el manifiesto que avanza el cursor se incluyen en el mismo commit del Hub.
+4. El commit utiliza `parent_commit`. Si el branch remoto cambió desde que se leyó, el commit no debe sobrescribir la actualización concurrente.
+5. Antes de reintentar una publicación cuyo resultado de red sea incierto, el worker vuelve a leer el manifiesto remoto.
+6. El manifiesto valida que sus cursores, cantidad de registros y ledger de shards coincidan.
+7. La traducción conserva `NextSourceByteOffset`; al reanudar, solicita HTTP Range desde ese byte exacto del archivo original, fijado a una revisión de Git inmutable.
+8. La curación vuelve a leer los shards de traducción necesarios y omite `sourceLine` ya confirmados.
+
+La garantía es *at-least-once* para inferencias que todavía no se han confirmado y *exactly-once* para los resultados visibles en el ledger remoto: una llamada al modelo puede repetirse si el proceso cae antes del commit, pero el resultado persistido no se duplica ni se salta el cursor.
+
+No ejecutes dos workers diferentes simultáneamente sobre el mismo stage y run ID esperando que compartan el procesamiento. `parent_commit` y las comprobaciones del manifiesto protegen el estado remoto; ante una carrera, uno de los workers se detiene y debe volver a iniciarse desde el último cursor remoto.
+
+## Requisitos
 
 1. .NET SDK 10.
-2. Dos servidores vLLM accesibles desde el worker, compatibles con `POST /v1/chat/completions`.
-3. CLI oficial de Hugging Face (`hf`), que se instala con:
+2. Python 3.10 o posterior.
+3. Dependencias Python:
 
    ```bash
-   python -m pip install --upgrade huggingface_hub
-   hf --version
+   python -m pip install -r requirements.txt
    ```
 
-4. Un token de Hugging Face con permiso de lectura al dataset privado y permiso de escritura al repositorio de destino.
+4. Un token de Hugging Face con permiso de lectura y escritura sobre el repositorio de dataset.
+5. Los dos servidores vLLM ya iniciados y accesibles desde el worker, con endpoints `GET /v1/models` y `POST /v1/chat/completions`.
+6. Un runtime acelerado para los perfiles `gpu` y `tpu`: PyTorch con CUDA para GPU, o PyTorch/XLA para TPU.
 
-La aplicación no inicia vLLM ni instala modelos en el dispositivo de Kaggle. Los endpoints de `appsettings.json` deben apuntar a los servidores que ya estén ejecutándose.
+La aplicación **no inicia vLLM ni instala los modelos**. Los endpoints y modelos configurados deben estar disponibles antes de ejecutar las fases.
 
-## 3. Configuración
+### Hardware y endpoints remotos
 
-Edita `appsettings.json`:
+El validador `gpu`/`tpu` comprueba el dispositivo visible para el Python que ejecuta `hf_worker.py`. El validador vLLM comprueba por separado que el endpoint anuncia el modelo configurado.
 
-- `Dataset`: ruta remota, rutas locales y base de datos SQLite.
-- `HuggingFace`: repositorio destino, tipo, revisión, nombre del secreto de Kaggle y ejecutable `hf`.
-- `Vllm:Translation`: modelo y endpoint del traductor.
-- `Vllm:Curation`: modelo y endpoint del curador.
-- `Hardware:Profiles`: concurrencia, batch del escritor SQLite, timeouts, reintentos y endpoints por perfil.
-- `Pipeline`: umbral de publicación, intervalo temporal y tamaño de shard.
+Si el servidor vLLM está en otra máquina, el dispositivo del worker no demuestra qué acelerador usa el servidor remoto. En ese caso, configura `RequiresAccelerator` según tu entorno de ejecución y utiliza un endpoint de inferencia cuya infraestructura ya hayas validado. Los endpoints OpenAI-compatible estándar no exponen un campo universal y fiable para certificar el modelo físico de GPU/TPU remoto.
 
-Los modelos predeterminados corresponden a los indicados en los archivos suministrados:
+## Configuración
 
-- Traducción: `OBLITERATUS/qwen3.8-8b-abliterated`.
-- Curación: `OBLITERATUS/qwen4-35b-a3b-abliterated`.
+Edita `appsettings.json`.
 
-Los valores `8000` y `8001` son ejemplos locales. En Kaggle normalmente habrá que reemplazarlos por las URL/IP accesibles del servidor vLLM. Si ambos modelos se sirven desde el mismo servidor, se puede poner el mismo `BaseUrl` en ambas fases y configurar `--served-model-name` para que coincida con el `Model` de cada fase.
+### Dataset y Hugging Face
 
-### Perfiles
-
-- `cpu`: concurrencia pequeña y `AllowCuration=false`; permite descargar y traducir, pero bloquea `curate` y `run-all` antes de empezar. Cambia esto únicamente si deliberadamente deseas ejecutar el modelo de curación en una infraestructura CPU compatible.
-- `gpu`: concurrencia moderada para un servidor GPU.
-- `tpu`: concurrencia mayor como punto de partida para un vLLM instalado con backend TPU.
-
-Los números no representan la memoria disponible ni garantizan que un modelo de 35B quepa en una T4/P100. Son límites del worker .NET. El tamaño real del modelo, la cuantización, el KV cache y la capacidad del servidor deben validarse en el host de inferencia. El backend TPU también debe existir en el servidor; seleccionar `--hardware tpu` solo ajusta concurrencia, timeout y endpoints del cliente.
-
-`BatchSize` de cada perfil es el máximo de resultados agrupados en una transacción SQLite. No es un batch enviado por HTTP: las solicitudes de chat se envían concurrentemente y vLLM se ocupa del continuous batching del lado del servidor.
-
-## 4. Secretos de Hugging Face
-
-### Kaggle
-
-1. En Kaggle, crea un secreto llamado `HF_TOKEN` (o el nombre que pongas en `HuggingFace:KaggleSecretName`).
-2. Adjunta el secreto al notebook.
-3. Mantén `UseKaggleSecrets=true`.
-
-El proveedor invoca brevemente `python` y lee el valor mediante `kaggle_secrets.UserSecretsClient`. El token no se imprime ni se guarda en `appsettings.json`. Para `hf upload`, se transmite a la variable `HF_TOKEN` del proceso hijo solamente; no se incluye en argumentos ni en los logs del worker.
-
-### Desarrollo local
-
-```bash
-dotnet user-secrets set "HuggingFace:Token" "hf_..."
+```json
+{
+  "Dataset": {
+    "RepoId": "superwarrior-2467/EmotionMLPCorpus",
+    "FilePathInRepo": "data/prompt_raw.jsonl",
+    "Revision": "main",
+    "TranslationOutputRoot": "data_translated",
+    "CurationOutputRoot": "data_cleaned",
+    "CheckpointRoot": ".promptcurator/v1",
+    "TemporaryDirectory": ""
+  },
+  "HuggingFace": {
+    "RepoId": "superwarrior-2467/EmotionMLPCorpus",
+    "Revision": "main",
+    "RepoType": "dataset",
+    "PythonExecutable": "python",
+    "WorkerScript": "Infrastructure/HuggingFace/hf_worker.py",
+    "CommitRetries": 5
+  }
+}
 ```
 
-Asegúrate de ejecutar con `DOTNET_ENVIRONMENT=Development` para que Generic Host cargue User Secrets. También se puede suministrar el valor desde un proveedor de configuración seguro usando la clave `HuggingFace:Token`.
+`Dataset:Revision` es la revisión de la fuente de entrada; puede ser una rama o SHA. El archivo se resuelve a un blob ID y a una revisión exacta antes de comenzar. `HuggingFace:Revision` es el branch de escritura, normalmente `main`, y debe ser modificable por el token.
 
-## 5. Ejecución
+`Dataset:RepoId` y `HuggingFace:RepoId` deben ser iguales. El programa valida esta condición.
 
-Desde el directorio del proyecto:
+### Endpoints vLLM
+
+Los valores predeterminados son ejemplos:
+
+- Traducción: `http://127.0.0.1:8000/v1`, modelo `OBLITERATUS/qwen3.8-8b-abliterated`.
+- Curación: `http://127.0.0.1:8001/v1`, modelo `OBLITERATUS/qwen4-35b-a3b-abliterated`.
+
+Actualiza `BaseUrl`, `Model`, `ApiKey`, `Temperature`, `MaxTokens` y `UseJsonResponseFormat`. El perfil seleccionado determina las concurrencias y timeouts por solicitud.
+
+### Parámetros de checkpoint
+
+| Opción | Predeterminado | Función |
+|---|---:|---|
+| `CheckpointEveryRecords` | 2.500 | Cantidad objetivo por ventana de procesamiento. |
+| `CheckpointIntervalMinutes` | 10 | Permite publicar una ventana parcial cuando el lector tarda en reunir suficientes registros. |
+| `MaxShardBytes` | 256 MiB | Tamaño máximo de un fragmento JSONL remoto. |
+| `MaxOutputRepairAttempts` | 2 | Reparaciones permitidas de JSON inválido en curación. |
+| `MaxRuntimeMinutes` | 0 | Presupuesto por comando; 0 significa sin límite configurado. |
+
+Cada ventana de procesamiento se publica en uno o varios shards acotados por registros y bytes. Un presupuesto de tiempo es *soft*: termina la ventana actual, publica lo que se haya completado y se detiene en un checkpoint. Una interrupción abrupta puede hacer que se repitan inferencias de la ventana no publicada, pero nunca se adelanta el manifiesto.
+
+## Autenticación
+
+Primero se consulta `HF_TOKEN`. Si no existe, se utiliza `--token`.
+
+Linux/macOS:
 
 ```bash
+export HF_TOKEN="hf_..."
+```
+
+En notebooks o studios, guarda `HF_TOKEN` en el mecanismo de secretos de la plataforma y expórtalo como variable de entorno antes de ejecutar .NET.
+
+También existe el fallback solicitado en CLI:
+
+```bash
+dotnet run -c Release -- translate --token "hf_..." --hardware gpu
+```
+
+La variable de entorno es preferible: pasar el token directamente en la línea de comandos puede dejarlo visible en el historial del shell o en la lista de argumentos del proceso. El worker Python lo recibe por `HF_TOKEN`, nunca como argumento.
+
+El token no se serializa, no se almacena en los manifests y no se imprime en logs.
+
+## Preparar un runtime nuevo
+
+La aplicación no necesita que la ejecución anterior conserve archivos. Cada nueva sesión solo debe instalar el runtime y configurar el token:
+
+```bash
+python -m pip install -r requirements.txt
+
+# Solo si el entorno no incluye .NET 10:
+curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh
+bash /tmp/dotnet-install.sh --channel 10.0 --install-dir "$HOME/.dotnet"
+export PATH="$HOME/.dotnet:$PATH"
+
+dotnet --info
+```
+
+En Google Colab, una forma de cargar el secreto guardado en Colab Secrets es:
+
+```python
+from google.colab import userdata
+import os
+os.environ["HF_TOKEN"] = userdata.get("HF_TOKEN")
+```
+
+En Lightning Studios, configura `HF_TOKEN` como variable/secreto del entorno antes de iniciar el proceso. En otras plataformas, basta con exportar la misma variable. Los perfiles `gpu`/`tpu` requieren que el runtime incluya PyTorch con CUDA o PyTorch/XLA, respectivamente; no se instala ni se selecciona el acelerador desde la aplicación.
+
+## Ejecución
+
+Desde el directorio del proyecto, instala los requisitos Python y compila .NET:
+
+```bash
+python -m pip install -r requirements.txt
 dotnet restore
 dotnet build -c Release
 ```
 
-Comandos por fase:
+Traducir:
 
 ```bash
-# Descarga streaming con reanudación HTTP Range/ETag
-dotnet run -c Release -- download --hardware gpu
-
-# Traducción; salta source_line ya guardados en SQLite
 dotnet run -c Release -- translate --hardware gpu
+```
 
-# Curación + commits periódicos a data_cleaned/part-xxxxx.jsonl
+Curar:
+
+```bash
 dotnet run -c Release -- curate --hardware gpu
+```
 
-# Publica cualquier shard contiguo pendiente
-dotnet run -c Release -- upload --hardware gpu
+Pipeline completo:
 
-# Pipeline completo
+```bash
 dotnet run -c Release -- run-all --hardware gpu
 ```
 
-### Test de 500 registros
-
-`--test` equivale a `--limit 500`. Descarga únicamente los primeros 500 registros no vacíos del JSONL remoto, y ejecuta ambas fases y la subida sobre ese subconjunto. El test usa sus propios archivos, clave de ejecución SQLite y carpeta remota:
+Prueba de 500 registros:
 
 ```bash
 dotnet run -c Release -- run-all --hardware gpu --test
 ```
 
-También se pueden ejecutar las fases por separado:
+Límite explícito:
 
 ```bash
-dotnet run -c Release -- download  --hardware gpu --limit 500
-dotnet run -c Release -- translate --hardware gpu --limit 500
-dotnet run -c Release -- curate    --hardware gpu --limit 500
-dotnet run -c Release -- upload    --hardware gpu --limit 500
+dotnet run -c Release -- translate --hardware gpu --limit 1000
 ```
 
-Para probar un límite distinto:
+Presupuesto de 55 minutos:
 
 ```bash
-dotnet run -c Release -- run-all --hardware gpu --limit 1000
+dotnet run -c Release -- run-all --hardware gpu --max-runtime-minutes 55
 ```
 
-Los límites tienen namespaces diferentes (`limit-500`, `limit-1000` y `full`); una prueba no ensucia los checkpoints de la ejecución completa.
+Puedes cambiar `--hardware gpu` por `--hardware tpu` cuando el runtime y los endpoints estén preparados para TPU.
 
-### Kaggle: instalación de .NET 10 si el runtime no lo incluye
+## Reanudación: ejemplo
+
+Supón que `translate` publicó correctamente 20.000 registros y la plataforma terminó el proceso. El manifiesto remoto conserva:
+
+```json
+{
+  "checkpoint": {
+    "committedThroughSourceLine": 20000,
+    "committedRecords": 20000,
+    "nextSourceByteOffset": 16834021,
+    "nextShardNumber": 9
+  }
+}
+```
+
+En otra ejecución/instancia:
 
 ```bash
-curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh
-bash /tmp/dotnet-install.sh --channel 10.0 --install-dir "$HOME/.dotnet"
-export PATH="$HOME/.dotnet:$PATH"
-dotnet --info
+dotnet run -c Release -- translate --hardware tpu
 ```
 
-Luego instala `huggingface_hub`, restaura y ejecuta `run-all` como arriba. Comprueba antes que el runtime puede alcanzar los endpoints vLLM configurados.
+El programa vuelve a resolver la fuente, localiza el mismo run ID porque el blob y la configuración no cambiaron, lee el manifiesto, abre la URL del archivo original con HTTP Range desde `nextSourceByteOffset` y continúa desde la siguiente línea. Los primeros 20.000 registros no se vuelven a traducir.
 
-## 6. Reinicio y operación en Kaggle
+Para `curate`, el programa consulta el manifiesto de traducción, abre los shards traducidos que necesita y salta cualquier `sourceLine` ya confirmado en el manifiesto de curación.
 
-- Si el proceso se interrumpe pero los archivos de `/kaggle/working/promptcurator` siguen presentes, vuelve a ejecutar exactamente el mismo comando y el mismo `--hardware`/`--limit`. `download` retoma un `.partial` mediante Range/ETag; `translate` y `curate` saltan filas cuyo resultado ya está confirmado en SQLite; `curate` también consulta el ledger de shards subidos.
-- No borres `checkpoints.sqlite3`, `checkpoints.sqlite3-wal` ni `checkpoints.sqlite3-shm` mientras se procesa.
-- El directorio contiene las exportaciones JSONL, la base SQLite y los shards locales creados antes de subirlos. Reserva espacio para el dataset crudo, el intermedio, el curado y el DB/WAL; el pico de disco puede exceder ampliamente el tamaño de 3 GB del original.
-- **Límite de persistencia de Kaggle:** SQLite protege frente a caída del proceso y reinicios que conserven `/kaggle/working`. Si Kaggle destruye completamente la VM y elimina su disco efímero, ningún checkpoint exclusivamente local puede sobrevivir. Guarda/monta una copia persistente del directorio de trabajo entre sesiones. Los shards curados ya confirmados en Hugging Face sí permanecen en el repositorio.
+No necesitas montar una carpeta de resultados de una ejecución anterior, conservar SQLite ni usar un disco persistente de la plataforma.
 
-## 7. Salidas y esquema
+## Límites y operación segura
 
-- `raw_prompts[.limit-N].jsonl`: `RawPrompt` sin modificar.
-- `translated_prompts[.limit-N].jsonl`: metadata original + `prompt` original + `translatedPrompt` en inglés + `sourceLine` estable para reanudar la fase siguiente.
-- `curated_prompts[.limit-N].jsonl`: metadata original + `prompt` + `translatedPrompt` + exactamente una decisión no nula entre `bridge` y `reconstructed`.
-- `checkpoints.sqlite3`: resultados por fase y ledger de commits/shards.
-- `shards/part-xxxxx.jsonl`: fragmentos locales idénticos a los publicados.
-
-El modelo de curación se valida antes de guardar: el JSON de respuesta debe tener exactamente las dos claves `bridge` y `reconstructed`, un único string no vacío y el otro valor `null`. Si no cumple, se vuelve a solicitar una reparación hasta `MaxOutputRepairAttempts`; si sigue inválido, la fase se detiene sin marcar ese registro como completo.
-
-## 8. Notas de diseño
-
-- No se paraleliza la escritura del mismo JSONL. Las inferencias son concurrentes, pero la persistencia se serializa por un canal acotado.
-- No se realiza `append` directo al JSONL final concurrentemente. SQLite almacena payload y checkpoint atómicos; el export reemplaza el archivo completo.
-- El token no se escribe a disco ni se incluye en los argumentos del proceso `hf`.
-- Los reintentos de vLLM aplican a errores de red, timeout, HTTP 408/429 y 5xx, respetan `Retry-After` y nunca reintentan una cancelación solicitada por el usuario.
+- Los checkpoints persistentes viven en Hugging Face. La disponibilidad de red y los permisos de escritura del token son necesarios para confirmar cada ventana.
+- Se requiere que el branch de salida permanezca disponible y no se reescriba/rebase de forma externa.
+- Si alguien modifica el JSONL original, su blob ID cambia y se crea otra ejecución.
+- Si cambia el prompt, el modelo o sus parámetros, se crea otra ejecución para no mezclar resultados incompatibles.
+- Si `translate` está incompleto, `curate` procesa únicamente los shards que ya están publicados. Vuelve a ejecutar `curate` después de que `translate` publique más.
+- No borres manualmente `.promptcurator/v1` ni los shards remotos si deseas conservar la capacidad de reanudación.
+- Los nombres `gpu` y `tpu` son perfiles de concurrencia; la detección local y la comprobación de `/v1/models` se ejecutan aparte.

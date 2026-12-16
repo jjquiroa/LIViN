@@ -1,13 +1,11 @@
 using System.Text.Json;
-using System.Text.Json.Serialization;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using PromptCurator.Configuration;
 using PromptCurator.Domain;
 using PromptCurator.Infrastructure.IO;
-using PromptCurator.Infrastructure.LLM;
 
-namespace PromptCurator.Application;
+namespace PromptCurator.Infrastructure.LLM;
 
 public sealed class PromptCurationService(
     VllmChatClient llm,
@@ -15,13 +13,8 @@ public sealed class PromptCurationService(
     IOptions<PipelineOptions> pipelineOptions,
     ILogger<PromptCurationService> logger)
 {
-    private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
-    {
-        DefaultIgnoreCondition = JsonIgnoreCondition.Never
-    };
-
+    private readonly SemaphoreSlim _gate = new(1, 1);
     private string? _systemPrompt;
-    private readonly SemaphoreSlim _promptGate = new(1, 1);
 
     public async Task<CurationDecision> CurateAsync(TranslatedPrompt source, CancellationToken cancellationToken)
     {
@@ -40,26 +33,26 @@ public sealed class PromptCurationService(
             source.MotiveId,
             source.DynamicId,
             prompt = source.TranslatedPromptText
-        }, JsonOptions);
+        }, JsonDefaults.Options);
 
-        int repairAttempts = Math.Max(0, pipelineOptions.Value.MaxOutputRepairAttempts);
-        for (int attempt = 0; attempt <= repairAttempts; attempt++)
+        int repairs = Math.Max(0, pipelineOptions.Value.MaxOutputRepairAttempts);
+        for (int attempt = 0; attempt <= repairs; attempt++)
         {
             string response = await llm.CompleteAsync(LlmPhase.Curation, systemPrompt, userPrompt, cancellationToken);
             try
             {
                 return ParseStrictDecision(response);
             }
-            catch (JsonException exception) when (attempt < repairAttempts)
+            catch (JsonException exception) when (attempt < repairs)
             {
-                logger.LogWarning("Curation output for record {RecordId} was invalid JSON/shape; requesting repair ({Attempt}/{Max}).",
-                    source.Id, attempt + 1, repairAttempts);
+                logger.LogWarning("Invalid curation output for record {RecordId}; requesting repair {Attempt}/{Max}.",
+                    source.Id, attempt + 1, repairs);
+                logger.LogDebug("Curation validation detail: {Detail}", exception.Message);
                 userPrompt =
                     "The previous response did not comply with the required output contract. " +
                     "Return exactly one valid JSON object with exactly 'bridge' and 'reconstructed'. " +
                     "Exactly one must be a non-empty English string and the other must be JSON null. " +
                     "Do not add markdown or any other fields. Original scenario input:\n" + userPrompt;
-                logger.LogDebug("Curation validation detail: {Detail}", exception.Message);
             }
         }
 
@@ -70,8 +63,7 @@ public sealed class PromptCurationService(
     {
         if (_systemPrompt is not null)
             return _systemPrompt;
-
-        await _promptGate.WaitAsync(cancellationToken);
+        await _gate.WaitAsync(cancellationToken);
         try
         {
             _systemPrompt ??= await promptLoader.LoadCurationAsync(cancellationToken);
@@ -79,7 +71,7 @@ public sealed class PromptCurationService(
         }
         finally
         {
-            _promptGate.Release();
+            _gate.Release();
         }
     }
 
@@ -89,30 +81,27 @@ public sealed class PromptCurationService(
         if (document.RootElement.ValueKind != JsonValueKind.Object)
             throw new JsonException("Curation response must be a JSON object.");
 
-        var properties = document.RootElement.EnumerateObject().ToArray();
+        JsonProperty[] properties = document.RootElement.EnumerateObject().ToArray();
         if (properties.Length != 2 ||
             properties.Count(x => x.NameEquals("bridge")) != 1 ||
             properties.Count(x => x.NameEquals("reconstructed")) != 1)
             throw new JsonException("Curation JSON must contain exactly 'bridge' and 'reconstructed'.");
 
-        JsonElement bridgeElement = document.RootElement.GetProperty("bridge");
-        JsonElement reconstructedElement = document.RootElement.GetProperty("reconstructed");
-        string? bridge = ReadNullableString(bridgeElement, "bridge");
-        string? reconstructed = ReadNullableString(reconstructedElement, "reconstructed");
+        string? bridge = ReadNullableString(document.RootElement.GetProperty("bridge"), "bridge");
+        string? reconstructed = ReadNullableString(document.RootElement.GetProperty("reconstructed"), "reconstructed");
+        bool hasBridge = !string.IsNullOrWhiteSpace(bridge);
+        bool hasReconstruction = !string.IsNullOrWhiteSpace(reconstructed);
+        if (hasBridge == hasReconstruction)
+            throw new JsonException("Exactly one field must contain a non-empty string.");
 
-        bool bridgePresent = !string.IsNullOrWhiteSpace(bridge);
-        bool reconstructedPresent = !string.IsNullOrWhiteSpace(reconstructed);
-        if (bridgePresent == reconstructedPresent)
-            throw new JsonException("Exactly one of 'bridge' and 'reconstructed' must be a non-empty string.");
-
-        return new CurationDecision(bridgePresent ? bridge!.Trim() : null,
-            reconstructedPresent ? reconstructed!.Trim() : null);
+        return new CurationDecision(hasBridge ? bridge!.Trim() : null,
+            hasReconstruction ? reconstructed!.Trim() : null);
     }
 
-    private static string? ReadNullableString(JsonElement element, string propertyName) => element.ValueKind switch
+    private static string? ReadNullableString(JsonElement value, string propertyName) => value.ValueKind switch
     {
         JsonValueKind.Null => null,
-        JsonValueKind.String => element.GetString(),
+        JsonValueKind.String => value.GetString(),
         _ => throw new JsonException($"'{propertyName}' must be a string or JSON null.")
     };
 }
