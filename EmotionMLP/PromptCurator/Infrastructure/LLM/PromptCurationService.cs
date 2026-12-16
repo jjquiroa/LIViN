@@ -21,58 +21,35 @@ public sealed class PromptCurationService(
         string systemPrompt = await GetSystemPromptAsync(cancellationToken);
         string userPrompt = JsonSerializer.Serialize(new
         {
-            source.Id,
-            source.Seed,
-            source.Index,
-            source.Mode,
-            source.PrimaryWorldId,
-            source.SecondaryWorldId,
-            source.CharacterAId,
-            source.CharacterBId,
-            source.LocationId,
-            source.MotiveId,
-            source.DynamicId,
-            prompt = source.TranslatedPromptText
-        }, JsonDefaults.Options);
+            source.Id, source.Seed, source.Index, source.Mode, source.PrimaryWorldId,
+            source.SecondaryWorldId, source.CharacterAId, source.CharacterBId, source.LocationId,
+            source.MotiveId, source.DynamicId, prompt = source.TranslatedPromptText
+        }, JsonDefaults.JsonlOptions);
 
         int repairs = Math.Max(0, pipelineOptions.Value.MaxOutputRepairAttempts);
         for (int attempt = 0; attempt <= repairs; attempt++)
         {
             string response = await llm.CompleteAsync(LlmPhase.Curation, systemPrompt, userPrompt, cancellationToken);
-            try
+            try { return ParseStrictDecision(response); }
+            catch (JsonException ex) when (attempt < repairs)
             {
-                return ParseStrictDecision(response);
-            }
-            catch (JsonException exception) when (attempt < repairs)
-            {
-                logger.LogWarning("Invalid curation output for record {RecordId}; requesting repair {Attempt}/{Max}.",
-                    source.Id, attempt + 1, repairs);
-                logger.LogDebug("Curation validation detail: {Detail}", exception.Message);
-                userPrompt =
-                    "The previous response did not comply with the required output contract. " +
+                logger.LogWarning("Invalid curation output for record {RecordId}; repair {Attempt}/{Max}.", source.Id, attempt + 1, repairs);
+                logger.LogDebug("Curation validation detail: {Detail}", ex.Message);
+                userPrompt = "The previous response did not comply with the required output contract. " +
                     "Return exactly one valid JSON object with exactly 'bridge' and 'reconstructed'. " +
                     "Exactly one must be a non-empty English string and the other must be JSON null. " +
                     "Do not add markdown or any other fields. Original scenario input:\n" + userPrompt;
             }
         }
-
         throw new InvalidOperationException("Curation output could not be repaired within the configured attempt count.");
     }
 
     private async Task<string> GetSystemPromptAsync(CancellationToken cancellationToken)
     {
-        if (_systemPrompt is not null)
-            return _systemPrompt;
+        if (_systemPrompt is not null) return _systemPrompt;
         await _gate.WaitAsync(cancellationToken);
-        try
-        {
-            _systemPrompt ??= await promptLoader.LoadCurationAsync(cancellationToken);
-            return _systemPrompt;
-        }
-        finally
-        {
-            _gate.Release();
-        }
+        try { return _systemPrompt ??= await promptLoader.LoadCurationAsync(cancellationToken); }
+        finally { _gate.Release(); }
     }
 
     private static CurationDecision ParseStrictDecision(string response)
@@ -80,22 +57,17 @@ public sealed class PromptCurationService(
         using JsonDocument document = JsonDocument.Parse(response);
         if (document.RootElement.ValueKind != JsonValueKind.Object)
             throw new JsonException("Curation response must be a JSON object.");
-
         JsonProperty[] properties = document.RootElement.EnumerateObject().ToArray();
-        if (properties.Length != 2 ||
-            properties.Count(x => x.NameEquals("bridge")) != 1 ||
+        if (properties.Length != 2 || properties.Count(x => x.NameEquals("bridge")) != 1 ||
             properties.Count(x => x.NameEquals("reconstructed")) != 1)
             throw new JsonException("Curation JSON must contain exactly 'bridge' and 'reconstructed'.");
-
         string? bridge = ReadNullableString(document.RootElement.GetProperty("bridge"), "bridge");
         string? reconstructed = ReadNullableString(document.RootElement.GetProperty("reconstructed"), "reconstructed");
         bool hasBridge = !string.IsNullOrWhiteSpace(bridge);
         bool hasReconstruction = !string.IsNullOrWhiteSpace(reconstructed);
         if (hasBridge == hasReconstruction)
             throw new JsonException("Exactly one field must contain a non-empty string.");
-
-        return new CurationDecision(hasBridge ? bridge!.Trim() : null,
-            hasReconstruction ? reconstructed!.Trim() : null);
+        return new CurationDecision(hasBridge ? bridge!.Trim() : null, hasReconstruction ? reconstructed!.Trim() : null);
     }
 
     private static string? ReadNullableString(JsonElement value, string propertyName) => value.ValueKind switch

@@ -6,27 +6,17 @@ using PromptCurator.Domain;
 
 namespace PromptCurator.Infrastructure.IO;
 
-/// <summary>
-/// Reads UTF-8 JSONL from a network stream without materializing the source file on disk.
-/// The byte cursor is exact and can be used as the starting point of an HTTP Range request.
-/// </summary>
+/// <summary>Incremental JSONL reader retaining exact byte offsets for resumable HTTP Range reads.</summary>
 public static class JsonlStreamReader
 {
-    private static readonly JsonSerializerOptions JsonOptions = new()
-    {
-        PropertyNameCaseInsensitive = true
-    };
+    private static readonly JsonSerializerOptions JsonOptions = new() { PropertyNameCaseInsensitive = true };
 
     public static async IAsyncEnumerable<JsonlStreamRecord<T>> ReadAsync<T>(
-        Stream stream,
-        long initialByteOffset,
-        long initialPhysicalLine,
-        long initialRecordNumber,
+        Stream stream, long initialByteOffset, long initialPhysicalLine, long initialRecordNumber,
         [EnumeratorCancellation] CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(stream);
-        if (!stream.CanRead)
-            throw new ArgumentException("The supplied stream is not readable.", nameof(stream));
+        if (!stream.CanRead) throw new ArgumentException("The supplied stream is not readable.", nameof(stream));
         if (initialByteOffset < 0 || initialPhysicalLine < 0 || initialRecordNumber < 0)
             throw new ArgumentOutOfRangeException(nameof(initialByteOffset));
 
@@ -40,9 +30,7 @@ public static class JsonlStreamReader
         {
             cancellationToken.ThrowIfCancellationRequested();
             int read = await stream.ReadAsync(buffer.AsMemory(), cancellationToken);
-            if (read == 0)
-                break;
-
+            if (read == 0) break;
             int segmentStart = 0;
             while (segmentStart < read)
             {
@@ -58,68 +46,45 @@ public static class JsonlStreamReader
                 Append(line, buffer, segmentStart, segmentLength);
                 byteOffset += segmentLength + 1;
                 physicalLine++;
-
-                JsonlStreamRecord<T>? record = ParseLine<T>(line, physicalLine, ++recordNumber, byteOffset);
+                JsonlStreamRecord<T>? record = ParseLine<T>(line, physicalLine, byteOffset);
                 line.Clear();
                 segmentStart = newline + 1;
-
                 if (record is not null)
-                    yield return record;
-                else
-                    recordNumber--;
+                    yield return record with { RecordNumber = ++recordNumber };
             }
         }
 
-        // A final JSONL record is allowed to omit its trailing newline.
         if (line.WrittenCount > 0)
         {
             physicalLine++;
-            JsonlStreamRecord<T>? record = ParseLine<T>(line, physicalLine, ++recordNumber, byteOffset);
+            JsonlStreamRecord<T>? record = ParseLine<T>(line, physicalLine, byteOffset);
             if (record is not null)
-                yield return record;
+                yield return record with { RecordNumber = ++recordNumber };
         }
     }
 
     private static void Append(ArrayBufferWriter<byte> writer, byte[] source, int offset, int count)
     {
-        if (count <= 0)
-            return;
-
-        Memory<byte> destination = writer.GetMemory(count);
-        source.AsMemory(offset, count).CopyTo(destination);
+        if (count <= 0) return;
+        source.AsMemory(offset, count).CopyTo(writer.GetMemory(count));
         writer.Advance(count);
     }
 
-    private static JsonlStreamRecord<T>? ParseLine<T>(
-        ArrayBufferWriter<byte> line,
-        long physicalLine,
-        long recordNumber,
-        long endByteOffset)
+    private static JsonlStreamRecord<T>? ParseLine<T>(ArrayBufferWriter<byte> line, long physicalLine, long endByteOffset)
     {
-        if (line.WrittenCount == 0)
-            return null;
-
-        byte[] bytes = line.WrittenMemory.ToArray();
-        int start = physicalLine == 1 && bytes.Length >= 3 &&
-            bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF ? 3 : 0;
-        int length = bytes.Length;
-        if (length > start && bytes[length - 1] == (byte)'\r')
-            length--;
-
-        if (length <= start)
-            return null;
-
-        string json = Encoding.UTF8.GetString(bytes, start, length - start);
-        if (string.IsNullOrWhiteSpace(json))
-            return null;
-
+        if (line.WrittenCount == 0) return null;
+        ReadOnlySpan<byte> bytes = line.WrittenSpan;
+        int start = physicalLine == 1 && bytes.Length >= 3 && bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF ? 3 : 0;
+        int end = bytes.Length;
+        if (end > start && bytes[end - 1] == (byte)'\r') end--;
+        if (end <= start) return null;
+        string json = Encoding.UTF8.GetString(bytes[start..end]);
+        if (string.IsNullOrWhiteSpace(json)) return null;
         try
         {
             T? value = JsonSerializer.Deserialize<T>(json, JsonOptions);
-            if (value is null)
-                throw new InvalidDataException($"JSONL record at physical line {physicalLine} deserialized to null.");
-
-            return new JsonlStreamRecord<T>(physicalLine, recordNumber, endByteOffset, value);
+            if (value is null) throw new InvalidDataException($"JSONL record at physical line {physicalLine} deserialized to null.");
+            return new JsonlStreamRecord<T>(physicalLine, 0, endByteOffset, value);
         }
         catch (JsonException exception)
         {

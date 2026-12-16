@@ -37,19 +37,11 @@ public sealed record TranslatedPrompt
 
     public static TranslatedPrompt FromRaw(RawPrompt source, long sourceLine, string translated) => new()
     {
-        SourceLine = sourceLine,
-        Id = source.Id,
-        Seed = source.Seed,
-        Index = source.Index,
-        Mode = source.Mode,
-        PrimaryWorldId = source.PrimaryWorldId,
-        SecondaryWorldId = source.SecondaryWorldId,
-        CharacterAId = source.CharacterAId,
-        CharacterBId = source.CharacterBId,
-        LocationId = source.LocationId,
-        MotiveId = source.MotiveId,
-        DynamicId = source.DynamicId,
-        Prompt = source.Prompt,
+        SourceLine = sourceLine, Id = source.Id, Seed = source.Seed, Index = source.Index,
+        Mode = source.Mode, PrimaryWorldId = source.PrimaryWorldId,
+        SecondaryWorldId = source.SecondaryWorldId, CharacterAId = source.CharacterAId,
+        CharacterBId = source.CharacterBId, LocationId = source.LocationId,
+        MotiveId = source.MotiveId, DynamicId = source.DynamicId, Prompt = source.Prompt,
         TranslatedPromptText = translated
     };
 }
@@ -74,58 +66,24 @@ public sealed record CuratedPrompt
 
     public static CuratedPrompt FromTranslated(TranslatedPrompt source, CurationDecision result) => new()
     {
-        Id = source.Id,
-        Seed = source.Seed,
-        Index = source.Index,
-        Mode = source.Mode,
-        PrimaryWorldId = source.PrimaryWorldId,
-        SecondaryWorldId = source.SecondaryWorldId,
-        CharacterAId = source.CharacterAId,
-        CharacterBId = source.CharacterBId,
-        LocationId = source.LocationId,
-        MotiveId = source.MotiveId,
-        DynamicId = source.DynamicId,
-        Prompt = source.Prompt,
-        TranslatedPrompt = source.TranslatedPromptText,
-        Bridge = result.Bridge,
-        Reconstructed = result.Reconstructed
+        Id = source.Id, Seed = source.Seed, Index = source.Index, Mode = source.Mode,
+        PrimaryWorldId = source.PrimaryWorldId, SecondaryWorldId = source.SecondaryWorldId,
+        CharacterAId = source.CharacterAId, CharacterBId = source.CharacterBId,
+        LocationId = source.LocationId, MotiveId = source.MotiveId, DynamicId = source.DynamicId,
+        Prompt = source.Prompt, TranslatedPrompt = source.TranslatedPromptText,
+        Bridge = result.Bridge, Reconstructed = result.Reconstructed
     };
 }
 
 public sealed record CurationDecision(string? Bridge, string? Reconstructed);
-
-public enum PipelineStage
-{
-    Translate,
-    Curate
-}
-
-public sealed record SourceSnapshot(
-    string Kind,
-    string RepoId,
-    string Path,
-    string Revision,
-    string BlobId,
-    long SizeBytes,
-    string? RunId = null);
-
-public sealed record StageCheckpoint(
-    long CommittedThroughSourceLine,
-    long CommittedRecords,
-    long NextSourceByteOffset,
-    int NextShardNumber);
-
-public sealed record CheckpointShard(
-    int Number,
-    string Path,
-    long FirstSourceLine,
-    long LastSourceLine,
-    long RecordCount,
-    long SizeBytes,
-    long StartByteOffset,
-    long EndByteOffset,
-    string Sha256);
-
+public enum PipelineStage { Translate, Curate }
+public sealed record SourceSnapshot(string Kind, string RepoId, string Path, string Revision,
+    string BlobId, long SizeBytes, string? RunId = null);
+public sealed record StageCheckpoint(long CommittedThroughSourceLine, long CommittedRecords,
+    long NextSourceByteOffset, int NextShardNumber);
+public sealed record CheckpointShard(int Number, string Path, long FirstSourceLine,
+    long LastSourceLine, long RecordCount, long SizeBytes, long StartByteOffset,
+    long EndByteOffset, string Sha256);
 public sealed record CheckpointManifest
 {
     public int SchemaVersion { get; init; } = 1;
@@ -140,14 +98,8 @@ public sealed record CheckpointManifest
     public DateTimeOffset UpdatedUtc { get; init; }
     public List<CheckpointShard> Shards { get; init; } = [];
 }
-
 public sealed record StageManifestSnapshot(CheckpointManifest? Manifest, string HeadSha);
-
-public sealed record JsonlStreamRecord<T>(
-    long PhysicalLineNumber,
-    long RecordNumber,
-    long EndByteOffset,
-    T Value);
-
+public sealed record JsonlStreamRecord<T>(long PhysicalLineNumber, long RecordNumber,
+    long EndByteOffset, T Value);
 public sealed record HubFileInfo(string RevisionSha, string BlobId, long SizeBytes);
 public sealed record HubAddition(string LocalPath, string PathInRepo);

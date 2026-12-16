@@ -10,12 +10,8 @@ namespace PromptCurator.Application;
 public static class RunIdentity
 {
     public static (string RunId, string Fingerprint) ForTranslation(
-        HubFileInfo source,
-        DatasetOptions dataset,
-        string repoId,
-        VllmPhaseOptions model,
-        string prompt,
-        int? limit)
+        HubFileInfo source, DatasetOptions dataset, string repoId,
+        VllmPhaseOptions model, string prompt, int? limit)
     {
         string promptHash = Hash(Encoding.UTF8.GetBytes(prompt));
         var identity = new
@@ -38,31 +34,19 @@ public static class RunIdentity
     }
 
     public static (string RunId, string Fingerprint) ForCuration(
-        string translationRunId,
-        VllmPhaseOptions model,
-        string prompt,
-        int maxOutputRepairAttempts,
-        int? limit)
+        string translationRunId, VllmPhaseOptions model, string prompt,
+        int maxOutputRepairAttempts, int? limit)
     {
-        string promptHash = Hash(Encoding.UTF8.GetBytes(prompt));
-        var identity = new
+        string identity = Hash(JsonSerializer.SerializeToUtf8Bytes(new
         {
-            schema = 1,
-            stage = "curate",
-            translationRunId,
-            model = model.Model,
-            modelRevision = model.ModelRevision,
-            promptSha256 = promptHash,
-            temperature = model.Temperature,
-            maxTokens = model.MaxTokens,
-            responseFormat = model.UseJsonResponseFormat,
-            maxOutputRepairAttempts,
-            limit
-        };
-        string fingerprint = Hash(JsonSerializer.SerializeToUtf8Bytes(identity, JsonDefaults.Options));
-        return (fingerprint, fingerprint);
+            schema = 2, stage = "curate", translationRunId, model = model.Model,
+            modelRevision = model.ModelRevision, promptSha256 = Hash(Encoding.UTF8.GetBytes(prompt)),
+            temperature = model.Temperature, maxTokens = model.MaxTokens,
+            responseFormat = model.UseJsonResponseFormat, disableThinking = model.DisableThinking,
+            reasoningEffort = model.ReasoningEffort, maxOutputRepairAttempts, limit
+        }, JsonDefaults.Options));
+        return (identity, identity);
     }
 
-    private static string Hash(byte[] bytes) =>
-        Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant();
+    private static string Hash(byte[] bytes) => Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant();
 }

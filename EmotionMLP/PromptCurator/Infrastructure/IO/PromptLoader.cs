@@ -28,15 +28,13 @@ public sealed class PromptLoader(IOptions<PromptsOptions> options, ILogger<Promp
     {
         string path = ResolvePath(configuredPath);
         if (!File.Exists(path))
-            throw new FileNotFoundException($"Prompt file not found: '{configuredPath}'.", path);
+            throw new FileNotFoundException($"Prompt file not found: '{configuredPath}'. Add the configured prompt file.", path);
 
         string content = await File.ReadAllTextAsync(path, cancellationToken);
-        string firstLine = content.Split('\n', 2)[0].Trim();
+        int newline = content.IndexOf('\n');
+        string firstLine = (newline >= 0 ? content[..newline] : content).Trim();
         if (firstLine.StartsWith("Model:", StringComparison.OrdinalIgnoreCase))
-        {
-            int firstNewLine = content.IndexOf('\n');
-            content = firstNewLine >= 0 ? content[(firstNewLine + 1)..] : string.Empty;
-        }
+            content = newline >= 0 ? content[(newline + 1)..] : string.Empty;
 
         logger.LogInformation("Loaded prompt {PromptFile}; characters={Characters:N0}.", Path.GetFileName(path), content.Length);
         return content.Trim();
@@ -44,13 +42,9 @@ public sealed class PromptLoader(IOptions<PromptsOptions> options, ILogger<Promp
 
     private static string ResolvePath(string path)
     {
-        if (Path.IsPathRooted(path))
-            return path;
-
-        string applicationPath = Path.GetFullPath(path, AppContext.BaseDirectory);
-        if (File.Exists(applicationPath))
-            return applicationPath;
-
+        if (Path.IsPathRooted(path)) return path;
+        string appPath = Path.GetFullPath(path, AppContext.BaseDirectory);
+        if (File.Exists(appPath)) return appPath;
         return Path.GetFullPath(path, Directory.GetCurrentDirectory());
     }
 }

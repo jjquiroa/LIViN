@@ -1,9 +1,10 @@
+using PromptCurator.Domain;
+
 namespace PromptCurator.Configuration;
 
 public sealed class HuggingFaceOptions
 {
     public const string SectionName = "HuggingFace";
-
     public string RepoId { get; set; } = "";
     public string Revision { get; set; } = "main";
     public string RepoType { get; set; } = "dataset";
@@ -15,7 +16,6 @@ public sealed class HuggingFaceOptions
 public sealed class DatasetOptions
 {
     public const string SectionName = "Dataset";
-
     public string RepoId { get; set; } = "";
     public string FilePathInRepo { get; set; } = "";
     public string Revision { get; set; } = "main";
@@ -28,20 +28,18 @@ public sealed class DatasetOptions
 public sealed class PipelineOptions
 {
     public const string SectionName = "Pipeline";
-
-    // Each checkpoint is one immutable JSONL shard plus one manifest update in a single Hub commit.
-    public int CheckpointEveryRecords { get; set; } = 2_500;
+    public int CheckpointEveryRecords { get; set; } = 2500;
     public int CheckpointIntervalMinutes { get; set; } = 10;
     public int MaxShardBytes { get; set; } = 256 * 1024 * 1024;
     public int MaxOutputRepairAttempts { get; set; } = 2;
-    public int MaxRuntimeMinutes { get; set; } = 0;
+    public int MaxRuntimeMinutes { get; set; }
 }
 
 public sealed class PromptsOptions
 {
     public const string SectionName = "Prompts";
-    public string TranslationPath { get; set; } = "Prompts/translation_prompt_data.txt";
-    public string CurationPath { get; set; } = "Prompts/curation_prompt_data.txt";
+    public string TranslationPath { get; set; } = "prompts/translation_prompt_data.txt";
+    public string CurationPath { get; set; } = "prompts/curation_prompt_data.txt";
     public CurationParameters Parameters { get; set; } = new();
 }
 
@@ -60,6 +58,18 @@ public sealed class CurationParameters
 public sealed class VllmOptions
 {
     public const string SectionName = "Vllm";
+    public bool ManageLocalServer { get; set; } = true;
+    public bool AutoInstall { get; set; }
+    public string BootstrapPythonExecutable { get; set; } = "python3";
+    public string PythonExecutable { get; set; } = ".promptcurator/vllm-env/bin/python";
+    public string VllmExecutable { get; set; } = ".promptcurator/vllm-env/bin/vllm";
+    public string EnvironmentDirectory { get; set; } = ".promptcurator/vllm-env";
+    public string ModelCacheDirectory { get; set; } = ".promptcurator/models";
+    public string LogDirectory { get; set; } = ".promptcurator/logs";
+    public string PythonVersion { get; set; } = "3.12";
+    public int StartupTimeoutSeconds { get; set; } = 1800;
+    public int ShutdownTimeoutSeconds { get; set; } = 30;
+    public int MetricsPollIntervalSeconds { get; set; } = 10;
     public VllmPhaseOptions Translation { get; set; } = new();
     public VllmPhaseOptions Curation { get; set; } = new();
 }
@@ -67,19 +77,31 @@ public sealed class VllmOptions
 public sealed class VllmPhaseOptions
 {
     public string Model { get; set; } = "";
-    // Optional operator-supplied immutable model revision/weights identifier for run identity.
     public string ModelRevision { get; set; } = "";
     public string BaseUrl { get; set; } = "";
     public string ApiKey { get; set; } = "";
     public double Temperature { get; set; } = 0.2;
     public int MaxTokens { get; set; } = 1024;
     public bool UseJsonResponseFormat { get; set; }
+    public int MaxConcurrentRequests { get; set; } = 16;
+    public int MaxNumSeqs { get; set; } = 32;
+    public int MaxNumBatchedTokens { get; set; } = 8192;
+    public int MaxNumQueuedRequests { get; set; } = 64;
+    public int MaxModelLen { get; set; } = -1;
+    public int TensorParallelSize { get; set; }
+    public int CpuOffloadGb { get; set; }
+    public double? GpuMemoryUtilization { get; set; }
+    public bool EnablePrefixCaching { get; set; } = true;
+    public bool EnableChunkedPrefill { get; set; } = true;
+    public bool TrustRemoteCode { get; set; }
+    public bool DisableThinking { get; set; }
+    public string ReasoningEffort { get; set; } = "";
 }
 
 public sealed class HardwareOptions
 {
     public const string SectionName = "Hardware";
-    public string DefaultProfile { get; set; } = "gpu";
+    public string DefaultProfile { get; set; } = "auto";
     public Dictionary<string, HardwareProfileOptions> Profiles { get; set; } = new(StringComparer.OrdinalIgnoreCase);
 }
 
@@ -113,23 +135,41 @@ public sealed class RuntimeProfile
 
     public static RuntimeProfile Create(HardwareOptions options, RuntimeSelection selection)
     {
+        string name = selection.HardwareName;
+        if (string.Equals(name, "auto", StringComparison.OrdinalIgnoreCase))
+            throw new InvalidOperationException("Hardware selection must be resolved before creating RuntimeProfile.");
+
         var pair = options.Profiles.FirstOrDefault(x =>
-            string.Equals(x.Key, selection.HardwareName, StringComparison.OrdinalIgnoreCase));
-
+            string.Equals(x.Key, name, StringComparison.OrdinalIgnoreCase));
         if (pair.Value is null)
-            throw new InvalidOperationException($"Hardware profile '{selection.HardwareName}' is not configured.");
+            throw new InvalidOperationException($"Hardware profile '{name}' is not configured.");
 
-        var profile = pair.Value;
+        HardwareProfileOptions p = pair.Value;
         return new RuntimeProfile
         {
             Name = pair.Key,
-            TranslationConcurrency = profile.TranslationConcurrency,
-            CurationConcurrency = profile.CurationConcurrency,
-            RequestTimeoutSeconds = profile.RequestTimeoutSeconds,
-            MaxRetries = profile.MaxRetries,
-            AllowTranslation = profile.AllowTranslation,
-            AllowCuration = profile.AllowCuration,
-            RequiresAccelerator = profile.RequiresAccelerator
+            TranslationConcurrency = p.TranslationConcurrency,
+            CurationConcurrency = p.CurationConcurrency,
+            RequestTimeoutSeconds = p.RequestTimeoutSeconds,
+            MaxRetries = p.MaxRetries,
+            AllowTranslation = p.AllowTranslation,
+            AllowCuration = p.AllowCuration,
+            RequiresAccelerator = p.RequiresAccelerator
         };
     }
 }
+
+public sealed record HardwareInfo(
+    string Backend,
+    string OperatingSystem,
+    string Architecture,
+    int CpuThreads,
+    long RamBytes,
+    IReadOnlyList<AcceleratorInfo> Devices)
+{
+    public int DeviceCount => Devices.Count;
+    public bool HasAccelerator => Backend is "cuda" or "rocm" or "xpu" or "tpu" or "tpu-torch" or "metal";
+    public string ProfileName => Backend.StartsWith("tpu", StringComparison.Ordinal) ? "tpu" : HasAccelerator ? "gpu" : "cpu";
+}
+
+public sealed record AcceleratorInfo(string Name, long TotalMemoryBytes, long FreeMemoryBytes);
